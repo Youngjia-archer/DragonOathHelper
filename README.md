@@ -1,10 +1,43 @@
 # DragonOathHelper（《天龙八部怀旧服》助手工具）
 
-本仓库用于构建《经典怀旧·新天龙八部》的游戏助手工具，目标运行环境为 **Windows 客户端应用程序** 与 **微信小程序**。当前阶段为**基础资料收集与结构化整理**。
+本仓库用于构建《经典怀旧·新天龙八部》的游戏助手工具，目标运行环境为 **Windows 客户端应用程序** 与 **微信小程序**。目前已完成**全量基础数据库构建**与 **Windows Fluent UI 桌面端 v0.1.0 发布**。
+
+## 桌面端应用（Windows Fluent Design）
+
+桌面端基于 **Electron + React + TypeScript + Microsoft Fluent UI v9** 构建，支持浅色 / 深色模式及 Windows 11 Mica 材质：
+
+- **主页全局搜索**：支持跨 13 门派、331 个技能、1,040 个武道节点、计算器与系统资料实时检索，点击结果直接跳转并高亮定位。
+- **技能模块**：十三大门派技能（按心法分组，关联动作时间/命中/会心数据）与武道一至武道四（双流派 × 四重），支持**技能 ↔ 武道双向关联**（悬停展示含图标的关联详情，点击直达）。
+- **珍兽模块**：珍兽资质计算器（正反向推算）、珍兽与兽魂全部数值/概率/图鉴查询。
+- **装备模块**：武魂属性计算器、雕纹精绘金蚕丝/灵蚕丝消耗计算器，以及雕纹纹刻、手工装备、强化、暗器、宝石、灵武、七情刃资料。
+- **副本模块**：新老副本 BOSS 属性明细与汇总、BOSS 刷新时间表、掉落与奇物爆率、9,900+ 条 NPC/怪物坐标分页检索（支持横向滚动与名称列冻结）。
+- **日常模块**：队伍平均等级计算器（∑L⁴/∑L³）、全门派伤害计算器，以及日常日程、帮派、称号加成、跑商、漕运、生活技能、心法经验与衰减查询。
+
+### 下载与本地运行
+
+- **直接下载（Windows）**：前往 [GitHub Releases v0.1.0](https://github.com/Youngjia-archer/DragonOathHelper/releases/tag/v0.1.0) 下载安装版 `Setup.0.1.0.exe` 或免安装便携版 `0.1.0.exe`。
+- **本地开发与打包**：
+  ```bash
+  cd desktop
+  npm install
+  npm run dev          # 启动 Vite 前端开发预览
+  npm run electron:dev # 启动 Electron 桌面端
+  npm run dist:win     # 打包 Windows .exe
+  ```
 
 ## 目录结构
 
 ```text
+├── .github/workflows/
+│   └── release.yml               # GitHub Actions 自动构建与发布 Windows .exe
+├── desktop/                      # Windows 桌面端应用程序（Electron + Fluent UI v9）
+│   ├── electron/                 # Electron 主进程与预加载脚本
+│   ├── src/
+│   │   ├── components/           # HomePage / Skills / Pets / Equipment / Dungeons / Daily
+│   │   ├── services/             # 数据加载、缓存与全局搜索索引
+│   │   └── types/                # TypeScript 类型定义
+│   ├── package.json
+│   └── vite.config.ts
 ├── data/
 │   ├── database.json             # 全库总索引（关联门派数据与11大系统数据包）
 │   ├── sects.json                # 十三大门派总索引（技能/武道数量、数据文件路径、官方来源）
