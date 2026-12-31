@@ -89,10 +89,24 @@ export interface SkillCombatMeta {
 export interface NavigationTarget {
   page: NavPage;
   sectId?: string;
-  subTab?: 'skills' | 'wudao';
+  subTab?: string;
   liupaiId?: string;
   wudaoIndex?: number;
   highlightName?: string;
+}
+
+export interface SystemTableData {
+  source_file: string;
+  source_date: string;
+  source_sheet: string;
+  row_count: number;
+  rows: string[][];
+}
+
+export interface SystemFileData {
+  system: string;
+  note?: string;
+  tables: Record<string, SystemTableData>;
 }
 
 export interface SearchResultItem {

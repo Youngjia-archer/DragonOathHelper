@@ -16,8 +16,11 @@ import {
   WeatherMoon20Regular,
   WeatherSunny20Regular,
 } from '@fluentui/react-icons';
+import { DailyModule } from './components/DailyModule';
+import { DungeonsModule } from './components/DungeonsModule';
+import { EquipmentModule } from './components/EquipmentModule';
 import { HomePage } from './components/HomePage';
-import { ModulePlaceholder } from './components/ModulePlaceholder';
+import { PetsModule } from './components/PetsModule';
 import { SkillsModule } from './components/SkillsModule';
 import type { NavPage, NavigationTarget } from './types/data';
 
@@ -90,58 +93,16 @@ export const App: React.FC = () => {
             <SkillsModule initialTarget={pendingTarget} onTargetConsumed={clearPendingTarget} />
           )}
           {page === 'pets' && (
-            <ModulePlaceholder
-              title="珍兽与兽魂"
-              description="涵盖珍兽资质/成长率计算、性格技能发动概率、悟性提升、珍兽套装及兽魂升阶融魂数据。"
-              dataFiles={['data/systems/pets.json', 'data/systems/beast_soul.json']}
-              plannedFeatures={[
-                '珍兽资质与成长率实时计算器',
-                '性格技能发动概率与打书搭配推荐',
-                '兽魂升阶、升级消耗与融魂比例查询',
-              ]}
-            />
+            <PetsModule initialTarget={pendingTarget} onTargetConsumed={clearPendingTarget} />
           )}
           {page === 'equipment' && (
-            <ModulePlaceholder
-              title="装备、雕纹、武魂与宝石"
-              description="涵盖手工装备概率、雕纹精绘金蚕丝消耗、纹刻收益、武魂属性计算器、七情刃与宝石打法。"
-              dataFiles={[
-                'data/systems/equipment_gem.json',
-                'data/systems/diaowen_wenke.json',
-                'data/systems/wuhun.json',
-                'data/systems/lingwu.json',
-                'data/systems/qiqingren.json',
-              ]}
-              plannedFeatures={[
-                '雕纹精绘品级与金蚕丝/灵蚕丝消耗计算',
-                '纹刻（穿心/决心/乘虚/猛击）暴击收益对比',
-                '武魂属性计算器与七情刃/灵武拓展查询',
-              ]}
-            />
+            <EquipmentModule initialTarget={pendingTarget} onTargetConsumed={clearPendingTarget} />
           )}
           {page === 'dungeons' && (
-            <ModulePlaceholder
-              title="副本与 BOSS"
-              description="涵盖怀旧新老副本 BOSS 详细属性、会防血量汇总、野外 BOSS 刷新时间表与材料/奇物掉落。"
-              dataFiles={['data/systems/boss_dungeon.json', 'data/systems/npc_monsters.json']}
-              plannedFeatures={[
-                '新老副本 BOSS 会防/内外防/血上限检索',
-                '野外与门派 BOSS 刷新时间表（含倒计时提醒）',
-                '材料掉落与奇物爆率价格查询',
-              ]}
-            />
+            <DungeonsModule initialTarget={pendingTarget} onTargetConsumed={clearPendingTarget} />
           )}
           {page === 'daily' && (
-            <ModulePlaceholder
-              title="日常、帮派与生活技能"
-              description="涵盖日常活动日程表、帮派建设指南、称号属性加成总览、跑商路线、漕运运镖与生活技能。"
-              dataFiles={['data/systems/life_guild_tasks.json', 'data/systems/combat_sect_calc.json']}
-              plannedFeatures={[
-                '每日活动日程表与任务技巧',
-                '称号属性加成筛选与获取方式查询',
-                '跑商价格表、漕运与生活技能配方查询',
-              ]}
-            />
+            <DailyModule initialTarget={pendingTarget} onTargetConsumed={clearPendingTarget} />
           )}
         </main>
       </div>

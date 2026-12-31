@@ -4,11 +4,13 @@ import type {
   SectSummary,
   SectWudaoFile,
   SkillCombatMeta,
+  SystemFileData,
 } from '../types/data';
 
 let sectsCache: SectSummary[] | null = null;
 const skillsCache = new Map<string, SectSkillsFile>();
 const wudaoCache = new Map<string, SectWudaoFile>();
+const systemCache = new Map<string, SystemFileData>();
 let combatMetaCache: Map<string, SkillCombatMeta> | null = null;
 let searchIndexCache: SearchResultItem[] | null = null;
 
@@ -19,6 +21,14 @@ async function fetchJson<T>(relPath: string): Promise<T> {
     throw new Error(`Failed to load ${clean}: ${res.status}`);
   }
   return res.json() as Promise<T>;
+}
+
+export async function getSystemData(filename: string): Promise<SystemFileData> {
+  if (!systemCache.has(filename)) {
+    const data = await fetchJson<SystemFileData>(`data/systems/${filename}`);
+    systemCache.set(filename, data);
+  }
+  return systemCache.get(filename)!;
 }
 
 export async function getSectsIndex(): Promise<SectSummary[]> {
@@ -71,34 +81,21 @@ export async function getSkillCombatMetaMap(): Promise<Map<string, SkillCombatMe
 }
 
 const SYSTEM_QUICK_ITEMS: SearchResultItem[] = [
-  {
-    id: 'sys-pets',
-    category: '系统模块',
-    title: '珍兽系统与兽魂',
-    subtitle: '资质计算器、成长率查询、性格技能概率、悟性提升、兽魂升阶与融魂比例',
-    target: { page: 'pets' },
-  },
-  {
-    id: 'sys-equip',
-    category: '系统模块',
-    title: '装备、雕纹纹刻、武魂与宝石',
-    subtitle: '手工装备概率、雕纹精绘金蚕丝、纹刻收益、武魂属性计算器、七情刃、宝石打法',
-    target: { page: 'equipment' },
-  },
-  {
-    id: 'sys-dungeon',
-    category: '系统模块',
-    title: '副本 BOSS 与掉落查询',
-    subtitle: '怀旧新副本/老副本 BOSS 属性、BOSS 刷新时间表、材料与奇物爆率',
-    target: { page: 'dungeons' },
-  },
-  {
-    id: 'sys-daily',
-    category: '系统模块',
-    title: '日常活动、帮派、跑商与称号',
-    subtitle: '日常日程表、帮派建设指南、称号属性加成、跑商路线、生活技能与藏宝图',
-    target: { page: 'daily' },
-  },
+  { id: 'calc-pet', category: '系统模块', title: '珍兽资质计算器', subtitle: '珍兽 · 计算工具（悟性/灵性正反向推算）', target: { page: 'pets', subTab: 'calc' } },
+  { id: 'calc-wuhun', category: '系统模块', title: '武魂属性计算器', subtitle: '装备 · 计算工具（成长率/合成/拓展属性）', target: { page: 'equipment', subTab: 'calc' } },
+  { id: 'calc-jinghui', category: '系统模块', title: '雕纹精绘消耗计算器', subtitle: '装备 · 计算工具（金蚕丝/灵蚕丝/元宝）', target: { page: 'equipment', subTab: 'calc' } },
+  { id: 'calc-team', category: '系统模块', title: '队伍平均等级计算器', subtitle: '日常 · 计算工具（4次方加权平均等级）', target: { page: 'daily', subTab: 'calc' } },
+  { id: 'calc-dmg', category: '系统模块', title: '全门派伤害计算器', subtitle: '日常 · 计算工具（内外功/属性/抗性/下限/打怪）', target: { page: 'daily', subTab: 'calc' } },
+  { id: 'data-pet-growth', category: '系统模块', title: '珍兽成长率查询与性格概率', subtitle: '珍兽 · 资料查询', target: { page: 'pets', subTab: 'data', highlightName: '成长率查询' } },
+  { id: 'data-beastsoul', category: '系统模块', title: '兽魂升阶与融魂比例', subtitle: '珍兽 · 资料查询', target: { page: 'pets', subTab: 'data', highlightName: '兽魂升阶' } },
+  { id: 'data-wenke', category: '系统模块', title: '雕纹纹刻消耗与收益分析', subtitle: '装备 · 资料查询', target: { page: 'equipment', subTab: 'data', highlightName: '纹刻收益分析' } },
+  { id: 'data-equip-prob', category: '系统模块', title: '手工装备概率与强化', subtitle: '装备 · 资料查询', target: { page: 'equipment', subTab: 'data', highlightName: '手工装备概率' } },
+  { id: 'data-qiqingren', category: '系统模块', title: '七情刃与灵武拓展', subtitle: '装备 · 资料查询', target: { page: 'equipment', subTab: 'data', highlightName: '七情刃说明书' } },
+  { id: 'data-boss-new', category: '系统模块', title: '新副本 BOSS 详细属性（水月山庄等）', subtitle: '副本 · 资料查询', target: { page: 'dungeons', subTab: 'boss', highlightName: '新副本BOSS详细属性' } },
+  { id: 'data-boss-time', category: '系统模块', title: 'BOSS 刷新时间表与掉落', subtitle: '副本 · 资料查询', target: { page: 'dungeons', subTab: 'boss', highlightName: 'BOSS时间表' } },
+  { id: 'data-npc', category: '系统模块', title: 'NPC 与怪物坐标检索', subtitle: '副本 · 9,905 条坐标数据', target: { page: 'dungeons', subTab: 'npc' } },
+  { id: 'data-title', category: '系统模块', title: '称号属性加成总览', subtitle: '日常 · 资料查询', target: { page: 'daily', subTab: 'data', highlightName: '称号属性加成总览' } },
+  { id: 'data-paoshang', category: '系统模块', title: '跑商路线、帮派指南与日常日程', subtitle: '日常 · 资料查询', target: { page: 'daily', subTab: 'data', highlightName: '跑商路线与价格' } },
 ];
 
 export async function getSearchIndex(): Promise<SearchResultItem[]> {

@@ -79,7 +79,9 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
   useEffect(() => {
     if (!initialTarget) return;
     if (initialTarget.sectId) setSelectedSectId(initialTarget.sectId);
-    if (initialTarget.subTab) setSubTab(initialTarget.subTab);
+    if (initialTarget.subTab === 'skills' || initialTarget.subTab === 'wudao') {
+      setSubTab(initialTarget.subTab);
+    }
     if (initialTarget.liupaiId) setSelectedLiupaiId(initialTarget.liupaiId);
     if (initialTarget.wudaoIndex) setSelectedWudaoIndex(initialTarget.wudaoIndex);
     if (initialTarget.highlightName) {
