@@ -11,9 +11,10 @@ import {
   Tab,
   TabList,
   Title2,
+  Tooltip,
   tokens,
 } from '@fluentui/react-components';
-import { Search20Regular } from '@fluentui/react-icons';
+import { Link16Regular, Search20Regular } from '@fluentui/react-icons';
 import {
   getSectSkills,
   getSectsIndex,
@@ -31,6 +32,24 @@ import type {
 interface SkillsModuleProps {
   initialTarget?: NavigationTarget | null;
   onTargetConsumed?: () => void;
+}
+
+interface RelatedWudaoItem {
+  liupaiId: string;
+  liupaiName: string;
+  wudaoIndex: number;
+  wudaoName: string;
+  tierName: string;
+  nodeName: string;
+  description: string;
+  isPassive?: boolean;
+}
+
+interface RelatedSkillItem {
+  xinfaName: string;
+  skillName: string;
+  summary: string;
+  description: string;
 }
 
 export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTargetConsumed }) => {
@@ -100,10 +119,83 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
     return () => clearTimeout(timer);
   }, [highlightName, loading, subTab, selectedLiupaiId, selectedWudaoIndex]);
 
-  const currentSect = useMemo(
-    () => sects.find((s) => s.sect_id === selectedSectId),
-    [sects, selectedSectId],
-  );
+  // Build bidirectional Skill <-> Wudao association maps
+  const { skillToWudaoMap, wudaoToSkillMap } = useMemo(() => {
+    const s2w = new Map<string, RelatedWudaoItem[]>();
+    const w2s = new Map<string, RelatedSkillItem[]>();
+    if (!skillsData || !wudaoData) {
+      return { skillToWudaoMap: s2w, wudaoToSkillMap: w2s };
+    }
+
+    const allSkills: RelatedSkillItem[] = [];
+    for (const xf of skillsData.xinfa) {
+      for (const sk of xf.skills) {
+        allSkills.push({
+          xinfaName: xf.name,
+          skillName: sk.name,
+          summary: sk.summary,
+          description: sk.description,
+        });
+      }
+    }
+
+    const pushS2W = (skillName: string, item: RelatedWudaoItem) => {
+      const list = s2w.get(skillName) || [];
+      list.push(item);
+      s2w.set(skillName, list);
+    };
+
+    for (const lp of wudaoData.liupai) {
+      // Check 流派被动
+      const pMatched: RelatedSkillItem[] = [];
+      for (const sk of allSkills) {
+        if (lp.passive.description.includes(sk.skillName)) {
+          pMatched.push(sk);
+          pushS2W(sk.skillName, {
+            liupaiId: lp.id,
+            liupaiName: lp.name,
+            wudaoIndex: 1,
+            wudaoName: '流派被动',
+            tierName: '',
+            nodeName: lp.passive.name,
+            description: lp.passive.description,
+            isPassive: true,
+          });
+        }
+      }
+      if (pMatched.length > 0) {
+        w2s.set(`passive|${lp.id}`, pMatched);
+      }
+
+      // Check 武道一 ~ 武道四
+      for (const wd of lp.wudao) {
+        for (const tier of wd.tiers) {
+          for (const node of tier.nodes) {
+            const matched: RelatedSkillItem[] = [];
+            for (const sk of allSkills) {
+              if (node.description.includes(sk.skillName)) {
+                matched.push(sk);
+                pushS2W(sk.skillName, {
+                  liupaiId: lp.id,
+                  liupaiName: lp.name,
+                  wudaoIndex: wd.wudao_index,
+                  wudaoName: wd.wudao_name,
+                  tierName: tier.tier_name,
+                  nodeName: node.name,
+                  description: node.description,
+                });
+              }
+            }
+            if (matched.length > 0) {
+              w2s.set(`${lp.id}|${wd.wudao_index}|${node.name}`, matched);
+            }
+          }
+        }
+      }
+    }
+
+    return { skillToWudaoMap: s2w, wudaoToSkillMap: w2s };
+  }, [skillsData, wudaoData]);
 
   const activeLiupai = useMemo(() => {
     if (!wudaoData) return null;
@@ -140,20 +232,63 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
     return `${label}: ${val}%`;
   };
 
+  const jumpToWudao = (item: RelatedWudaoItem) => {
+    setSelectedLiupaiId(item.liupaiId);
+    setSelectedWudaoIndex(item.wudaoIndex);
+    setSubTab('wudao');
+    setHighlightName(item.nodeName);
+  };
+
+  const jumpToSkill = (item: RelatedSkillItem) => {
+    setLocalFilter('');
+    setSubTab('skills');
+    setHighlightName(item.skillName);
+  };
+
+  const renderWudaoTooltipContent = (items: RelatedWudaoItem[]) => (
+    <div style={{ maxWidth: 360, display: 'flex', flexDirection: 'column', gap: 8, padding: '4px 2px' }}>
+      {items.map((w, idx) => (
+        <div
+          key={`${w.liupaiId}-${w.wudaoIndex}-${w.nodeName}-${idx}`}
+          style={{
+            borderBottom: idx < items.length - 1 ? '1px solid rgba(128,128,128,0.25)' : 'none',
+            paddingBottom: idx < items.length - 1 ? 6 : 0,
+          }}
+        >
+          <div style={{ fontWeight: 600, fontSize: 12, marginBottom: 2 }}>
+            [{w.liupaiName} · {w.isPassive ? '流派被动' : `${w.wudaoName} · ${w.tierName}`}] {w.nodeName}
+          </div>
+          <div style={{ fontSize: 12, opacity: 0.9, lineHeight: '1.4' }}>{w.description}</div>
+        </div>
+      ))}
+    </div>
+  );
+
+  const renderSkillTooltipContent = (items: RelatedSkillItem[]) => (
+    <div style={{ maxWidth: 360, display: 'flex', flexDirection: 'column', gap: 8, padding: '4px 2px' }}>
+      {items.map((s, idx) => (
+        <div
+          key={`${s.xinfaName}-${s.skillName}-${idx}`}
+          style={{
+            borderBottom: idx < items.length - 1 ? '1px solid rgba(128,128,128,0.25)' : 'none',
+            paddingBottom: idx < items.length - 1 ? 6 : 0,
+          }}
+        >
+          <div style={{ fontWeight: 600, fontSize: 12, marginBottom: 2 }}>
+            [{s.xinfaName}] {s.skillName}
+            {s.summary ? `（${s.summary}）` : ''}
+          </div>
+          <div style={{ fontSize: 12, opacity: 0.9, lineHeight: '1.4' }}>{s.description}</div>
+        </div>
+      ))}
+    </div>
+  );
+
   return (
     <div style={{ maxWidth: 1180, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 18 }}>
-      {/* Header & Sect Selector */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: 12 }}>
-        <div>
-          <Title2 as="h1" style={{ display: 'block', marginBottom: 4 }}>
-            门派技能与武道修行
-          </Title2>
-          <Caption1 style={{ color: tokens.colorNeutralForeground2 }}>
-            {currentSect
-              ? `${currentSect.sect_name} · ${currentSect.xinfa_count} 心法 · ${currentSect.skill_count} 技能 · 2 流派 × 武道一至四（共 ${currentSect.wudao_node_count} 节点）`
-              : '收录全部十三大门派技能与武道一至四重数据'}
-          </Caption1>
-        </div>
+      {/* Header & Sect Filter */}
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
+        <Title2 as="h1">门派技能与武道修行</Title2>
 
         <SearchBox
           placeholder="在当前门派内筛选技能..."
@@ -205,8 +340,8 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
             setHighlightName('');
           }}
         >
-          <Tab value="skills">门派技能（{skillsData ? skillsData.xinfa.reduce((s, x) => s + x.skills.length, 0) : 0}）</Tab>
-          <Tab value="wudao">武道修行（武道一 ~ 武道四）</Tab>
+          <Tab value="skills">门派技能</Tab>
+          <Tab value="wudao">武道修行</Tab>
         </TabList>
 
         {highlightName && (
@@ -261,6 +396,7 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
                   {xf.skills.map((sk) => {
                     const isHighlighted = highlightName === sk.name;
                     const meta = combatMeta.get(sk.name);
+                    const relatedWudaos = skillToWudaoMap.get(sk.name) || [];
                     return (
                       <div
                         key={sk.name}
@@ -302,12 +438,40 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
                         )}
 
                         <div style={{ minWidth: 0, flex: 1 }}>
-                          <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap', marginBottom: 4 }}>
-                            <span style={{ fontWeight: 600, fontSize: 14 }}>{sk.name}</span>
-                            {sk.summary && (
-                              <Badge size="small" appearance="tint" color="brand">
-                                {sk.summary}
-                              </Badge>
+                          <div
+                            style={{
+                              display: 'flex',
+                              alignItems: 'center',
+                              justifyContent: 'space-between',
+                              gap: 6,
+                              marginBottom: 4,
+                            }}
+                          >
+                            <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+                              <span style={{ fontWeight: 600, fontSize: 14 }}>{sk.name}</span>
+                              {sk.summary && (
+                                <Badge size="small" appearance="tint" color="brand">
+                                  {sk.summary}
+                                </Badge>
+                              )}
+                            </div>
+
+                            {relatedWudaos.length > 0 && (
+                              <Tooltip
+                                relationship="description"
+                                positioning="above"
+                                content={renderWudaoTooltipContent(relatedWudaos)}
+                              >
+                                <Button
+                                  size="small"
+                                  appearance="subtle"
+                                  icon={<Link16Regular />}
+                                  onClick={() => jumpToWudao(relatedWudaos[0])}
+                                  style={{ flexShrink: 0, fontSize: 12, padding: '2px 8px', minHeight: 24 }}
+                                >
+                                  相关武道 ({relatedWudaos.length})
+                                </Button>
+                              </Tooltip>
                             )}
                           </div>
 
@@ -353,6 +517,7 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
               {wudaoData.liupai.map((lp) => {
                 const isSelected = activeLiupai?.id === lp.id;
                 const passiveHighlight = highlightName === lp.passive.name;
+                const relatedSkills = wudaoToSkillMap.get(`passive|${lp.id}`) || [];
                 return (
                   <Card
                     key={lp.id}
@@ -385,16 +550,47 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
                         />
                       )}
                       <div style={{ minWidth: 0, flex: 1 }}>
-                        <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginBottom: 4 }}>
-                          <Subtitle1>{lp.name}</Subtitle1>
-                          {lp.feature && (
-                            <Badge size="small" appearance="tint" color="informative">
-                              {lp.feature}
+                        <div
+                          style={{
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'space-between',
+                            gap: 8,
+                            marginBottom: 4,
+                          }}
+                        >
+                          <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                            <Subtitle1>{lp.name}</Subtitle1>
+                            {lp.feature && (
+                              <Badge size="small" appearance="tint" color="informative">
+                                {lp.feature}
+                              </Badge>
+                            )}
+                            <Badge size="small" appearance="tint" color="brand">
+                              被动：{lp.passive.name}
                             </Badge>
+                          </div>
+
+                          {relatedSkills.length > 0 && (
+                            <Tooltip
+                              relationship="description"
+                              positioning="above"
+                              content={renderSkillTooltipContent(relatedSkills)}
+                            >
+                              <Button
+                                size="small"
+                                appearance="subtle"
+                                icon={<Link16Regular />}
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  jumpToSkill(relatedSkills[0]);
+                                }}
+                                style={{ flexShrink: 0, fontSize: 12, padding: '2px 8px', minHeight: 24 }}
+                              >
+                                相关技能 ({relatedSkills.length})
+                              </Button>
+                            </Tooltip>
                           )}
-                          <Badge size="small" appearance="tint" color="brand">
-                            被动：{lp.passive.name}
-                          </Badge>
                         </div>
                         <Caption1 style={{ color: tokens.colorNeutralForeground2, lineHeight: '1.45', display: 'block' }}>
                           {lp.passive.description}
@@ -439,13 +635,10 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
                       border: `1px solid ${tokens.colorNeutralStroke2}`,
                     }}
                   >
-                    <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}>
+                    <div style={{ display: 'flex', alignItems: 'center', marginBottom: 12 }}>
                       <Badge appearance="filled" color="brand">
                         {tier.tier_name}
                       </Badge>
-                      <Caption1 style={{ color: tokens.colorNeutralForeground3 }}>
-                        本重共 {tier.nodes.length} 个武道节点（同重通常择一修行）
-                      </Caption1>
                     </div>
 
                     <div
@@ -457,6 +650,9 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
                     >
                       {tier.nodes.map((node) => {
                         const isHighlighted = highlightName === node.name;
+                        const relatedSkills = activeLiupai
+                          ? wudaoToSkillMap.get(`${activeLiupai.id}|${activeWudaoSet.wudao_index}|${node.name}`) || []
+                          : [];
                         return (
                           <div
                             key={node.name}
@@ -498,7 +694,36 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
                             )}
 
                             <div style={{ minWidth: 0, flex: 1 }}>
-                              <div style={{ fontWeight: 600, fontSize: 14, marginBottom: 3 }}>{node.name}</div>
+                              <div
+                                style={{
+                                  display: 'flex',
+                                  alignItems: 'center',
+                                  justifyContent: 'space-between',
+                                  gap: 6,
+                                  marginBottom: 3,
+                                }}
+                              >
+                                <span style={{ fontWeight: 600, fontSize: 14 }}>{node.name}</span>
+
+                                {relatedSkills.length > 0 && (
+                                  <Tooltip
+                                    relationship="description"
+                                    positioning="above"
+                                    content={renderSkillTooltipContent(relatedSkills)}
+                                  >
+                                    <Button
+                                      size="small"
+                                      appearance="subtle"
+                                      icon={<Link16Regular />}
+                                      onClick={() => jumpToSkill(relatedSkills[0])}
+                                      style={{ flexShrink: 0, fontSize: 12, padding: '2px 8px', minHeight: 24 }}
+                                    >
+                                      相关技能 ({relatedSkills.length})
+                                    </Button>
+                                  </Tooltip>
+                                )}
+                              </div>
+
                               {node.requirement && (
                                 <Badge
                                   size="small"
