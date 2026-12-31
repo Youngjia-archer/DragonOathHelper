@@ -1,0 +1,841 @@
+{
+  "sect_id": "murong",
+  "sect_name": "慕容",
+  "liupai": [
+    {
+      "id": "liupai_1",
+      "name": "流派一（借力流）",
+      "feature": "",
+      "passive": {
+        "name": "武道精要：命不由天",
+        "description": "借力返施的冷却时间改为10秒",
+        "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill8.png",
+        "icon_local": "data/sects/murong/icons/wudao/nf_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/index.html",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "柳拂衣·神威",
+                  "requirement": "",
+                  "description": "柳拂衣增加的内功攻击额外增加100%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd1_1_1.png"
+                },
+                {
+                  "name": "风云流转",
+                  "requirement": "",
+                  "description": "气定六合的冷却时间减少10秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "伤心剑",
+                  "requirement": "需将柳拂衣·神威修行至5级",
+                  "description": "心剑交融的破绽状态额外使目标降低10%的内外功防御",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd1_2_1.png"
+                },
+                {
+                  "name": "岁岁年年",
+                  "requirement": "需将柳拂衣·神威修行至5级",
+                  "description": "天增岁月对自身释放时，额外增加自身2.5%血上限",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd1_2_2.png"
+                },
+                {
+                  "name": "怒剑随心",
+                  "requirement": "需将风云流转修行至5级",
+                  "description": "受到会心攻击时，心剑交融触发借力几率提高至45%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "君子剑",
+                  "requirement": "需将伤心剑修行至5级",
+                  "description": "受到拥有心剑交融破绽状态的目标攻击时，若没触发借力效果，则有20%概率恢复该伤害10%的血量",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd1_3_1.png"
+                },
+                {
+                  "name": "江山几度",
+                  "requirement": "",
+                  "description": "剑锁江山额外增加500点玄攻击",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "弱柳凭风",
+                  "requirement": "",
+                  "description": "心剑交融状态下，柳拂衣攻击非玩家目标时，有20%概率触发借力效果",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd1_4_1.png"
+                },
+                {
+                  "name": "风云再起",
+                  "requirement": "",
+                  "description": "使用借力返施时，减少横剑疆场5秒冷却时间",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd1_4_2.png"
+                },
+                {
+                  "name": "借力打力",
+                  "requirement": "",
+                  "description": "受到攻击触发借力效果时，对该伤害来源的目标造成此次伤害10%的直接伤害",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/index.html",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "柳拂衣·滞脉",
+                  "requirement": "",
+                  "description": "柳拂衣攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd2_1_1.png"
+                },
+                {
+                  "name": "柳拂衣·攻心",
+                  "requirement": "",
+                  "description": "柳拂衣对目标造成的内功攻击伤害增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "断情剑",
+                  "requirement": "需将柳拂衣·滞脉修行至5级",
+                  "description": "横剑疆场造成的伤害提高25%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd2_2_1.png"
+                },
+                {
+                  "name": "剑锋耀芒",
+                  "requirement": "",
+                  "description": "横剑疆场造成的会心一击伤害提高100%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd2_2_2.png"
+                },
+                {
+                  "name": "心潮澎湃",
+                  "requirement": "需将柳拂衣·攻心修行至5级",
+                  "description": "击鼓令额外使自身的内功攻击增加原效果的50%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "静水深流",
+                  "requirement": "",
+                  "description": "触发借力效果时，减少借力返施1秒的冷却时间",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd2_3_1.png"
+                },
+                {
+                  "name": "剑随朗日",
+                  "requirement": "",
+                  "description": "心剑交融触发借力效果的概率增加10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "风卷行云",
+                  "requirement": "",
+                  "description": "主动技，15米释放距离，对敌对目标使用，吸取对方精力，使目标移动速度降低25%，自身移动速度提高25%，持续10秒，冷却时间150秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd2_4_1.png"
+                },
+                {
+                  "name": "流风化羽",
+                  "requirement": "",
+                  "description": "主动技，自身移动速度提高45%，自身伤害提高2.5%，持续8秒，冷却120秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd2_4_2.png"
+                },
+                {
+                  "name": "俱寂无声",
+                  "requirement": "",
+                  "description": "主动技，10米释放距离，使目标定身5秒，冷却150秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/index.html",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "化气纵横",
+                  "requirement": "",
+                  "description": "化气式的命中率提高10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd3_1_1.png"
+                },
+                {
+                  "name": "踏破虚空",
+                  "requirement": "",
+                  "description": "破天式的飞剑追击敌对目标，释放破天式时有100%的概率立即召唤一把飞剑，该飞剑有50%概率造成麻痹效果。",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "来者可追",
+                  "requirement": "需将化气纵横修行至5级",
+                  "description": "化气式的冷却时间减少180秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd3_2_1.png"
+                },
+                {
+                  "name": "问心无愧",
+                  "requirement": "",
+                  "description": "七霞映日额外使自身受到的会心伤害降低10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd3_2_2.png"
+                },
+                {
+                  "name": "锁清风",
+                  "requirement": "需将踏破虚空修行至5级",
+                  "description": "破天式飞剑额外造成30%减速，持续时间1.5秒，同时目标无法使用除轻功外的位移技能",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "白羽流星",
+                  "requirement": "",
+                  "description": "破天式状态期间受到攻击时，有25%概率额外召唤1把飞剑，该效果每2秒最多触发1次",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd3_3_1.png"
+                },
+                {
+                  "name": "剑吞日月",
+                  "requirement": "",
+                  "description": "破天式的飞剑每对1个目标造成伤害，减少破天式2秒的冷却时间",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "奋烈有时",
+                  "requirement": "",
+                  "description": "使用化气式时，有25%概率清除化气式的冷却时间",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd3_4_1.png"
+                },
+                {
+                  "name": "无量剑",
+                  "requirement": "",
+                  "description": "心剑交融状态下，破天式的飞剑命中目标时，若自身没有借力状态，则有50%概率使自己获得借力状态，并减少借力返施5秒冷却时间",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd3_4_2.png"
+                },
+                {
+                  "name": "剑影留痕",
+                  "requirement": "",
+                  "description": "破天式的飞剑命中目标时，给予目标一个状态：受到自身破天式的伤害时，额外附带释放者15%普通攻击的伤害，持续7秒，最多叠加4次",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/index.html",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "有情剑",
+                  "requirement": "",
+                  "description": "使用横剑疆场后，自身恢复该次伤害5%的血量，对非玩家目标使用时，恢复的血量降低。",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd4_1_1.png"
+                },
+                {
+                  "name": "又逢君",
+                  "requirement": "",
+                  "description": "借力返施的冷却时间减少2秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd4_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "畏少年",
+                  "requirement": "",
+                  "description": "气定六合的影响目标减少为5个，使目标获得状态，对自身造成的伤害减少5%，持续10秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd4_2_1.png"
+                },
+                {
+                  "name": "独立不惧",
+                  "requirement": "",
+                  "description": "自身血量低于50%时，心剑交融触发借力效果的概率提高5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd4_2_2.png"
+                },
+                {
+                  "name": "吞花卧酒",
+                  "requirement": "",
+                  "description": "自身存在借力状态时，如果再次触发借力状态，则额外获得一个效果：使下次借力返施的最终伤害额外增加15%，最多叠加3层，持续5秒，生效后消失",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd4_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "常相见",
+                  "requirement": "",
+                  "description": "若化气式的目标为玩家，有50%概率使其65级门派技能进入冷却，若目标的该技能已进入冷却，则使其重新开始计时",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd4_3_1.png"
+                },
+                {
+                  "name": "落绮濯衣",
+                  "requirement": "",
+                  "description": "七霞映日额外使自身受到的会心伤害减少15%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd4_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "归一剑",
+                  "requirement": "需将白羽流星修行至5级",
+                  "description": "白羽流星效果召唤的飞剑不会立即飞出，当破天式结束时，所有飞剑合为1把并优先追击当前选择的敌对目标，一段时间后爆炸，对周围7米最多5个目标造成飞剑数*普通攻击60%的伤害",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd4_4_1.png"
+                },
+                {
+                  "name": "妄生颠倒",
+                  "requirement": "",
+                  "description": "使用星河虹吸后自身获得一个状态：受到伤害时，若自身没有借力状态，则心剑交融触发借力效果，且有25%概率减少借力返施5秒的冷却时间",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd4_4_2.png"
+                },
+                {
+                  "name": "白刃托身",
+                  "requirement": "",
+                  "description": "借力返施命中目标后，有25%概率给目标一个效果：使目标下次受到自身借力返施的伤害提高35%，命中后消失，持续15秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-nf-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/nf_wd4_4_3.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liupai_2",
+      "name": "流派二（蓄气流）",
+      "feature": "",
+      "passive": {
+        "name": "武道精要：俯仰自得",
+        "description": "使用柳拂衣时，减少彼行我释和春光四沐的冷却时间2秒，会心时额外减少1秒。蓄气欲雨状态下，受到麻痹或封印的控制效果时，有概率触发随机的蓄气状态",
+        "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill9.png",
+        "icon_local": "data/sects/murong/icons/wudao/ys_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/index.html",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "柳拂衣·神威",
+                  "requirement": "",
+                  "description": "柳拂衣增加的内功攻击额外增加100%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd1_1_1.png"
+                },
+                {
+                  "name": "气贯八方",
+                  "requirement": "",
+                  "description": "气定六合的影响范围增加2米",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "山雨欲来",
+                  "requirement": "需将柳拂衣·神威修行至5级",
+                  "description": "蓄云欲雨触发蓄气状态的几率提升5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd1_2_1.png"
+                },
+                {
+                  "name": "天涯倦客",
+                  "requirement": "需将柳拂衣·神威修行至5级",
+                  "description": "重云掩日触发虚弱的概率提升25%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd1_2_2.png"
+                },
+                {
+                  "name": "解春愁",
+                  "requirement": "需将气贯八方修行至5级",
+                  "description": "在自身释放的七霞映日状态下，受到控制时，减少春光四沐10秒的冷却时间",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "凌云破空",
+                  "requirement": "",
+                  "description": "凌神式的距离增加至15米",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd1_3_1.png"
+                },
+                {
+                  "name": "春日宴",
+                  "requirement": "需将解春愁修行至5级",
+                  "description": "春光四沐有75%概率额外解除一个不良状态",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "倒行逆施",
+                  "requirement": "",
+                  "description": "彼行我释可以在被控制时使用。使用时，如果自身被控，则有50%概率解除自身的随机一个控制效果",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd1_4_1.png"
+                },
+                {
+                  "name": "厚德载物",
+                  "requirement": "需将春日宴修行至5级",
+                  "description": "15米范围内受到七霞映日效果的队友被控制时，有15%概率使该控制目标变为自己，并减少20秒春光四沐的冷却时间",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd1_4_2.png"
+                },
+                {
+                  "name": "震激风雷",
+                  "requirement": "需将春日宴修行至5级",
+                  "description": "使用门派技能解除自身控制状态时，恢复自身150点怒气",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-1.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/index.html",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "柳拂衣·滞脉",
+                  "requirement": "",
+                  "description": "柳拂衣攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd2_1_1.png"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "",
+                  "description": "受到其他玩家的内外功伤害降低5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "阴阳往复",
+                  "requirement": "需将柳拂衣·滞脉修行至5级",
+                  "description": "气定六合的冷却时间减少20秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd2_2_1.png"
+                },
+                {
+                  "name": "寂海生澜",
+                  "requirement": "",
+                  "description": "释放门派控制技能或破天式飞剑命中目标后，使自身造成的伤害提高7.5%，持续10秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd2_2_2.png"
+                },
+                {
+                  "name": "山河不复",
+                  "requirement": "需将固若金汤修行至5级",
+                  "description": "剑锁江山会心时，触发散攻的几率提升至60%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "流水无定",
+                  "requirement": "",
+                  "description": "气定六合每命中1个目标，减少气定六合1秒冷却",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd2_3_1.png"
+                },
+                {
+                  "name": "待时而动",
+                  "requirement": "",
+                  "description": "彼行我释释放后，恢复自身5%的血量",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "风卷行云",
+                  "requirement": "",
+                  "description": "主动技，15米释放距离，对敌对目标使用，吸取对方精力，使目标移动速度降低25%，自身移动速度提高25%，持续10秒，冷却时间150秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd2_4_1.png"
+                },
+                {
+                  "name": "流风化羽",
+                  "requirement": "",
+                  "description": "主动技，自身移动速度提高45%，自身伤害提高2.5%，持续8秒，冷却120秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd2_4_2.png"
+                },
+                {
+                  "name": "俱寂无声",
+                  "requirement": "",
+                  "description": "主动技，10米释放距离，使目标定身5秒，冷却150秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-2.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/index.html",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "来去如风",
+                  "requirement": "",
+                  "description": "使用探营取将后，自身获得30%加速，持续5秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd3_1_1.png"
+                },
+                {
+                  "name": "飞剑逐踪",
+                  "requirement": "",
+                  "description": "破天式召唤的飞剑的索敌范围减少为8米，并追击玩家目标",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "剑意茫茫",
+                  "requirement": "",
+                  "description": "七霞映日额外使范围内最多6个敌对目标受到自身的伤害提升5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd3_2_1.png"
+                },
+                {
+                  "name": "白日神殇",
+                  "requirement": "",
+                  "description": "重云掩日触发虚弱状态时，有100%概率使目标受到的内功伤害增加30%，持续15秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd3_2_2.png"
+                },
+                {
+                  "name": "晚夜何长",
+                  "requirement": "需将飞剑逐踪修行至5级",
+                  "description": "破天式飞剑命中时，有50%概率使麻痹时间增加0.3秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "偶定花前",
+                  "requirement": "",
+                  "description": "凌神式有50%概率使目标定身2秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd3_3_1.png"
+                },
+                {
+                  "name": "朗月入怀",
+                  "requirement": "需将晚夜何长修行至5级",
+                  "description": "使用破天式时，有100%概率立即召唤一把飞剑",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "公子无双",
+                  "requirement": "",
+                  "description": "拥有蓄气状态时，有30%概率抵御一个控制效果，每个蓄气状态最多生效一次",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd3_4_1.png"
+                },
+                {
+                  "name": "日月任我攀",
+                  "requirement": "",
+                  "description": "星河虹吸对玩家释放时，定身效果提升到12秒，且无法被门派常规技能驱散，并对目标释放虹吸之线，当目标与自身距离超过10米时，虹吸之线断裂并散攻目标3秒，虹吸之线持续15秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd3_4_2.png"
+                },
+                {
+                  "name": "抱剑同酣",
+                  "requirement": "",
+                  "description": "星河虹吸额外召唤1把飞剑环绕目标，该飞剑每2秒对目标周围5米范围内的最多3个敌对目标造成1次30%普攻伤害并有100%概率使其麻痹1秒，状态持续6秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-3.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/index.html",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "托体同山阿",
+                  "requirement": "需将日月任我攀修行至5级",
+                  "description": "虹吸之线连线期间每秒吸取对方20点怒气，若目标死亡，使自身额外恢复200点怒气",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd4_1_1.png"
+                },
+                {
+                  "name": "水连天",
+                  "requirement": "",
+                  "description": "俯仰自得减少的冷却时间增加50%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd4_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "弑神闪",
+                  "requirement": "需将偶定花前修行至5级",
+                  "description": "凌神式的冷却时间增加14秒，效果修改为：点选地面，瞬间移动到目的地，并对周围3米范围内最多3个目标进行一次攻击，造成60%普通攻击的伤害",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd4_2_1.png"
+                },
+                {
+                  "name": "飞剑曳影",
+                  "requirement": "",
+                  "description": "破天式召唤飞剑时，有25%概率额外召唤1把，但该飞剑不会使目标麻痹",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd4_2_2.png"
+                },
+                {
+                  "name": "物外光阴",
+                  "requirement": "",
+                  "description": "使用星河虹吸后，减少探营取将30秒的冷却时间",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd4_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "南风知我意",
+                  "requirement": "需将公子无双修行至5级",
+                  "description": "公子无双免疫控制时，减少彼行我释和春光四沐10秒的冷却时间",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd4_3_1.png"
+                },
+                {
+                  "name": "顺意而回",
+                  "requirement": "",
+                  "description": "彼行我释的冷却时间减少30秒，该武道升至五级后，蓄气状态可被覆盖，覆盖的顺序为封穴，失明，散攻，围困，昏睡，定身",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd4_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "奉雪掬霜",
+                  "requirement": "需将南风知我意修行至5级",
+                  "description": "触发蓄气时，有15%概率使该控制效果的来源获得对应的彼行我释控制效果，同时清除自身的蓄气状态。本效果每30秒最多触发一次",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd4_4_1.png"
+                },
+                {
+                  "name": "云归海",
+                  "requirement": "",
+                  "description": "春光四沐的冷却时间减少30秒，升至五级后，受到控制时有35%概率免疫此次控制效果，并使春光四沐进入5秒冷却，该效果每60秒只能生效一次",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd4_4_2.png"
+                },
+                {
+                  "name": "乘月返真",
+                  "requirement": "",
+                  "description": "使用星河虹吸后获得一个10秒的状态：受到部分控制效果时，减少该效果1秒持续时间，最多减少2秒，并有15%概率直接免疫该控制效果。免疫效果最多生效1次。",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/wd-ys-4.png",
+                  "icon_local": "data/sects/murong/icons/wudao/ys_wd4_4_3.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

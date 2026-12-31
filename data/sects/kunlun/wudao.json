@@ -1,0 +1,841 @@
+{
+  "sect_id": "kunlun",
+  "sect_name": "昆仑",
+  "liupai": [
+    {
+      "id": "zhanwang",
+      "name": "斩妄",
+      "feature": "PVE/属性增伤",
+      "passive": {
+        "name": "杀意凝锋",
+        "description": "杀意·一阶至杀意·四阶期间造成的属性攻伤害增加25%（对怪物造成伤害时，修改为增加20%）",
+        "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/jnic1.png",
+        "icon_local": "data/sects/kunlun/icons/wudao/jn-box1_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/bc25smkl/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "无情剑·神威",
+                  "requirement": "",
+                  "description": "无情剑增加的内功攻击额外增加100%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a1.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_1.png"
+                },
+                {
+                  "name": "孤玄剑意",
+                  "requirement": "",
+                  "description": "昆仑剑气增加的玄攻击额外增加20%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a2.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "杀生一念",
+                  "requirement": "需将无情剑·神威修行至5级",
+                  "description": "杀生无忍造成虚弱的概率增加10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a3.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_3.png"
+                },
+                {
+                  "name": "剑指山河",
+                  "requirement": "需将无情剑·神威修行至5级",
+                  "description": "昆仑剑气造成的伤害提高15%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a4.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_4.png"
+                },
+                {
+                  "name": "快意红尘",
+                  "requirement": "需将孤玄剑意修行至5级",
+                  "description": "剑渡红尘·止的冷却时间降低5秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a5.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "剑意孤鸣",
+                  "requirement": "",
+                  "description": "混沌剑阵如果只命中一个目标，则激活混沌剑阵·执的概率提高5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a6.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_6.png"
+                },
+                {
+                  "name": "剑阵断月",
+                  "requirement": "",
+                  "description": "混沌剑阵造成的伤害提高10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a7.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "山高目远",
+                  "requirement": "",
+                  "description": "自身受到千峰誓效果时，额外使会心增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a8.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_8.png"
+                },
+                {
+                  "name": "静心藏锋",
+                  "requirement": "",
+                  "description": "宁心状态下，杀意·一阶至四阶增加的属性伤害额外增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a9.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_9.png"
+                },
+                {
+                  "name": "宁心止戈",
+                  "requirement": "",
+                  "description": "宁心状态下，杀意·一阶至四阶时受到的伤害减少7.5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a10.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_10.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/bc25smkl/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "无情剑·滞脉",
+                  "requirement": "",
+                  "description": "无情剑攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a11.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_11.png"
+                },
+                {
+                  "name": "无情剑·攻心",
+                  "requirement": "",
+                  "description": "无情剑对目标造成的内功攻击伤害增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a12.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_12.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "阴阳化玄",
+                  "requirement": "需将无情剑·滞脉修行至5级",
+                  "description": "阴阳为敕增加的玄攻击额外增加400点",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a13.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_13.png"
+                },
+                {
+                  "name": "心浊气衰",
+                  "requirement": "",
+                  "description": "举世皆浊命中非玩家目标时，使其内外功攻击降低10%，持续10秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a14.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_14.png"
+                },
+                {
+                  "name": "疏影凝锋",
+                  "requirement": "需将无情剑·攻心修行至5级",
+                  "description": "混沌剑阵·执若打中3个以下时，会心率额外增加10%，否则降低5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a15.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_15.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "杀心砺刃",
+                  "requirement": "",
+                  "description": "使用杀意涌现或杀意觉醒后，使自身获得一个5秒的状态：下一个释放的无情剑造成的伤害提高30%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a16.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_16.png"
+                },
+                {
+                  "name": "怒涌寒峰",
+                  "requirement": "",
+                  "description": "寒山倾每命中一个目标，获得10点怒气",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a17.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_17.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "主动技，使自身会心一击伤害提高20%，持续8秒。冷却时间150秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a18.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_18.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "主动技，使自身会心提高10%，持续8秒。冷却时间150秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a19.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_19.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "主动技，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a20.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_20.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/bc25smkl/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "肃杀四方",
+                  "requirement": "",
+                  "description": "剑渡红尘·止的攻击目标数量有100%概率增加2个",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a21.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_21.png"
+                },
+                {
+                  "name": "此身淹留",
+                  "requirement": "",
+                  "description": "剑渡红尘造成的定身时间增加1秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a22.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_22.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "物华休",
+                  "requirement": "需将肃杀四方修行至5级",
+                  "description": "杀生无忍的虚弱有50%概率额外降低5%会心防御",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a23.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_23.png"
+                },
+                {
+                  "name": "战意磨锋",
+                  "requirement": "",
+                  "description": "混沌剑阵·执在杀意·四阶及以上时，触发混沌剑阵·极的概率提升10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a24.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_24.png"
+                },
+                {
+                  "name": "病骨支离",
+                  "requirement": "需将此身淹留修行至5级",
+                  "description": "杀生无忍的虚弱持续时间增加2.5秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a25.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_25.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "剑挑千钧",
+                  "requirement": "",
+                  "description": "混沌剑阵·极造成的伤害提高10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a26.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_26.png"
+                },
+                {
+                  "name": "杀伐果断",
+                  "requirement": "",
+                  "description": "混沌剑阵及其变化技能每击杀一个目标，减少混沌剑阵5秒的冷却时间。击杀怪物时减少的时间减少一半",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a27.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_27.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "刃心无忍",
+                  "requirement": "",
+                  "description": "对怪物造成伤害时，获得的怒气增加15%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a28.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_28.png"
+                },
+                {
+                  "name": "潮信急",
+                  "requirement": "",
+                  "description": "怒海扬波获得怒气减少50点，冷却时间减少30秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a29.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_29.png"
+                },
+                {
+                  "name": "怒海浮沉",
+                  "requirement": "",
+                  "description": "使用怒海扬波后，使自身获得怒气的效率增加30%，持续10秒 小提示:引怒寒凌的回怒效果不受影响",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a30.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_30.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/bc25smkl/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "刃照雷影",
+                  "requirement": "",
+                  "description": "剑渡红尘的定身效果有10%概率变为麻痹",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a31.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_31.png"
+                },
+                {
+                  "name": "刃无心",
+                  "requirement": "",
+                  "description": "剑渡红尘及其变化技能的会心一击率增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a32.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_32.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "杀心长存",
+                  "requirement": "",
+                  "description": "使用杀意涌现及其变化技能获得的免疫打怒效果增加3秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a33.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_33.png"
+                },
+                {
+                  "name": "斩落月",
+                  "requirement": "",
+                  "description": "以杀止杀的会心一击率增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a34.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_34.png"
+                },
+                {
+                  "name": "阴阳缚影",
+                  "requirement": "",
+                  "description": "阴阳为敕的封印概率增加10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a35.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_35.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "怒极山倾",
+                  "requirement": "",
+                  "description": "杀意·三阶及以上时，寒山倾的会心一击率增加10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a36.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_36.png"
+                },
+                {
+                  "name": "追影逐光",
+                  "requirement": "",
+                  "description": "杀意·一阶及以上时，无情剑的命中率增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a37.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_37.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "愤意不平",
+                  "requirement": "",
+                  "description": "以杀止杀消耗的怒气减少10点",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a38.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_38.png"
+                },
+                {
+                  "name": "血涌云天",
+                  "requirement": "",
+                  "description": "在同一杀意阶段，每释放一次以杀止杀，增加其5%的伤害，最多增加4次",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a39.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_39.png"
+                },
+                {
+                  "name": "战心长啸",
+                  "requirement": "",
+                  "description": "以杀止杀击杀目标后，恢复25点怒气",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/a40.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/zhanwang_40.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuxiao",
+      "name": "怒啸",
+      "feature": "PVP/机动爆发",
+      "passive": {
+        "name": "怒涛逐风",
+        "description": "使用杀意涌现进入杀意状态后，获得50点怒气，且极致杀意状态下移动速度增加100%",
+        "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/jnic2.png",
+        "icon_local": "data/sects/kunlun/icons/wudao/jn-box2_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/bc25smkl/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "无情剑·神威",
+                  "requirement": "",
+                  "description": "无情剑增加的内功攻击额外增加100%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b1.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_1.png"
+                },
+                {
+                  "name": "寒山镇怒",
+                  "requirement": "",
+                  "description": "寒山倾的封印满怒效果增加0.5秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b2.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "剑意随风",
+                  "requirement": "需将无情剑·神威修行至5级",
+                  "description": "退出极致杀意状态后获得50%的加速效果，持续5秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b33.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_3.png"
+                },
+                {
+                  "name": "怒海横舟",
+                  "requirement": "需将无情剑·神威修行至5级",
+                  "description": "杀意状态下，受到怒气减少效果时，单次最多减少150点怒气，且3秒内不会再次受到怒气减少效果",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b34.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_4.png"
+                },
+                {
+                  "name": "烟消云散",
+                  "requirement": "需将寒山镇怒修行至5级",
+                  "description": "未击杀目标而退出极致杀意状态后获得300点怒气",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b35.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "杀心无界",
+                  "requirement": "",
+                  "description": "杀意状态下获得的属性伤害增加效果提升25% <br>小提示：变成技能本身数值的125%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b6.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_6.png"
+                },
+                {
+                  "name": "涤尘生息",
+                  "requirement": "",
+                  "description": "清明不坠成功清除负面状态后，每清除一个恢复5%的血量，单次最多恢复10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b7.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "怒心不已",
+                  "requirement": "",
+                  "description": "杀意状态下，受到的怒气减少效果降低50%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b8.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_8.png"
+                },
+                {
+                  "name": "浴血无痕",
+                  "requirement": "",
+                  "description": "杀意状态下，受到的伤害减少5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b9.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_9.png"
+                },
+                {
+                  "name": "斩魄贯虹",
+                  "requirement": "",
+                  "description": "极致杀意状态下，使自身的会心率增加2.5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b10.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_10.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/bc25smkl/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "无情剑·滞脉",
+                  "requirement": "",
+                  "description": "无情剑攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b11.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_11.png"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "",
+                  "description": "受到玩家的内外功伤害降低5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b12.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_12.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "潮音入韵",
+                  "requirement": "需将无情剑·滞脉修行至5级",
+                  "description": "沧海谣的命中率增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b13.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_13.png"
+                },
+                {
+                  "name": "剑阵摧天",
+                  "requirement": "",
+                  "description": "混沌剑阵·极的会心一击伤害增加10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b14.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_14.png"
+                },
+                {
+                  "name": "剑不留行",
+                  "requirement": "",
+                  "description": "杀意涌现的冷却时间减少1秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b32.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_15.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "洪波涌起",
+                  "requirement": "",
+                  "description": "怒海杨波获得的怒气增加400点",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b29.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_16.png"
+                },
+                {
+                  "name": "静水藏锋",
+                  "requirement": "",
+                  "description": "使用怒海扬波时，若自身杀意处于三阶以下则会直接进入杀意·三阶状态。使用后15秒内不会因怒气不足而降低至杀意·三阶以下，结束后若不处于极致杀意状态且怒气不足600点，则按照当前怒气值回到对应杀意阶段",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b29.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_17.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "主动技，使自身会心一击伤害提高20%，持续8秒。冷却时间150秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b18.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_18.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "主动技，使自身会心提高10%，持续8秒。冷却时间150秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b19.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_19.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "主动技，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b20.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_20.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/bc25smkl/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "剑锋长鸣",
+                  "requirement": "",
+                  "description": "极致杀意状态下，以杀止杀的攻击距离提高5米",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b21.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_21.png"
+                },
+                {
+                  "name": "风起回春",
+                  "requirement": "",
+                  "description": "杀意·三阶及以上时，风痕残印回到原处后额外恢复造成伤害2%的血量",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b22.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_22.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "晚来风急",
+                  "requirement": "需将剑锋长鸣修行至5级",
+                  "description": "退出极致杀意状态后，减少风痕残印15秒的冷却时间",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b23.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_23.png"
+                },
+                {
+                  "name": "身绊红尘",
+                  "requirement": "",
+                  "description": "剑渡红尘触发定身的概率提高10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b24.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_24.png"
+                },
+                {
+                  "name": "斩情断意",
+                  "requirement": "需将风起回春修行至5级",
+                  "description": "杀意·三阶和极致杀意状态下，昆仑剑气的会心一击率额外增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b25.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_25.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "沁雪寒心",
+                  "requirement": "",
+                  "description": "寒山倾的封印满怒效果增加1秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b26.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_26.png"
+                },
+                {
+                  "name": "落刃归心",
+                  "requirement": "",
+                  "description": "使用杀意涌现或杀意觉醒后获得的护盾量额外增加血上限的3%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b9.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_27.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "孤峰静雪",
+                  "requirement": "",
+                  "description": "望峰息心改为消耗150点怒气。当怒气不足时，每少50点怒气就减少20%生效概率",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b28.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_28.png"
+                },
+                {
+                  "name": "杀心无羁",
+                  "requirement": "",
+                  "description": "使用杀意涌现或杀意觉醒后，使自身获得一个5秒的状态：下一个释放的无情剑造成的会心一击率增加10%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b17.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_29.png"
+                },
+                {
+                  "name": "无我之境",
+                  "requirement": "",
+                  "description": "敛神的免疫控制效果增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b30.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_30.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/bc25smkl/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "积怨成怒",
+                  "requirement": "",
+                  "description": "因受到打怒效果使杀意阶段降低时，获得20点怒气",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b31.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_31.png"
+                },
+                {
+                  "name": "雪连峰",
+                  "requirement": "需将固若金汤修行至5级",
+                  "description": "寒山倾的冷却时间减少10秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b15.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_32.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "渡世剑诀",
+                  "requirement": "",
+                  "description": "剑渡红尘及其变化技能增加的内功攻击增加1000点",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b3.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_33.png"
+                },
+                {
+                  "name": "剑鸣惑心",
+                  "requirement": "",
+                  "description": "拥有昆仑剑气·乱给予的迷乱效果的目标对自身造成伤害的概率增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b4.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_34.png"
+                },
+                {
+                  "name": "剑意弑心",
+                  "requirement": "",
+                  "description": "剑渡红尘及其变化技能的命中率增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b5.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_35.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "勇者易胜",
+                  "requirement": "",
+                  "description": "当在狭路相逢及其变化技能中获胜时，命中率增加5%，持续10秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b36.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_36.png"
+                },
+                {
+                  "name": "霜刃饮血",
+                  "requirement": "",
+                  "description": "使用狭路相逢·噬杀死对方后恢复的血量增加5%",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b37.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_37.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "尘世本浊",
+                  "requirement": "",
+                  "description": "每有一阶杀意，减少举世皆浊施加痴妄状态的怒气需求30点",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b38.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_38.png"
+                },
+                {
+                  "name": "日月为牢",
+                  "requirement": "需将勇者易胜修行至5级",
+                  "description": "狭路相逢及其变化技能对目标造成的控制时间增加0.5秒",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b39.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_39.png"
+                },
+                {
+                  "name": "祝东风",
+                  "requirement": "需将霜刃饮血修行至5级",
+                  "description": "使用风痕残印留下残影后，自身将获得10秒的20%减伤效果；风痕残印状态持续期间，进入残影5米范围内的最多5个队友将获得10秒的释放者血上限10%的护盾（释放者无法获得，且每个玩家只能从单个残影处获得1次护盾）",
+                  "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/wdicon/b40.png",
+                  "icon_local": "data/sects/kunlun/icons/wudao/nuxiao_40.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

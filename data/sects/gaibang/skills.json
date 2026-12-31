@@ -1,0 +1,238 @@
+{
+  "sect_id": "gaibang",
+  "sect_name": "丐帮",
+  "source_url": "https://tlhj.changyou.com/data/equip/gbzd.shtml",
+  "xinfa": [
+    {
+      "name": "太祖长拳",
+      "description": "当朝太祖赵匡胤所创拳法，在大宋最为流行。修习之后可以提升丐帮弟子的命中率。",
+      "skills": [
+        {
+          "name": "蟠龙击",
+          "summary": "丐帮弟子的入门功夫。使用之后可以连续对目标造成伤害。",
+          "description": "单体近身攻击 增加外功攻击，击中获得1个连击点",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_1.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/01.jpg"
+        },
+        {
+          "name": "千里横行",
+          "summary": "横行千里，所向披靡的王道功夫。使用之后可以对近身多个敌人造成大量伤害。",
+          "description": "范围攻击 自身周围8米范围内，最多15个目标，外功攻击增加",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_2.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/02.jpg"
+        },
+        {
+          "name": "如影随形",
+          "summary": "丐帮弟子给予朋友的关怀，使用之后可以提升友方目标的身法。",
+          "description": "单体强化 增加目标身法",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang_6.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/03.jpg"
+        }
+      ]
+    },
+    {
+      "name": "地堂功",
+      "description": "江湖上各种下盘功夫的大杂烩，包含转守为攻，死里逃生等很多简朴实用的招式。修习之后可以提升丐帮弟子的闪避率。",
+      "skills": [
+        {
+          "name": "冲阵斩将",
+          "summary": "丐帮绝技之一，是奚三祁长老的得意功夫。使用之后可以对目标造成大量毒属性伤害。",
+          "description": "单体近身攻击 毒攻击增加",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_3.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/04.jpg"
+        },
+        {
+          "name": "八步赶蟾",
+          "summary": "武林中极为经典的地堂轻功。使用之后传说可以八步之内追上月中金蟾。",
+          "description": "状态 提高自身移动速度",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_4.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/05.jpg"
+        },
+        {
+          "name": "雪泥鸿爪",
+          "summary": "突如其来的一击，如雪泥鸿爪，了无痕迹。使用之后可以使目标陷入散功状态。",
+          "description": "单体近身技能 使目标散功，持续数秒，散功状态下可以移动，但无法使用技能",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_5.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/06.jpg"
+        },
+        {
+          "name": "粘衣十八跌",
+          "summary": "丐帮绝技之一，是白世镜长老的得意功夫。使用之后可以提升附近队友的闪避率。",
+          "description": "群体强化 自身周围7米，有效人数12，队友(包括自己)闪避增加",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_6.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/07.jpg"
+        }
+      ]
+    },
+    {
+      "name": "降龙十八掌上卷",
+      "description": "天下阳刚第一的掌法，丐帮世代相传。降龙十八掌上卷注重顺势而发，势不可挡。修习之后可以提升丐帮弟子的生命力。",
+      "skills": [
+        {
+          "name": "飞龙在天",
+          "summary": "降龙十八掌第二掌，双掌连环，令敌人避无可避。使用之后可以对目标造成大量伤害。",
+          "description": "单体攻击 直接对目标造成额外直接伤害",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_7.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/08.jpg"
+        },
+        {
+          "name": "潜龙勿用",
+          "summary": "降龙十八掌第四掌，掌风凌厉，刺人双目。使用之后可以使近身多个敌人陷入失明状态。",
+          "description": "群体攻击 令自身周围5米范围内，最多4个目标失明，持续数秒，失明状态下无法进行任何操作，会在一定区域内随机移动",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_8.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/09.jpg"
+        },
+        {
+          "name": "见龙在田",
+          "summary": "降龙十八掌第九掌，可以震伤敌人心脉。使用之后可以使你获得见龙在田状态，以后攻击目标时可以使其陷入中毒状态。",
+          "description": "上毒状态 该状态下攻击能使目标中毒，持续伤血",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_9.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/10.jpg"
+        }
+      ]
+    },
+    {
+      "name": "擒龙功",
+      "description": "江湖上秘密流传的神功，练到上乘境界，可以凌空取物，夺人兵刃。修习之后可以提升丐帮弟子的外功防御力。",
+      "skills": [
+        {
+          "name": "将军令",
+          "summary": "使你从防具中获得的外功防御力大幅提高。",
+          "description": "防具的外功防御效果增加",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_10.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/11.jpg"
+        },
+        {
+          "name": "青龙出水",
+          "summary": "丐帮绝技之一，是宋慈长老的得意功夫。使用之后可以对目标造成大量伤害，并使你恢复少量血。",
+          "description": "单体近身攻击 外功攻击增加，击中目标有几率恢复一定量血",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_11.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/12.jpg"
+        },
+        {
+          "name": "擒龙式",
+          "summary": "丐帮绝技之一，是陈孤雁长老的得意功夫。使用之后使你摆出防御型姿态。",
+          "description": "防御状态 获得怒气的速度增加，此状态下攻击目标，有几率使目标进入僵硬状态，命中降低",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_12.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/13.jpg"
+        },
+        {
+          "name": "沛然有雨",
+          "summary": "清风徐来，沛然有雨。使用之后可以解除你受到的虚弱效果。只有在擒龙式姿态下才能使用。",
+          "description": "单体净化 解除自己身上的虚弱状态",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_13.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/14.jpg"
+        }
+      ]
+    },
+    {
+      "name": "控鹤功",
+      "description": "江湖上秘密流传的神功，练到上乘境界，可以隔山打牛，百步伤人。修习之后可以提升丐帮弟子的外功攻击力。",
+      "skills": [
+        {
+          "name": "破虏令",
+          "summary": "使你从刀斧、枪棒类武器中获得的外功攻击力大幅提高。",
+          "description": "被动蕴含 刀斧、枪棒类武器的基本外功攻击效果增加",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_14.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/15.jpg"
+        },
+        {
+          "name": "震惊百里",
+          "summary": "丐帮绝技之一，是吕章长老的得意功夫。使用之后可以对目标造成大量伤害。",
+          "description": "单体近身攻击 外功攻击增加，击中目标直接获得一个连击段",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_15.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/16.jpg"
+        },
+        {
+          "name": "控鹤式",
+          "summary": "丐帮绝技之一，是吴长风长老的得意功夫。使用之后使你摆出攻击型姿态。",
+          "description": "攻击状态 获得三段连击的能力，该状态下攻击目标，技能暴击有几率直接增加两个连击段",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang1_16.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/17.jpg"
+        },
+        {
+          "name": "履霜冰至",
+          "summary": "山雨欲来，履霜冰至。使用之后可以使你下一次攻击的效果翻倍",
+          "description": "使用之后下一次攻击的效果翻倍。",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang_1.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/18.jpg"
+        }
+      ]
+    },
+    {
+      "name": "降龙十八掌下卷",
+      "description": "天下阳刚第一的掌法，丐帮世代相传。降龙十八掌下卷注重逆势而动，后劲无穷。修习之后可以提升丐帮弟子的气上限。",
+      "skills": [
+        {
+          "name": "亢龙有悔",
+          "summary": "降龙十八掌中最为刚猛凌厉的一招。使用之后可以对目标发动天崩地裂的一击。",
+          "description": "单体近身攻击 对目标直接造成额外直接伤害",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang_2.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/19.jpg"
+        },
+        {
+          "name": "神龙摆尾",
+          "summary": "降龙十八掌中反败为胜的绝招。使用之后使你不再受到定身和昏迷效果的影响。",
+          "description": "解除自己的定身、昏睡状态，并免疫定身、昏睡，不能解除心法等级比自己高的玩家施加的定身、昏睡状态。",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang_3.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/20.jpg"
+        },
+        {
+          "name": "龙战于野",
+          "summary": "降龙十八掌第十五掌，龙战于野，其血玄黄。使用之后可以使你的闪避率大幅提高。",
+          "description": "消耗所有怒气。瞬间释放。状态：短时间内自身闪避暴增若干点，持续15秒。需要满怒状态。",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillGaiBang_4.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/21.jpg"
+        }
+      ]
+    },
+    {
+      "name": "打狗棒法",
+      "description": "丐帮开帮祖师爷所创武功，名字虽然陋俗，招数变化却极其精妙。修习之后可以提高丐帮弟子的会心一击率。",
+      "skills": [
+        {
+          "name": "棒打狗头",
+          "summary": "丐帮绝世神功打狗棒法中的妙招，使用之后可以瞬间靠近敌人发动猛烈的攻击。",
+          "description": "单体远程攻击 外功攻击增加，将目标封穴，同时降低移动速度，持续数秒。",
+          "icon_url": "http://i1.itc.cn/20081224/688_4c6ab8d1_9e03_48e6_9bc3_075a7c31c71a_0.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/22.jpg"
+        },
+        {
+          "name": "天下无狗",
+          "summary": "丐帮绝世神功打狗棒法中的绝招。使用之后可以对近身多个敌人发动灭顶一击。",
+          "description": "使用之后，对自身范围多个目标造成直接伤害、同时附加僵硬效果。",
+          "icon_url": "https://i0.cy.com/tl3/subpage/20130109/txwg.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/23.jpg"
+        },
+        {
+          "name": "横扫乾坤",
+          "summary": "丐帮绝世神功打狗棒法中的霸道招式，冲入敌阵后使用，如入无人之境。",
+          "description": "范围攻击，在15秒内持续对自身周围半径5米范围内最多6个目标造成伤害并增加毒攻击数点，并造成目标减速，同时自身免疫控制技能，不能攻击不能使用战斗技能，需要装备武器。",
+          "icon_url": "http://i1.itc.cn/20090928/688_240faeb2_c4c9_4b81_9f1d_c8b9e555ceec_0.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/24.jpg"
+        }
+      ]
+    },
+    {
+      "name": "地陨典秘",
+      "description": "记载着丐帮历代前辈武学心得的秘籍，得其精髓，集其大成。大道归一，登峰造极。修习之后可以提升丐帮弟子的生命力。",
+      "skills": [
+        {
+          "name": "裂土牢笼",
+          "summary": "武林至高绝学，根据自己的心法、修炼评分与目标的心法、修炼评分差值决定你对目标的强力控制时间。",
+          "description": "单体近身攻击 强力控制，持续时间根据自己的心法、修炼评分与目标的心法、修炼评分差值决定，不受前七本心法技能加成效果的影响，目标无法移动，无法使用技能，不能被解除，无法免疫。",
+          "icon_url": "http://i0.itc.cn/20110325/9bb_2deb940d_aba5_4461_be85_5253748d6d76_0.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/25.jpg"
+        },
+        {
+          "name": "地沉陷痕",
+          "summary": "武林至高绝学，根据自己的心法、修炼评分与目标的心法、修炼评分差值决定所能造成的伤害。",
+          "description": "单体近身攻击，外功攻击根据自己的心法、修炼评分与目标的心法、修炼评分差值决定，不受前七本心法技能加成效果的影响。",
+          "icon_url": "http://i0.itc.cn/20110325/9bb_2deb940d_aba5_4461_be85_5253748d6d76_1.jpg",
+          "icon_local": "data/sects/gaibang/icons/skills/26.jpg"
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

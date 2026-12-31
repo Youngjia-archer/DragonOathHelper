@@ -1,0 +1,841 @@
+{
+  "sect_id": "emei",
+  "sect_name": "峨眉",
+  "liupai": [
+    {
+      "id": "qinfang",
+      "name": "沁芳",
+      "feature": "专心 治疗",
+      "passive": {
+        "name": "医者仁心",
+        "description": "清心普善咒和冲虚养气对其他玩家释放时，有5%几率清除延年益寿的冷却时间。",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qinfang/skill0.png",
+        "icon_local": "data/sects/emei/icons/wudao/qinfang_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "拜月·神威",
+                  "requirement": "",
+                  "description": "貂蝉拜月的内功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-1/1-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd1_1_1.png"
+                },
+                {
+                  "name": "盈裕太渊",
+                  "requirement": "",
+                  "description": "冲虚养气增加的血量提高25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-1/1-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "甘木灵佑",
+                  "requirement": "需拜月·神威升至5级",
+                  "description": "延年益寿护体的生命值增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-1/2-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd1_2_1.png"
+                },
+                {
+                  "name": "净繁芜",
+                  "requirement": "需拜月·神威升至5级",
+                  "description": "延年益寿持续期间，有50%的几率免疫控制",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-1/2-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd1_2_2.png"
+                },
+                {
+                  "name": "凝神皈心",
+                  "requirement": "需要盈裕太渊升至5级",
+                  "description": "护心决冷却时间减少100秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-1/2-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "风清月朗",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "释放清心普善咒有10%概率减少春花秋月2秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-1/3-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd1_3_1.png"
+                },
+                {
+                  "name": "风摧木鸣",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "每次受到攻击额外增加10点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-1/3-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "花满闲潭",
+                  "requirement": "需风清月朗升至5级",
+                  "description": "春花秋月对友方目标的回血量额外提升50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-1/4-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd1_4_1.png"
+                },
+                {
+                  "name": "妙手回天",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "回天术每2秒额外回复血上限1%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-1/4-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd1_4_2.png"
+                },
+                {
+                  "name": "桃李春风",
+                  "requirement": "需要当前流派投入15点及凝神皈心升至5级",
+                  "description": "佛光普照额外回复目标血上限1%，同时耗蓝量增加30%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-1/4-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "拜月·滞脉",
+                  "requirement": "",
+                  "description": "貂蝉拜月攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-1/1-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd2_1_1.png"
+                },
+                {
+                  "name": "拜月·攻心",
+                  "requirement": "",
+                  "description": "延年益寿释放时，可同时回复自身护盾生命值100%血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-1/1-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "暄风一醉",
+                  "requirement": "需将拜月·滞脉修行至5级",
+                  "description": "西子捧心命中目标后有35%概率使目标失明1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-1/2-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd2_2_1.png"
+                },
+                {
+                  "name": "鹊踏枝",
+                  "requirement": "",
+                  "description": "障眼法的命中率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-1/2-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd2_2_2.png"
+                },
+                {
+                  "name": "妙手回春",
+                  "requirement": "需将拜月·攻心修行至5级",
+                  "description": "金针渡劫对死亡的玩家使用时，可复活目标，使目标血量、气恢复为原来的15%(此效果仅可在副本生效)",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-1/2-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "疏桐绊月",
+                  "requirement": "",
+                  "description": "貂蝉拜月对目标造成伤害时，有5%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-1/3-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd2_3_1.png"
+                },
+                {
+                  "name": "冷月西沉",
+                  "requirement": "",
+                  "description": "春花秋月对敌对目标释放时，造成的伤害提高25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-1/3-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "获得技能：唯我自在，使自身会心一击伤害提高20%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-1/4-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "获得技能：凝光照雪，使自身会心提高10%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-1/4-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "获得技能：气定神闲，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-1/4-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "日月同辉",
+                  "requirement": "",
+                  "description": "为延年益寿的护体额外增加生命值，所增加的血量为自身血上限3%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-1/1-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd3_1_1.png"
+                },
+                {
+                  "name": "惊鹊献芳",
+                  "requirement": "",
+                  "description": "延年益寿消失时，会对自身周围10米范围内，最多6个队友回复峨眉血上限2%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-1/1-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "且消残霜",
+                  "requirement": "",
+                  "description": "起死回生的运气时间修改为5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-1/2-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd3_2_1.png"
+                },
+                {
+                  "name": "三千情思",
+                  "requirement": "",
+                  "description": "起死回生复活目标，使目标血、气恢复为原来的20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-1/2-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd3_2_2.png"
+                },
+                {
+                  "name": "天地一隅",
+                  "requirement": "",
+                  "description": "护心诀额外增加自身10%气上限的气，同时能清除延年益寿的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-1/2-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "梵音渡世",
+                  "requirement": "",
+                  "description": "释放清心普善咒有5%概率获得一个气消耗降低50%的状态，此状态持续8秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-1/3-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd3_3_1.png"
+                },
+                {
+                  "name": "暗香透",
+                  "requirement": " 需要武道一重妙手回天升至5级 ",
+                  "description": "绝剑式状态下，回天术回复的最终血量提高50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-1/3-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "两袖清风",
+                  "requirement": " 需要梵音渡世 升至5级 ",
+                  "description": "释放清心普善咒有10%概率获得1个加速50%的状态，此状态持续4秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-1/4-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd3_4_1.png"
+                },
+                {
+                  "name": "青灯照壁",
+                  "requirement": " 需要武道一重桃李春风升至5级 ",
+                  "description": "佛光普照修改为，运气3秒后可给自身7米范围内最多12个队友施放普照佛光状态，普照佛光状态每3秒恢复一次血上限1%的血量，普照佛光持续15秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-1/4-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd3_4_2.png"
+                },
+                {
+                  "name": "秋花春解",
+                  "requirement": "",
+                  "description": "春花秋月对友方目标释放时，有40%概率清除目标减速和定身状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-1/4-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "凝神养息",
+                  "requirement": "",
+                  "description": "延年益寿释放时，额外回复自身气上限5%的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qinfang/skill1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_1.png"
+                },
+                {
+                  "name": "由己渡人",
+                  "requirement": "",
+                  "description": "回天术释放时，有5%概率为10米内血量最低的队友同时施加一个回天术状态，自身在场时该状态可享受部分武道效果加成",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qinfang/skill2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "顺水推舟",
+                  "requirement": "",
+                  "description": "延年益寿的冷却时间降低10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qinfang/skill3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_3.png"
+                },
+                {
+                  "name": "奉柳迎春",
+                  "requirement": "",
+                  "description": "障眼法触发失明效果时，有20%概率回复自身5%血上限的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qinfang/skill4.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_4.png"
+                },
+                {
+                  "name": "情解莲舟",
+                  "requirement": "",
+                  "description": "回天术每次回复血量时，都有10%概率解除自身定身效果",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qinfang/skill5.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "惠泽兰心",
+                  "requirement": "",
+                  "description": "清心普善咒消耗的气减少5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qinfang/skill6.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_6.png"
+                },
+                {
+                  "name": "相思不怠",
+                  "requirement": "",
+                  "description": "回天术的持续时间增加10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qinfang/skill7.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "禅骨绘春",
+                  "requirement": "",
+                  "description": "清心普善咒修改为依照自身血上限的百分比进行回复，当使目标回复至满血或超过血上限时，目标获得此次超出血量50%的护盾，持续10秒，期间无法再次获得且可100%承伤直至护盾生命耗尽",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qinfang/skill8.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_8.png"
+                },
+                {
+                  "name": "断臂渡生",
+                  "requirement": "",
+                  "description": "主动技（血量低于50%时无法使用），冷却时间60秒，消耗自身血上限20%的血量使15米范围内的小队成员获得1个消耗血量50%的护盾，持续30秒，期间无法再次获得且可100%承伤直至护盾生命耗尽",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qinfang/skill9.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_9.png"
+                },
+                {
+                  "name": "妙德回天",
+                  "requirement": "",
+                  "description": "在绝剑式状态下，自身血量从50%以上减少至50%以下时，自动释放一次回天术，此次回天术无视当前冷却状态，但释放后，回天术进入10秒冷却。此效果每30秒至多触发一次",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qinfang/skill10.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qinfang_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qingyin",
+      "name": "清音",
+      "feature": "能打 能奶",
+      "passive": {
+        "name": "琵琶声停",
+        "description": "行复止：昭君出塞标记目标时，额外给目标1个10秒减速50%的状态；青冢月：若目标身上已有减速效果，则给目标1个4秒的定身状态。但同时昭君出塞标记伤害降低2%",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qingyin/skill0.png",
+        "icon_local": "data/sects/emei/icons/wudao/qingyin_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "拜月·神威",
+                  "requirement": "",
+                  "description": "貂蝉拜月的内功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-2/1-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd1_1_1.png"
+                },
+                {
+                  "name": "遮云蔽月",
+                  "requirement": "",
+                  "description": "障眼法触发失明的概率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-2/1-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "半阙商歌",
+                  "requirement": "需拜月·神威升至5级",
+                  "description": "金顶绵掌增加的内功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-2/2-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd1_2_1.png"
+                },
+                {
+                  "name": "筝鸣裂帛",
+                  "requirement": "需拜月·神威升至5级",
+                  "description": "金顶绵掌的技能伤害额外增加50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-2/2-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd1_2_2.png"
+                },
+                {
+                  "name": "空山凝云",
+                  "requirement": "需要遮云蔽月升至5级",
+                  "description": "金顶绵掌降低移动速度修改为70%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-2/2-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "轮弦繁促",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "西子捧心命中目标有10%概率清除该技能的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-2/3-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd1_3_1.png"
+                },
+                {
+                  "name": "杀机四伏",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "金顶绵掌每次造成伤害有25%概率减少九阴神爪30秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-2/3-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "西子叹",
+                  "requirement": "需要轮弦繁促升至5级",
+                  "description": "西子捧心的伤害增加40%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-2/4-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd1_4_1.png"
+                },
+                {
+                  "name": "月寒衾",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "春花秋月对敌方目标造成伤害时，增加的内攻攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-2/4-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd1_4_2.png"
+                },
+                {
+                  "name": "幽咽泉流",
+                  "requirement": "需要杀机四伏升至5级",
+                  "description": "九阴神爪附带1个持续10秒，减速50%的减速状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf1-2/4-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "拜月·滞脉",
+                  "requirement": "",
+                  "description": "貂蝉拜月攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-2/1-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd2_1_1.png"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "",
+                  "description": "受到玩家的内外功伤害降低5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-2/1-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "四面楚歌",
+                  "requirement": "需将拜月·滞脉修行至5级",
+                  "description": "西子捧心会心一击时，有75%概率使目标失明1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-2/2-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd2_2_1.png"
+                },
+                {
+                  "name": "一顾倾城",
+                  "requirement": "",
+                  "description": "西子捧心的会心一击伤害增加50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-2/2-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd2_2_2.png"
+                },
+                {
+                  "name": "月落寒江",
+                  "requirement": "需将固若金汤修行至5级",
+                  "description": "对有月落状态的目标造成伤害提高10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-2/2-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "曲遏行云",
+                  "requirement": "",
+                  "description": "貂蝉拜月对目标造成会心一击时，有20%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-2/3-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd2_3_1.png"
+                },
+                {
+                  "name": "余音绕梁",
+                  "requirement": "",
+                  "description": "九阴神爪持续时间增加10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-2/3-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "获得技能：唯我自在，使自身会心一击伤害提高20%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-2/4-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "获得技能：凝光照雪，使自身会心提高10%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-2/4-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "获得技能：气定神闲，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf1-2/4-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "三更雪",
+                  "requirement": "",
+                  "description": "灭剑式触发虚弱的概率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-2/1-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd3_1_1.png"
+                },
+                {
+                  "name": "断骨连筋",
+                  "requirement": "",
+                  "description": "金顶绵掌提升为使目标每1秒受到一次伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-2/1-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "葬花辞岁",
+                  "requirement": "",
+                  "description": "障眼法的冷却时间减少5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-2/2-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd3_2_1.png"
+                },
+                {
+                  "name": "妄见普贤",
+                  "requirement": "",
+                  "description": "月落西山的冷却时间减少10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-2/2-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd3_2_2.png"
+                },
+                {
+                  "name": "两情昭",
+                  "requirement": "",
+                  "description": "斩情诀的冷却时间减少20秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-2/2-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "月盈西楼",
+                  "requirement": "",
+                  "description": "西子捧心的会心一击率提高5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-2/3-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd3_3_1.png"
+                },
+                {
+                  "name": "云开见日",
+                  "requirement": "",
+                  "description": "西子捧心的运气时间缩短为1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-2/3-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "情债追",
+                  "requirement": " 需要月盈西楼 升至5级 ",
+                  "description": "西子捧心造成会心一击伤害时，有100%概率获得1个加速50%的状态，此状态持续4秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-2/4-1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd3_4_1.png"
+                },
+                {
+                  "name": "倚风落月",
+                  "requirement": "",
+                  "description": "春花秋月对敌方造成会心一击伤害时，有100%概率清除春花秋月的冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-2/4-2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd3_4_2.png"
+                },
+                {
+                  "name": "江河入盏",
+                  "requirement": "",
+                  "description": "清心普善咒有15%概率清除目标定身状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf1-2/4-3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "乱红飞溅",
+                  "requirement": "",
+                  "description": "九阴神爪撕裂目标时，使其受到的治疗效果降低30%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qingyin/skill1.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_1.png"
+                },
+                {
+                  "name": "抚掌醉月",
+                  "requirement": "",
+                  "description": "金顶绵掌每次对目标造成伤害都有100%概率减少自身障眼法2秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qingyin/skill2.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "凭光罩影",
+                  "requirement": "",
+                  "description": "九阴神爪每次造成失血效果时，都25%概率定身1秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qingyin/skill3.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_3.png"
+                },
+                {
+                  "name": "揽恨攀风",
+                  "requirement": "",
+                  "description": "释放呆若木鸡时，有25%概率使自身加速25%，持续5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qingyin/skill4.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_4.png"
+                },
+                {
+                  "name": "趁虚而入",
+                  "requirement": "",
+                  "description": "当血量低于50%时，障眼法造成失明的几率提高10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qingyin/skill5.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "宿燕还巢",
+                  "requirement": "",
+                  "description": "斩情诀释放时，有100%概率清除西子捧心的冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qingyin/skill6.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_6.png"
+                },
+                {
+                  "name": "寿请天光",
+                  "requirement": "",
+                  "description": "延年益寿释放时，有100%概率清除障眼法的冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qingyin/skill7.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "敲霜醒花",
+                  "requirement": "",
+                  "description": "西子捧心对目标造成伤害时，有50%概率对10米范围内所有小队成员回复同等伤害的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qingyin/skill8.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_8.png"
+                },
+                {
+                  "name": "拂尘定月",
+                  "requirement": "",
+                  "description": "春花秋月命中敌对目标时，有25%概率使目标定身3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qingyin/skill9.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_9.png"
+                },
+                {
+                  "name": "晚来风急",
+                  "requirement": "",
+                  "description": "障眼法命中目标时，有35%概率使自身加速30%，持续5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/emei/qingyin/skill10.png",
+                  "icon_local": "data/sects/emei/icons/wudao/qingyin_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

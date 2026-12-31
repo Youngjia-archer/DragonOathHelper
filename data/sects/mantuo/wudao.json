@@ -1,0 +1,841 @@
+{
+  "sect_id": "mantuo",
+  "sect_name": "曼陀",
+  "liupai": [
+    {
+      "id": "wanlai",
+      "name": "晚籁",
+      "feature": "持续输出",
+      "passive": {
+        "name": "弦歌不辍",
+        "description": "使用玄音曲对目标造成伤害时获得曼陀花的概率提高5%。同时消耗曼陀花释放技能时，将有概率额外获得1支曼陀花。技能每消耗1支曼陀花，将提高5%获得曼陀花的概率。",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/wanlai/skill0.png",
+        "icon_local": "data/sects/mantuo/icons/wudao/wanlai_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://tlhj-activity.changyou.com/tlhj/xmp/20220903/public/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "余音·神威",
+                  "requirement": "",
+                  "description": "余音袅袅增加的内功攻击额外增加100%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/m/img/3/jn_3_1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd1_1_1.png"
+                },
+                {
+                  "name": "朱弦叹",
+                  "requirement": "",
+                  "description": "望穿秋水增加的命中额外增加30%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/m/img/3/jn_3_2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "觅知音",
+                  "requirement": "需要余音·神威升到5级",
+                  "description": "碣石调的命中率增加10%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/m/img/3/jn_3_3.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd1_2_1.png"
+                },
+                {
+                  "name": "塞下曲",
+                  "requirement": "需要余音·神威升到5级",
+                  "description": "拈花·眼儿媚命中目标时，有10%概率获得1支曼陀花",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/m/img/3/jn_3_4.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd1_2_2.png"
+                },
+                {
+                  "name": "春泥护花",
+                  "requirement": "需要朱弦叹升到5级",
+                  "description": "拾花·落红有情的回血效果提高50%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/m/img/3/jn_3_5.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "殊曲尤续",
+                  "requirement": "需要当前流派投入10点",
+                  "description": "余音袅袅命中目标时有10%概率减少碣石调2秒冷却",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/m/img/3/jn_3_6.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd1_3_1.png"
+                },
+                {
+                  "name": "曲断愁肠",
+                  "requirement": "需要当前流派投入10点",
+                  "description": "长相思命中目标时有40%概率减少拈花·眼儿媚2秒冷却",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/m/img/3/jn_3_7.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "绝调镇魂",
+                  "requirement": "需要殊曲尤续升到5级",
+                  "description": "碣石调的伤害提高20%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/m/img/3/jn_3_8.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd1_4_1.png"
+                },
+                {
+                  "name": "冷露无声",
+                  "requirement": "需要当前流派投入15点",
+                  "description": "凉风有信获得曼陀花的概率提高50%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/m/img/3/jn_3_9.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd1_4_2.png"
+                },
+                {
+                  "name": "悲音不共",
+                  "requirement": "需要当前流派投入15点",
+                  "description": "广陵散对单个目标的第一次伤害降低为40%伤害值，第四次伤害提高为75%伤害值",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/m/img/3/jn_3_10.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://tlhj-activity.changyou.com/tlhj/xmp/20220903/public/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "余音·滞脉",
+                  "requirement": "需要当前流派投入20点",
+                  "description": "余音袅袅攻击目标时，有 20%概率无视目标30%的内功防御",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/4/jn_4_1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd2_1_1.png"
+                },
+                {
+                  "name": "余音·攻心",
+                  "requirement": "需要当前流派投 入20点",
+                  "description": "余音袅袅对目标造成的内功攻击伤害增加5%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/4/jn_4_2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "尘曲休",
+                  "requirement": "需要余音·滞脉升到5级",
+                  "description": "碣石调会心一击时有15% 概率使目标麻痹1.5秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/4/jn_4_3.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd2_2_1.png"
+                },
+                {
+                  "name": "曲震林樾",
+                  "requirement": "需要当前流派投入25点",
+                  "description": "碣石调攻击有拈花·眼儿媚破绽状态的目标，增加10%伤害",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/4/jn_4_4.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd2_2_2.png"
+                },
+                {
+                  "name": "五音迷障",
+                  "requirement": "需要余音·攻心升到5级",
+                  "description": "如梦令触发失明的概率增加10%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/4/jn_4_5.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "孤声留客",
+                  "requirement": "需要当前流派投入30点",
+                  "description": "余音袅袅对目标造成会心一击时，有5%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/4/jn_4_6.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd2_3_1.png"
+                },
+                {
+                  "name": "弦送寒音",
+                  "requirement": "需要五音迷障升级到5级",
+                  "description": "如梦令命中目标时有30%概率减少碣石调2秒冷却",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/4/jn_4_7.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "需要当前流派投入35点",
+                  "description": "主动技，使自身会心一击伤 害提高20%，持续8秒。冷 却时间150秒/原来的暴击伤害为200%，点满为220%\"",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/4/jn_4_8.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "需要当前流派投入35点",
+                  "description": "主动技，使自身会心提高 10%，持续8秒。冷却时间 150秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/4/jn_4_9.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "需要当前流派投入5点",
+                  "description": "主动技，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/4/jn_4_10.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "春色撩人",
+                  "requirement": "",
+                  "description": "曼陀花的数量低于2个时，使用玄音曲对目标造成伤害时获得曼陀花的概率提高10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-1/1-1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd3_1_1.png"
+                },
+                {
+                  "name": "迎寒回雪",
+                  "requirement": "",
+                  "description": "寒江雪的冷却时间减少20秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-1/1-2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "孤芳缀枝",
+                  "requirement": " 需要春色撩人 升至5级 ",
+                  "description": "葬花·暮春吟有35%概率释放时只消耗1支曼陀花",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-1/2-1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd3_2_1.png"
+                },
+                {
+                  "name": "吟枯木",
+                  "requirement": "",
+                  "description": "问花·无计留春使目标虚弱的概率提高20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-1/2-2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd3_2_2.png"
+                },
+                {
+                  "name": "玉振金声",
+                  "requirement": " 需要迎寒回雪 升至5级 ",
+                  "description": "碣石调的会心一击伤害增加60%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-1/2-3.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "秋波澹澹",
+                  "requirement": "",
+                  "description": "拈花·眼儿媚触发的破绽状态，持续时间增加10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-1/3-1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd3_3_1.png"
+                },
+                {
+                  "name": "回风望月",
+                  "requirement": "",
+                  "description": "列子御风一段移动和二段移动的冷却时间都减少10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-1/3-2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "怜春时",
+                  "requirement": "",
+                  "description": "葬花·暮春吟的冷却时间修改为4秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-1/4-1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd3_4_1.png"
+                },
+                {
+                  "name": "春风送暖",
+                  "requirement": "",
+                  "description": "拾花·落红有情的冷却时间减少10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-1/4-2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd3_4_2.png"
+                },
+                {
+                  "name": "凤泣昆山",
+                  "requirement": "",
+                  "description": "广陵散对单个目标的第三次伤害和第四次伤害都提高10%伤害值",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-1/4-3.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "妙曲生花",
+                  "requirement": "",
+                  "description": "余音袅袅对目标造成会心一击伤害时，有20%概率额外获得1支曼陀花",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/wanlai/skill1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_1.png"
+                },
+                {
+                  "name": "细雨添花",
+                  "requirement": "",
+                  "description": "碣石调对目标造成会心一击伤害时，有80%概率额外获得1支曼陀花",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/wanlai/skill2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "寒雪冽冽",
+                  "requirement": "",
+                  "description": "寒江雪的伤害增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/wanlai/skill3.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_3.png"
+                },
+                {
+                  "name": "眉目含情",
+                  "requirement": "",
+                  "description": "拈花 · 眼儿媚对目标触发破绽效果时，额外给自身1个会心增加15点的状态，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/wanlai/skill4.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_4.png"
+                },
+                {
+                  "name": "乱花迷眼",
+                  "requirement": "",
+                  "description": "如梦令释放时，额外消耗1枝曼陀花，使失明的概率提升10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/wanlai/skill5.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "朝拾夕花",
+                  "requirement": "",
+                  "description": "葬花 · 暮春吟命中目标后有10%概率清除葬花 · 暮春吟的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/wanlai/skill6.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_6.png"
+                },
+                {
+                  "name": "迷梦绕花",
+                  "requirement": "",
+                  "description": "如梦令对目标触发失明效果时，有100%概率额外获得1支曼陀花",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/wanlai/skill7.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "花动春山",
+                  "requirement": "",
+                  "description": "拈花 · 眼儿媚修改为消耗3支曼陀花，使目标进入破绽的概率提升20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/wanlai/skill8.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_8.png"
+                },
+                {
+                  "name": "花解语",
+                  "requirement": "",
+                  "description": "拾花 · 落红有情释放后，有40%概率清除自身的减速和定身状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/wanlai/skill9.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_9.png"
+                },
+                {
+                  "name": "曲动神扬",
+                  "requirement": "",
+                  "description": "广陵散状态下，余音袅袅第一次攻击的会心一击概率增加30%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/wanlai/skill10.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/wanlai_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhaoming",
+      "name": "昭明",
+      "feature": "持续输出",
+      "passive": {
+        "name": "韶光照野",
+        "description": "持有的曼陀花上限提高为7个，流芳诀释放后，有15%概率获得状态：春滋，对玩家目标释放的流芳诀伤害提高15%，状态持续4秒",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/zhaoming/skill0.png",
+        "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://tlhj-activity.changyou.com/tlhj/xmp/20220903/public/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "余音·神威",
+                  "requirement": "",
+                  "description": "余音袅袅增加的内功攻击额外增加100%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/1/jn_1_1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd1_1_1.png"
+                },
+                {
+                  "name": "北风愁杀",
+                  "requirement": "",
+                  "description": "寒江雪造成的伤害提高15%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/1/jn_1_2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "阳春唱遍",
+                  "requirement": "需要余音·神威升到5级",
+                  "description": "葬花·暮春吟增加的玄攻击额外增加增加400点",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/1/jn_1_3.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd1_2_1.png"
+                },
+                {
+                  "name": "瘦尽灯花",
+                  "requirement": "需要余音·神威升到5级",
+                  "description": "长相思命中目标时，触发虚弱的概率提高10%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/1/jn_1_4.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd1_2_2.png"
+                },
+                {
+                  "name": "春景有限",
+                  "requirement": "需要北风愁杀升到5级",
+                  "description": "问花·无计留春使目标降低的治疗效果提高5%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/1/jn_1_5.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "莫负今朝",
+                  "requirement": "需要当前流派投入10点",
+                  "description": "碣石调会心一击时有25%概率清除葬花·暮春吟冷却",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/1/jn_1_6.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd1_3_1.png"
+                },
+                {
+                  "name": "风鼓琼林",
+                  "requirement": "需要当前流派投入10点",
+                  "description": "风入松成解除封穴效果时，有100%概率获得1支曼陀花",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/1/jn_1_7.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "心付瑶琴",
+                  "requirement": "需要莫负今朝升到5级",
+                  "description": "弦弄花影触发花影的概率提高25%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/1/jn_1_8.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd1_4_1.png"
+                },
+                {
+                  "name": "急竹繁丝",
+                  "requirement": "需要当前流派投入15点",
+                  "description": "列子御风每次瞬移均有15%概率获得春滋状态",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/1/jn_1_9.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd1_4_2.png"
+                },
+                {
+                  "name": "尽奏清商",
+                  "requirement": "需要当前流派投入15点",
+                  "description": "飞花·乱红深处的连线时间减少4秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/1/jn_1_10.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://tlhj-activity.changyou.com/tlhj/xmp/20220903/public/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "余音·滞脉",
+                  "requirement": "需要当前流派投 入20点",
+                  "description": "余音袅袅攻击目标时，有 20%概率无视目标30%的 内功防御",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/2/jn_2_1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd2_1_1.png"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "需要当前流派投入20点",
+                  "description": "受到玩家的内外功伤害降低5%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/2/jn_2_2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "春寒寂",
+                  "requirement": "需要余音·滞脉升到5级",
+                  "description": "碣石调会心一击时有60%概率使目标麻痹1.5秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/2/jn_2_3.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd2_2_1.png"
+                },
+                {
+                  "name": "长歌当哭",
+                  "requirement": "需要当前流派投入25点",
+                  "description": "碣石调的会心一击伤害增加35%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/2/jn_2_4.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd2_2_2.png"
+                },
+                {
+                  "name": "振衣天风",
+                  "requirement": "需要固若金汤升到5级",
+                  "description": "天风环佩增加的身法额外增加50%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/2/jn_2_5.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "流云不转",
+                  "requirement": "需要当前流派投入30点",
+                  "description": "余音袅袅对目标造成会心一击时，有20%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/2/jn_2_6.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd2_3_1.png"
+                },
+                {
+                  "name": "入阵曲",
+                  "requirement": "需要当前流派投入30点",
+                  "description": "碣石调造成会心一击时50%获得1支曼陀花",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/2/jn_2_7.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "需要当前流派投入35点",
+                  "description": "主动技，使自身会心一击伤害提高20%，持续8秒。冷却时间150秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/2/jn_2_8.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "需要当前流派投入35点",
+                  "description": "：主动技，使自身会心提高10%，持续8秒。冷却时间150秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/2/jn_2_9.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "需要当前流派投入35点",
+                  "description": "主动技，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/2/jn_2_10.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "春寒未了",
+                  "requirement": "",
+                  "description": "春滋的持续时间提高为12秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-2/1-1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd3_1_1.png"
+                },
+                {
+                  "name": "醉春烟",
+                  "requirement": "",
+                  "description": "春滋的触发概率提高到25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-2/1-2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "东风破",
+                  "requirement": " 需要春寒未了 升至5级 ",
+                  "description": "拈花·眼儿媚触发破绽的概率提高15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-2/2-1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd3_2_1.png"
+                },
+                {
+                  "name": "相思折枝",
+                  "requirement": "",
+                  "description": "长相思命中目标时，触发虚弱时，额外降低目标10点会心防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-2/2-2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd3_2_2.png"
+                },
+                {
+                  "name": "弦外之音",
+                  "requirement": " 需要醉春烟 升至5级 ",
+                  "description": "一曲春晓额外提高自身3%的会心攻击",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-2/2-3.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "不负良宵",
+                  "requirement": "",
+                  "description": "拈花 · 眼儿媚触发破绽状态，则令目标受到的会心一击伤害提高到20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-2/3-1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd3_3_1.png"
+                },
+                {
+                  "name": "透骨生香",
+                  "requirement": "",
+                  "description": "弦弄花影对目标造成会心一击伤害时，触发花影的概率提高50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-2/3-2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "云销雨霁",
+                  "requirement": " 需要不负良宵 升至5级 ",
+                  "description": "余音袅袅对目标造成会心一击伤害时，有50%概率清除葬花·暮春吟的冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-2/4-1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd3_4_1.png"
+                },
+                {
+                  "name": "银瓶乍破",
+                  "requirement": "",
+                  "description": "广陵散对单个目标的第一次伤害提高10%伤害值",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-2/4-2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd3_4_2.png"
+                },
+                {
+                  "name": "疏影暗香",
+                  "requirement": " 需要透骨生香 升至5级 ",
+                  "description": "弦弄花影触发的花影状态，有35%概率转化为飞花状态，前三个流芳诀技能，不再消耗曼陀花，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf10-2/4-3.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "草木知春",
+                  "requirement": "",
+                  "description": "每次获得春滋状态都有35%概率获得1支曼陀花",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/zhaoming/skill1.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_1.png"
+                },
+                {
+                  "name": "花落风起时",
+                  "requirement": "",
+                  "description": "消耗曼陀花时，每消耗1支减少列子御风二段5秒的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/zhaoming/skill2.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "春归处",
+                  "requirement": "",
+                  "description": "沁园春的冷却时间减少20秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/zhaoming/skill3.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_3.png"
+                },
+                {
+                  "name": "丝竹铮铮",
+                  "requirement": "",
+                  "description": "碣石调的会心一击率增加3%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/zhaoming/skill4.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_4.png"
+                },
+                {
+                  "name": "春水不赴",
+                  "requirement": "",
+                  "description": "寒江雪对目标造成会心一击伤害时，有50%概率使目标定身3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/zhaoming/skill5.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "病木缠根",
+                  "requirement": "",
+                  "description": "问花 · 无计留春使目标降低的治疗效果提高10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/zhaoming/skill6.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_6.png"
+                },
+                {
+                  "name": "灼灼其华",
+                  "requirement": "",
+                  "description": "飞花 · 乱红深处每对一个目标吸血时，都有5%概率恢复1支曼陀花",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/zhaoming/skill7.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "塞外声",
+                  "requirement": "",
+                  "description": "葬花 · 暮春吟的伤害增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/zhaoming/skill8.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_8.png"
+                },
+                {
+                  "name": "醉花阴",
+                  "requirement": "",
+                  "description": "醉花 · 芳菲时释放时，若自身还有多的曼陀花，则有15%概率额外消耗1支曼陀花，麻痹目标6秒，有5%概率额外消耗2支曼陀花，麻痹目标7秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/zhaoming/skill9.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_9.png"
+                },
+                {
+                  "name": "闻香如故",
+                  "requirement": "",
+                  "description": "拾花 · 落红有情使用后获得一个状态，使用流芳诀技能时有50%概率回复自身2%血上限的血量，持续8秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mantuo/zhaoming/skill10.png",
+                  "icon_local": "data/sects/mantuo/icons/wudao/zhaoming_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

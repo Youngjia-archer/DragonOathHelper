@@ -1,0 +1,841 @@
+{
+  "sect_id": "shaolin",
+  "sect_name": "少林",
+  "liupai": [
+    {
+      "id": "luohan",
+      "name": "罗汉",
+      "feature": "攻防兼备",
+      "passive": {
+        "name": "禅武印",
+        "description": "伏虎拳命中目标后触发状态，在接下来的6秒内，用门派伤害技能对目标的第3次伤害附带自身血上限2%的直接伤害。",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/luohan/skill0.png",
+        "icon_local": "data/sects/shaolin/icons/wudao/luohan_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "伏虎拳·神威",
+                  "requirement": "",
+                  "description": "伏虎拳增加的外攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-1/1-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd1_1_1.png"
+                },
+                {
+                  "name": "佛灯压顶",
+                  "requirement": "",
+                  "description": "金刚伏魔圈额外增加玄攻击750点",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-1/1-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "摩诃碎甲",
+                  "requirement": "需要伏虎拳·神威升至5级",
+                  "description": "摩诃无量触发破绽时，额外降低目标的10%的外功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-1/2-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd1_2_1.png"
+                },
+                {
+                  "name": "行道迟迟",
+                  "requirement": "需要伏虎拳·神威升至5级",
+                  "description": "一拍两散触发的僵硬使目标的速度额外降低25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-1/2-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd1_2_2.png"
+                },
+                {
+                  "name": "禅力裂地",
+                  "requirement": "需要佛灯压顶升至5级",
+                  "description": "大力金刚掌额外增加玄攻击750点",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-1/2-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "长虹凌日",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "气贯长虹增加的会心额外增加10点",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-1/3-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd1_3_1.png"
+                },
+                {
+                  "name": "伏虎迎佛",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "伏虎拳命中目标时有10%概率减少大力金刚掌2秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-1/3-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "不动如山",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "调虎离山的目标对自身造成的伤害降低15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-1/4-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd1_4_1.png"
+                },
+                {
+                  "name": "舍身除魔",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "慈航普度给自己释放时，自身伤害增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-1/4-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd1_4_2.png"
+                },
+                {
+                  "name": "佛手开天",
+                  "requirement": "需要当前流派修行等级达到15级且禅力裂地升至5级",
+                  "description": "大力金刚掌造成的伤害提高20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-1/4-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "伏虎拳·破壁",
+                  "requirement": "",
+                  "description": "伏虎拳攻击目标时，有20%概率无视目标30%的外功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-1/1-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd2_1_1.png"
+                },
+                {
+                  "name": "伏虎拳·彻骨",
+                  "requirement": "",
+                  "description": "伏虎拳对目标造成的外功攻击伤害增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-1/1-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "金刚不渡",
+                  "requirement": "需将伏虎拳·破壁修行至5级",
+                  "description": "大力金刚掌命中目标有15%概率使目标散功1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-1/2-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd2_2_1.png"
+                },
+                {
+                  "name": "观照般若",
+                  "requirement": "",
+                  "description": "大力金刚掌的命中率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-1/2-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd2_2_2.png"
+                },
+                {
+                  "name": "礼召佛光",
+                  "requirement": "需将伏虎拳·彻骨修行至5级",
+                  "description": "大力金刚掌命中目标，有15%概率增加自身命中1000点，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-1/2-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "千斤坠",
+                  "requirement": "",
+                  "description": "伏虎拳对目标造成伤害时，有5%概率使目标定身2秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-1/3-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd2_3_1.png"
+                },
+                {
+                  "name": "消障佛音",
+                  "requirement": "",
+                  "description": "伏虎拳对目标造成伤害时，有5%概率使自身恢复血上限1%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-1/3-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "风卷行云",
+                  "requirement": "此技能降低/提高的移动速度可跟其他降低/提高移动速度叠加",
+                  "description": "获得技能：风卷行云，15米释放距离，对敌对目标使用，吸取对方精力，使目标移动速度降低25%，自身移动速度提高25%，持续10秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-1/4-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd2_4_1.png"
+                },
+                {
+                  "name": "流风化羽",
+                  "requirement": "",
+                  "description": "获得技能：流风化羽，自身移动速度提高45%，且自身伤害提高2.5%，持续8秒，冷却时间120秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-1/4-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd2_4_2.png"
+                },
+                {
+                  "name": "俱寂无声",
+                  "requirement": "",
+                  "description": "获得技能：俱寂无声，10米释放距离，使目标定身5秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-1/4-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "大道佛光",
+                  "requirement": "",
+                  "description": "禅武印附加的伤害提高为自身血上限的2.5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-1/1-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd3_1_1.png"
+                },
+                {
+                  "name": "破孽化痂",
+                  "requirement": "",
+                  "description": "伏虎拳触发禅武印的附加伤害时额外给自身恢复血上限1.5%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-1/1-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "四相化无",
+                  "requirement": "",
+                  "description": "摩诃无量触发破绽时，额外降低目标15%的会心防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-1/2-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd3_2_1.png"
+                },
+                {
+                  "name": "佛手莲花",
+                  "requirement": "",
+                  "description": "攻击有拈花指状态的目标时，伤害提升10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-1/2-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd3_2_2.png"
+                },
+                {
+                  "name": "问道禅宗",
+                  "requirement": "",
+                  "description": "韦陀杵状态和铁布衫状态攻击有定身状态的目标时，伤害提升7.5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-1/2-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "金刚断臂",
+                  "requirement": "",
+                  "description": "气贯长虹额外将20%的会心防御转化为会心攻击",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-1/3-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd3_3_1.png"
+                },
+                {
+                  "name": "入定罗汉",
+                  "requirement": "",
+                  "description": "金刚伏魔圈的定身时间增加3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-1/3-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "地狱无魔",
+                  "requirement": " 需要金刚断臂 升至5级 ",
+                  "description": "对有禅武印目标使用门派技能且造成会心一击伤害时，有75%概率使禅武印直接结算",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-1/4-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd3_4_1.png"
+                },
+                {
+                  "name": "一念起",
+                  "requirement": "",
+                  "description": "金刚不坏体转化的伤害调整为40%，同时自身攻击伤害增加20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-1/4-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd3_4_2.png"
+                },
+                {
+                  "name": "乾坤有私",
+                  "requirement": "",
+                  "description": "慈航普度给自己释放时，在慈航普度状态持续期间，大力金刚掌的伤害提高100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-1/4-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "以嗔断妄",
+                  "requirement": "",
+                  "description": "对有调虎离山状态的目标造成的伤害提高10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/luohan/skill1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_1.png"
+                },
+                {
+                  "name": "独行三界",
+                  "requirement": "",
+                  "description": "一拍两散触发僵硬效果时，额外给自身一个加速35%的效果，持续8秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/luohan/skill2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "金钟化相",
+                  "requirement": "",
+                  "description": "使用狮子吼后，自身的内外功防御增加75%，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/luohan/skill3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_3.png"
+                },
+                {
+                  "name": "六欲灌顶",
+                  "requirement": "",
+                  "description": "大力金刚掌的会心一击率提高5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/luohan/skill4.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_4.png"
+                },
+                {
+                  "name": "魔道难行",
+                  "requirement": "",
+                  "description": "一拍两散触发僵硬效果时，有25%概率将对目标的僵硬效果变成6秒的定身效果",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/luohan/skill5.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "恃才悲物",
+                  "requirement": "",
+                  "description": "使用调虎离山时额外使目标内外功攻击降低15%，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/luohan/skill6.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_6.png"
+                },
+                {
+                  "name": "世观因果",
+                  "requirement": "",
+                  "description": "礼敬如来期间每受到一次伤害有50%概率恢复8点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/luohan/skill7.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "欺佛降厄",
+                  "requirement": "",
+                  "description": "攻击有调虎离山且有禅武印的目标时，有10%概率使禅武印直接结算",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/luohan/skill8.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_8.png"
+                },
+                {
+                  "name": "行施广慧",
+                  "requirement": "",
+                  "description": "禅武印的伤害降低50%，但是对目标及目标周围5米范围最多4个敌对目标造成伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/luohan/skill9.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_9.png"
+                },
+                {
+                  "name": "来去无忧",
+                  "requirement": "",
+                  "description": "礼敬如来释放时，有75%概率清除自身部分减速和定身状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/luohan/skill10.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/luohan_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jinggang",
+      "name": "金刚",
+      "feature": "团战坦克",
+      "passive": {
+        "name": "法身印",
+        "description": "在5秒内受到玩家的伤害而损失的总血量超过30%时，触发获得一个自身5%血上限的盾，同时清除所有的负面状态，10秒内仅可触发1次",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/jinggang/skill0.png",
+        "icon_local": "data/sects/shaolin/icons/wudao/jinggang_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "伏虎拳·神威",
+                  "requirement": "",
+                  "description": "伏虎拳增加的外攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-2/1-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd1_1_1.png"
+                },
+                {
+                  "name": "佛法无边",
+                  "requirement": "",
+                  "description": "金刚伏魔圈的范围增加5米",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-2/1-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "无垢佛身",
+                  "requirement": "需要伏虎拳·神威升至5级",
+                  "description": "易筋锻骨冷却时间减少50秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-2/2-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd1_2_1.png"
+                },
+                {
+                  "name": "筋骨道基",
+                  "requirement": "需要伏虎拳·神威升至5级",
+                  "description": "易筋锻骨额外增加5%的血上限和恢复5%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-2/2-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd1_2_2.png"
+                },
+                {
+                  "name": "梵音镇神",
+                  "requirement": "需要佛法无边升至5级",
+                  "description": "狮子吼修改为：15秒冷却。群体攻击，令自身周围7米范围内，最多5个目标散功0.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-2/2-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "魔心种佛",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "每次受到攻击有10%概率减少百无禁忌2秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-2/3-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd1_3_1.png"
+                },
+                {
+                  "name": "金刚怒目",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "每次受到攻击额外增加5点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-2/3-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "诸佛无相",
+                  "requirement": "需要魔心种佛升至5级",
+                  "description": "百无禁忌的冷却时间减少10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-2/4-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd1_4_1.png"
+                },
+                {
+                  "name": "佛心行持",
+                  "requirement": "需要魔心种佛升至5级",
+                  "description": "百无禁忌的持续时间增加5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-2/4-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd1_4_2.png"
+                },
+                {
+                  "name": "佛缘业火",
+                  "requirement": "需要金刚怒目升至5级",
+                  "description": "礼敬如来增加反射伤害5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf4-2/4-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "伏虎拳·破壁",
+                  "requirement": "",
+                  "description": "伏虎拳攻击目标时，有20%概率无视目标30%的外功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-2/1-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd2_1_1.png"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "",
+                  "description": "受到玩家的内外功伤害降低5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-2/1-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "断秽解业",
+                  "requirement": "需要伏虎拳·破壁升至5级",
+                  "description": "大力金刚掌命中目标时，使目标会心降低15%，持续8秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-2/2-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd2_2_1.png"
+                },
+                {
+                  "name": "锻心洗髓",
+                  "requirement": "",
+                  "description": "受到的会心一击伤害降低10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-2/2-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd2_2_2.png"
+                },
+                {
+                  "name": "舍生悟我",
+                  "requirement": "需将固若金汤修行至5级",
+                  "description": "玩家受到伤害时，有15%概率恢复此次伤害20%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-2/2-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "降魔镇躯",
+                  "requirement": "",
+                  "description": "大力金刚掌对目标造成会心一击时，有50%概率使目标定身2秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-2/3-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd2_3_1.png"
+                },
+                {
+                  "name": "禅心入定",
+                  "requirement": "",
+                  "description": "受到会心一击伤害时，增加20%会心防御，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-2/3-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "风卷行云",
+                  "requirement": "此技能降低/提高的移动速度可跟其他降低/提高移动速度叠加",
+                  "description": "获得技能：风卷行云，15米释放距离，对敌对目标使用，吸取对方精力，使目标移动速度降低25%，自身移动速度提高25%，持续10秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-2/4-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd2_4_1.png"
+                },
+                {
+                  "name": "流风化羽",
+                  "requirement": "",
+                  "description": "获得技能：流风化羽，自身移动速度提高45%，且自身伤害提高2.5%，持续8秒，冷却时间120秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-2/4-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd2_4_2.png"
+                },
+                {
+                  "name": "俱寂无声",
+                  "requirement": "",
+                  "description": "获得技能：俱寂无声，10米释放距离，使目标定身5秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf4-2/4-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "十地大乘",
+                  "requirement": "",
+                  "description": "法身印触发的条件修改为在5秒内受到玩家的伤害而损失的总血量超过25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-2/1-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd3_1_1.png"
+                },
+                {
+                  "name": "去来自在",
+                  "requirement": "",
+                  "description": "法身印触发获得的盾血上限提高为10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-2/1-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "愚者行慧",
+                  "requirement": "",
+                  "description": "金刚伏魔圈额外对目标造成1秒散功",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-2/2-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd3_2_1.png"
+                },
+                {
+                  "name": "金刚喻定",
+                  "requirement": "",
+                  "description": "袈裟伏魔功修改为默认对自身使用，且可在被控制时释放，有50%概率解除自己身上最多3个控制、虚弱、破绽、持续减血等不良效果",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-2/2-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd3_2_2.png"
+                },
+                {
+                  "name": "参求有悟",
+                  "requirement": "",
+                  "description": "百无禁忌持续期间，每秒恢复自身血上限1%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-2/2-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "无量劫",
+                  "requirement": "",
+                  "description": "金刚伏魔圈对目标造成伤害时，恢复造成伤害50%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-2/3-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd3_3_1.png"
+                },
+                {
+                  "name": "慈心渡化",
+                  "requirement": "",
+                  "description": "每次受到攻击有50%概率减少金刚伏魔圈2秒的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-2/3-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "众生皆苦",
+                  "requirement": "",
+                  "description": "金刚不坏体转化的伤害调整为60%，同时自身攻击伤害降低10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-2/4-1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd3_4_1.png"
+                },
+                {
+                  "name": "心生六道",
+                  "requirement": "",
+                  "description": "使用礼敬如来时，额外给自身一个12秒的佛光状态，对自身5米范围内最多3个目标每秒造成自身会心防御*40的伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-2/4-2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd3_4_2.png"
+                },
+                {
+                  "name": "我佛慈悲",
+                  "requirement": "",
+                  "description": "法身印触发时，额外给自身一个6秒的佛光状态，对自身5米范围内最多3个目标每秒造成自身会心防御*40的伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf4-2/4-3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "佛掌一方",
+                  "requirement": "",
+                  "description": "佛光的伤害变为自身会心防御*45的伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/jinggang/skill1.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_1.png"
+                },
+                {
+                  "name": "法界归一",
+                  "requirement": "",
+                  "description": "佛光每秒额外使目标减速15%，持续2秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/jinggang/skill2.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "济世有方",
+                  "requirement": "",
+                  "description": "摩诃无量触发破绽效果时，额外使自身外防增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/jinggang/skill3.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_3.png"
+                },
+                {
+                  "name": "持慧定心",
+                  "requirement": "",
+                  "description": "罗汉阵额外增加5点会心防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/jinggang/skill4.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_4.png"
+                },
+                {
+                  "name": "法相无形",
+                  "requirement": "",
+                  "description": "一苇渡江的提高自身移动速度效果提高10%，持续时间减少3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/jinggang/skill5.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "金钟护体",
+                  "requirement": "",
+                  "description": "拥有法身印的盾时，自身的会心防御增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/jinggang/skill6.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_6.png"
+                },
+                {
+                  "name": "舍身饲虎",
+                  "requirement": "",
+                  "description": "慈航普度对目标使用时，替目标承受伤害的比例增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/jinggang/skill7.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "心识无忧",
+                  "requirement": "",
+                  "description": "易筋锻骨的持续时间增加5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/jinggang/skill8.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_8.png"
+                },
+                {
+                  "name": "以德报怨",
+                  "requirement": "",
+                  "description": "百无禁忌额外给自身一个状态：使自身受到的伤害增加15%，同时造成的伤害增加10%，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/jinggang/skill9.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_9.png"
+                },
+                {
+                  "name": "拜请佛陀",
+                  "requirement": "",
+                  "description": "金刚伏魔圈不再定身，同时范围扩大至15米，并对每个命中的目标都有15%概率将其拉到自身脚下，并使其减速20%，持续2秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/shaolin/jinggang/skill10.png",
+                  "icon_local": "data/sects/shaolin/icons/wudao/jinggang_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

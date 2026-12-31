@@ -1,0 +1,841 @@
+{
+  "sect_id": "mingjiao",
+  "sect_name": "明教",
+  "liupai": [
+    {
+      "id": "tianluo",
+      "name": "天罗",
+      "feature": "单点输出",
+      "passive": {
+        "name": "不死不休",
+        "description": "选择流派后获得主动技能：不死不休，可对1个敌对目标使用，自身在攻击此目标时命中率增加7%，持续30秒，冷却时间30秒",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/tianluo/skill0.png",
+        "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "摧心掌:神威",
+                  "requirement": "",
+                  "description": "催心掌增加的外功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-1/1-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd1_1_1.png"
+                },
+                {
+                  "name": "烽燧相望",
+                  "requirement": "",
+                  "description": "血战八方的冷却时间减少10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-1/1-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "天罗地网",
+                  "requirement": "需要摧心掌·神威升至5级",
+                  "description": "炎龙无双的命中率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-1/2-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd1_2_1.png"
+                },
+                {
+                  "name": "引火成缚",
+                  "requirement": "需要摧心掌·神威升至5级",
+                  "description": "火烧赤壁的命中率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-1/2-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd1_2_2.png"
+                },
+                {
+                  "name": "一炬万顷",
+                  "requirement": "需要烽燧相望升至5级",
+                  "description": "地狱火修改为群体攻击，对自身周围5米范围内最多5个目标造成1次附带火属性750点的伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-1/2-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "撼岳龙腾",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "催心掌命中目标时，有10%概率减少炎龙无双2秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-1/3-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd1_3_1.png"
+                },
+                {
+                  "name": "步步为营",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "催心掌未命中目标时，触发状态：稳健，命中率增加3%，持续5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-1/3-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "东风已至",
+                  "requirement": "需要撼岳龙腾升至5级",
+                  "description": "火烧赤壁的伤害提高25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-1/4-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd1_4_1.png"
+                },
+                {
+                  "name": "焚天炽地",
+                  "requirement": "需要撼岳龙腾升至5级",
+                  "description": "炎龙无双伤害提高20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-1/4-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd1_4_2.png"
+                },
+                {
+                  "name": "火浪滔天",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "怒火连斩开启时，前15次攻击每次命中目标都有100%的概率减少怒火连斩2秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-1/4-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "摧心掌·破壁",
+                  "requirement": "",
+                  "description": "摧心掌攻击目标时，有20%概率无视目标30%的外功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-1/1-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd2_1_1.png"
+                },
+                {
+                  "name": "摧心掌·彻骨",
+                  "requirement": "",
+                  "description": "摧心掌对目标造成的外功攻击伤害增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-1/1-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "炎龙惑心",
+                  "requirement": "需将摧心掌·破壁修行至5级",
+                  "description": "炎龙无双命中目标后有15%概率使目标封穴1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-1/2-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd2_2_1.png"
+                },
+                {
+                  "name": "弦月擒霜",
+                  "requirement": "",
+                  "description": "水淹七军的命中率增加15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-1/2-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd2_2_2.png"
+                },
+                {
+                  "name": "圣火长明",
+                  "requirement": "需将摧心掌·彻骨修行至5级",
+                  "description": "炎龙无双命中目标，有15%概率增加自身命中1000点，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-1/2-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "赤焰压鼎",
+                  "requirement": "",
+                  "description": "摧心掌对目标造成伤害时，有5%概率使目标定身2秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-1/3-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd2_3_1.png"
+                },
+                {
+                  "name": "在劫难逃",
+                  "requirement": "",
+                  "description": "摧心掌对目标造成伤害时，有5%概率使目标闪避率降低5%，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-1/3-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "风卷行云",
+                  "requirement": "此技能降低/提高的移动速度可跟其他降低/提高移动速度叠加",
+                  "description": "获得技能：风卷行云，15米释放距离，对敌对目标使用，吸取对方精力，使目标移动速度降低25%，自身移动速度提高25%，持续10秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-1/4-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd2_4_1.png"
+                },
+                {
+                  "name": "流风化羽",
+                  "requirement": "",
+                  "description": "获得技能：流风化羽，自身移动速度提高45%，且自身伤害提高2.5%，持续8秒，冷却时间120秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-1/4-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd2_4_2.png"
+                },
+                {
+                  "name": "俱寂无声",
+                  "requirement": "",
+                  "description": "获得技能：俱寂无声，10米释放距离，使目标定身5秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-1/4-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "生死同途",
+                  "requirement": "",
+                  "description": "不死不休对指定目标的命中率增加到10%同时目标攻击自身的命中率也增加4%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-1/1-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd3_1_1.png"
+                },
+                {
+                  "name": "气势如虹",
+                  "requirement": "",
+                  "description": "不死不休的目标为非玩家目标时，攻击伤害额外增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-1/1-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "战火灼野",
+                  "requirement": "",
+                  "description": "血战八方造成的伤害提高15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-1/2-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd3_2_1.png"
+                },
+                {
+                  "name": "穹风追焰",
+                  "requirement": "",
+                  "description": "火烧赤壁使目标灼烧的概率增加50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-1/2-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd3_2_2.png"
+                },
+                {
+                  "name": "刀意横秋",
+                  "requirement": " 需要气势如虹 升至5级 ",
+                  "description": "斗转星移对非玩家目标使用时，造成的伤害提高60%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-1/2-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "目如庭燎",
+                  "requirement": "",
+                  "description": "火神下凡的命中额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-1/3-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd3_3_1.png"
+                },
+                {
+                  "name": "烈火焚心",
+                  "requirement": "",
+                  "description": "纯阳无极的火攻击增加200点，同时火抗性减少30点",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-1/3-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "兵锋所向",
+                  "requirement": "",
+                  "description": "怒火连斩开启时，会同步获得一个死追不放状态，减少自身15%的会心攻击，增加自身15%的命中，持续30秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-1/4-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd3_4_1.png"
+                },
+                {
+                  "name": "阳焰长燃",
+                  "requirement": "",
+                  "description": "纯阳无极的持续时间增加50秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-1/4-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd3_4_2.png"
+                },
+                {
+                  "name": "炽刃破甲",
+                  "requirement": " 需要烈火焚心 升至5级 ",
+                  "description": "怒火连斩开启时，不再有加速效果，同时火减抗下限增加5点",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-1/4-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "丹心不死",
+                  "requirement": "",
+                  "description": "开启怒火连斩时，有100%概率清除不死不休的冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/tianluo/skill1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_1.png"
+                },
+                {
+                  "name": "不灭连斩",
+                  "requirement": "",
+                  "description": "击败有不死不休状态的目标时，有75%概率清除自身不死不休的冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/tianluo/skill2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "星汉归元",
+                  "requirement": "",
+                  "description": "斗转星移对非玩家及珍兽目标使用时，恢复造成伤害10%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/tianluo/skill3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_3.png"
+                },
+                {
+                  "name": "重整旗鼓",
+                  "requirement": "",
+                  "description": "无中生有期间，当自身未命中时，增加下次攻击10%的命中率",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/tianluo/skill4.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_4.png"
+                },
+                {
+                  "name": "穷追不舍",
+                  "requirement": "",
+                  "description": "对拥有不死不休状态的目标会心一击概率增加2%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/tianluo/skill5.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "焚心弱骨",
+                  "requirement": "",
+                  "description": "火烧赤壁命中目标时，若目标带有水淹七军触发的虚弱效果，则有100%概率将虚弱状态刷新至30秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/tianluo/skill6.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_6.png"
+                },
+                {
+                  "name": "连环计",
+                  "requirement": "",
+                  "description": "水淹七军命中目标时，若目标带有火烧赤壁触发的灼烧状态，则立即对目标造成自身火攻击*2.5的伤害，并清除对应灼烧状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/tianluo/skill7.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "赤焰连环",
+                  "requirement": "",
+                  "description": "火烧赤壁命中目标触发灼烧时，额外给自身增加3%的火攻击，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/tianluo/skill8.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_8.png"
+                },
+                {
+                  "name": "炎龙重现",
+                  "requirement": "",
+                  "description": "怒火连斩期间，释放炎龙无双时，有35%概率立即清除炎龙无双的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/tianluo/skill9.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_9.png"
+                },
+                {
+                  "name": "焚我残躯",
+                  "requirement": "",
+                  "description": "自身通过李代桃僵复活后，血量、气量恢复减半，并使所有技能的冷却时间减少50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/tianluo/skill10.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/tianluo_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xueli",
+      "name": "血戾",
+      "feature": "暴烈拼血",
+      "passive": {
+        "name": "怒焰焚世",
+        "description": "选择此流派后，受到伤害时，当自身血量在51%-80%时，获得怒焰一重，造成的伤害增加5%，会心一击率增加1%；当前血量在20%-50%时，获得怒焰二重，造成的伤害增加10%，会心一击率增加3%；当前血量低于20%时，获得怒焰三重，造成的伤害增加15%，会心一击率增加5%",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/xueli/skill0.png",
+        "icon_local": "data/sects/mingjiao/icons/wudao/xueli_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "摧心掌:神威",
+                  "requirement": "",
+                  "description": "催心掌增加的外功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-2/1-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd1_1_1.png"
+                },
+                {
+                  "name": "明光悬",
+                  "requirement": "",
+                  "description": "炎龙无双的冷却时间减少5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-2/1-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "骤雨颓垣",
+                  "requirement": "需要摧心掌·神威升至5级",
+                  "description": "水淹七军触发虚弱状态的概率增加25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-2/2-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd1_2_1.png"
+                },
+                {
+                  "name": "化坎入离",
+                  "requirement": "需要摧心掌·神威升至5级",
+                  "description": "水淹七军增加的冰攻击100%转化为火攻击",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-2/2-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd1_2_2.png"
+                },
+                {
+                  "name": "雷霆之怒",
+                  "requirement": "需要明光悬升至5级",
+                  "description": "怒发冲冠增加的外功攻击修改为原本的200%，同时额外降低同等内外功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-2/2-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "烛芯烬",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "炎龙无双会心一击时有50%概率减少怒火连斩10s冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-2/3-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd1_3_1.png"
+                },
+                {
+                  "name": "慨当以慷",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "催心掌会心一击时额外获得25点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-2/3-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "天地为炉",
+                  "requirement": "需要烛芯烬升至5级",
+                  "description": "怒火连斩的15次伤害修改为10次伤害，修改后的第1次伤害即为原本的第6次伤害，第10次伤害即为原本的第15次伤害，同时这10次伤害增加会心一击率10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-2/4-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd1_4_1.png"
+                },
+                {
+                  "name": "付之一烬",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "怒火连斩开启后，消耗自身20%血量，同时增加20%会心一击率和15%免控率。但是期间无法获得任何血量回复",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-2/4-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd1_4_2.png"
+                },
+                {
+                  "name": "乘势追击",
+                  "requirement": "需要慨当以慷升至5级",
+                  "description": "无中生有额外提升自身30%内外功攻击",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf3-2/4-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "摧心掌·破壁",
+                  "requirement": "",
+                  "description": "摧心掌攻击目标时，有20%概率无视目标30%的外功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-2/1-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd2_1_1.png"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "",
+                  "description": "受到玩家的内外功伤害降低5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-2/1-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "透骨封心",
+                  "requirement": "需将摧心掌·破壁修行至5级",
+                  "description": "炎龙无双会心一击时，有60%概率使目标封穴1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-2/2-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd2_2_1.png"
+                },
+                {
+                  "name": "烈火焚身",
+                  "requirement": "",
+                  "description": "炎龙无双的会心一击伤害增加35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-2/2-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd2_2_2.png"
+                },
+                {
+                  "name": "噬月轮",
+                  "requirement": "需将固若金汤修行至5级",
+                  "description": "炎龙无双命中目标后，有15%概率降低对方50点会心",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-2/2-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "摧心留影",
+                  "requirement": "",
+                  "description": "摧心掌对目标造成会心一击时，有20%概率使目标定身2秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-2/3-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd2_3_1.png"
+                },
+                {
+                  "name": "超凡入圣",
+                  "requirement": "",
+                  "description": "摧心掌对目标造成会心一击时，有10%概率获得一个持续5秒的状态，此状态下第一次攻击必定命中且造成会心一击",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-2/3-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "风卷行云",
+                  "requirement": "此技能降低/提高的移动速度可跟其他降低/提高移动速度叠加",
+                  "description": "获得技能：风卷行云，15米释放距离，对敌对目标使用，吸取对方精力，使目标移动速度降低25%，自身移动速度提高25%，持续10秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-2/4-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd2_4_1.png"
+                },
+                {
+                  "name": "流风化羽",
+                  "requirement": "",
+                  "description": "获得技能：流风化羽，自身移动速度提高45%，且自身伤害提高2.5%，持续8秒，冷却时间120秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-2/4-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd2_4_2.png"
+                },
+                {
+                  "name": "俱寂无声",
+                  "requirement": "",
+                  "description": "获得技能：俱寂无声，10米释放距离，使目标定身5秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf3-2/4-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "东山再起",
+                  "requirement": "",
+                  "description": "自身在怒焰三重状态时，每3秒回复自身血上限2%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-2/1-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd3_1_1.png"
+                },
+                {
+                  "name": "龙啸惊天",
+                  "requirement": "",
+                  "description": "炎龙无双的伤害提高30%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-2/1-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "水龙缚",
+                  "requirement": " 需要东山再起 升至5级 ",
+                  "description": "水淹七军触发虚弱状态时，额外给目标一个3秒的定身状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-2/2-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd3_2_1.png"
+                },
+                {
+                  "name": "涸泽而衰",
+                  "requirement": "",
+                  "description": "斗转星移成功打消对方怒气时，额外打掉对方被打消怒气*10的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-2/2-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd3_2_2.png"
+                },
+                {
+                  "name": "烬灭八方",
+                  "requirement": " 需要龙啸惊天 升至5级 ",
+                  "description": "地狱火的范围从5米提高到10米",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-2/2-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "煌煌焰明",
+                  "requirement": "",
+                  "description": "火神下凡的会心额外增加8点",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-2/3-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd3_3_1.png"
+                },
+                {
+                  "name": "业火重燃",
+                  "requirement": "",
+                  "description": "烽火连城的冷却时间减少25秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-2/3-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "斩破乾坤",
+                  "requirement": " 需要煌煌焰明 升至5级 ",
+                  "description": "怒火连斩持续期间，前15次攻击的会心一击伤害提高40%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-2/4-1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd3_4_1.png"
+                },
+                {
+                  "name": "猛火破阵",
+                  "requirement": "",
+                  "description": "无中生有不再无视对方所有防御，同时增加自身减火抗下限15点",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-2/4-2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd3_4_2.png"
+                },
+                {
+                  "name": "流荧难缚",
+                  "requirement": " 需要业火重燃 升至5级 ",
+                  "description": "怒火连斩持续期间，有50%的概率免疫定身",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf3-2/4-3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "怒焰滔天",
+                  "requirement": "",
+                  "description": "怒焰三重的触发血量从20%提高到25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/xueli/skill1.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_1.png"
+                },
+                {
+                  "name": "火烧连营",
+                  "requirement": "",
+                  "description": "烽火连城的目标，若在6秒内死亡，则有80%概率清除烽火连城的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/xueli/skill2.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "洛水潮生",
+                  "requirement": "",
+                  "description": "长生水效果改为恢复自身5%血上限的血量，冷却时间100秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/xueli/skill3.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_3.png"
+                },
+                {
+                  "name": "锁锢八门",
+                  "requirement": "",
+                  "description": "血战八方命中目标后，有15%概率定身目标3秒  ",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/xueli/skill4.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_4.png"
+                },
+                {
+                  "name": "指走龙蛇",
+                  "requirement": "",
+                  "description": "葵花点穴手命中目标后，有5%概率清除烽火连城的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/xueli/skill5.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "万念俱灰",
+                  "requirement": "",
+                  "description": "斗转星移使目标怒气减至0后，使目5秒内无法获得怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/xueli/skill6.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_6.png"
+                },
+                {
+                  "name": "噬怒于心",
+                  "requirement": "",
+                  "description": "斗转星移打掉目标怒气时，额外给自身恢复所打掉怒气20%的怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/xueli/skill7.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "刃影连连",
+                  "requirement": "",
+                  "description": "怒火连斩期间，造成会心一击伤害时，有15%概率使下次摧心掌不消耗怒火连斩的增伤次数，同时该次攻击不会进行后续增伤计算",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/xueli/skill8.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_8.png"
+                },
+                {
+                  "name": "绝命破阵",
+                  "requirement": "",
+                  "description": "李代桃僵效果修改为当受到致命伤害时，使自身进入1滴血且无法恢复血量的3秒无敌状态，期间增加10%命中率和会心伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/xueli/skill9.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_9.png"
+                },
+                {
+                  "name": "烬脉诀",
+                  "requirement": "",
+                  "description": "纯阳无极不再增加火抗，同时额外增加200点火攻击和20点火减抗",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/mingjiao/xueli/skill10.png",
+                  "icon_local": "data/sects/mingjiao/icons/wudao/xueli_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

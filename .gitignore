@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Node / Electron / Vite
+node_modules/
+dist/
+dist-electron/
+release/
+build/
+*.log
+.DS_Store
+Thumbs.db

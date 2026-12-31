@@ -1,0 +1,841 @@
+{
+  "sect_id": "erengu",
+  "sect_name": "恶人谷",
+  "liupai": [
+    {
+      "id": "suhun",
+      "name": "溯魂",
+      "feature": "持续输出",
+      "passive": {
+        "name": "天行有常",
+        "description": "拘魂·天、拘魂·地、拘魂·命的冷却时间降低为5秒",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/suhun/skill0.png",
+        "icon_local": "data/sects/erengu/icons/wudao/suhun_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://tlhj-activity.changyou.com/tlhj/jezg/20241008/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "剜心镰·神威",
+                  "requirement": "",
+                  "description": "剜心镰增加的内功攻击额外增加100%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon1_1.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd1_1_1.jpg"
+                },
+                {
+                  "name": "恶瘴盈身",
+                  "requirement": "",
+                  "description": "银钩走蝎增加的毒攻击额外增加20%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon1_2.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd1_1_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "百无一失",
+                  "requirement": "",
+                  "description": "拘魂·地的命中率增加10%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon1_3.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd1_2_1.jpg"
+                },
+                {
+                  "name": "万念归尘",
+                  "requirement": "",
+                  "description": "拘魂·地造成的伤害提高15%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon1_4.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd1_2_2.jpg"
+                },
+                {
+                  "name": "百战不殆",
+                  "requirement": "",
+                  "description": "万恶同赦增加的血上限额外增加20%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon1_5.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd1_2_3.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "心灰意冷",
+                  "requirement": "",
+                  "description": "剜心镰命中目标时有10%概率减少剔魂削骨2秒冷却",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon1_6.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd1_3_1.jpg"
+                },
+                {
+                  "name": "魂销魄散",
+                  "requirement": "",
+                  "description": "摧魂定魄造成的伤害提高10%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon1_7.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd1_3_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "无人不冤",
+                  "requirement": "",
+                  "description": "拘魂·天使目标获得的丧魂·天状态，对恶人谷造成的降低伤害提高到15%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon1_8.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd1_4_1.jpg"
+                },
+                {
+                  "name": "红尘应怜",
+                  "requirement": "",
+                  "description": "拘魂·地使自身获得的拘魂·地状态，降低伤害提高到10%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon1_9.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd1_4_2.jpg"
+                },
+                {
+                  "name": "药石无效",
+                  "requirement": "",
+                  "description": "拘魂·命使目标获得的丧魂·命状态，获得的降低治疗效果提高到85%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon1_10.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd1_4_3.jpg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://tlhj-activity.changyou.com/tlhj/jezg/20241008/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "剜心镰·滞脉",
+                  "requirement": "",
+                  "description": "剜心镰攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon2_1.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd2_1_1.jpg"
+                },
+                {
+                  "name": "剜心镰·攻心",
+                  "requirement": "",
+                  "description": "剜心镰对目标造成的内功攻击伤害增加5%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon2_2.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd2_1_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "云扼寒山",
+                  "requirement": "",
+                  "description": "拘魂·天命中目标后有10%概率使目标封印1.5秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon2_3.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd2_2_1.jpg"
+                },
+                {
+                  "name": "乘虚而入",
+                  "requirement": "",
+                  "description": "拘魂·天攻击有剔魂削骨虚弱状态的目标，增加10%命中率",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon2_4.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd2_2_2.jpg"
+                },
+                {
+                  "name": "气若游丝",
+                  "requirement": "",
+                  "description": "魂削骨触发虚弱的概率增加10%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon2_5.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd2_2_3.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "冷镰缚影",
+                  "requirement": "",
+                  "description": "剜心镰对目标造成伤害时，有5%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon2_6.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd2_3_1.jpg"
+                },
+                {
+                  "name": "歃血砺刃",
+                  "requirement": "",
+                  "description": "剜心镰命中目标时有10%概率减少炉上青烟2秒冷却",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon2_7.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd2_3_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "主动技，使自身会心一击伤害提高20%，持续8秒。冷却时间150秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon2_8.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd2_4_1.jpg"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "主动技，使自身会心提高10%，持续8秒。冷却时间150秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon2_9.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd2_4_2.jpg"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "主动技，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon2_10.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd2_4_3.jpg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://tlhj-activity.changyou.com/tlhj/jezg/20241008/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "天魂难固",
+                  "requirement": "",
+                  "description": "拘魂·天使目标获得的丧魂·天状态的持续时间增加0.5秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon3_1.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd3_1_1.jpg"
+                },
+                {
+                  "name": "地魂难固",
+                  "requirement": "",
+                  "description": "拘魂·地使目标获得的丧魂·地状态持续时间增加0.5秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon3_2.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd3_1_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "毒雾弑命",
+                  "requirement": "",
+                  "description": "炉上青烟的伤害提高15%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon3_3.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd3_2_1.jpg"
+                },
+                {
+                  "name": "三魂再离",
+                  "requirement": "",
+                  "description": "百倍奉还命中目标后有20%概率减少拘魂·天、拘魂·地、拘魂·命1秒冷却时间",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon3_4.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd3_2_2.jpg"
+                },
+                {
+                  "name": "天倾地覆",
+                  "requirement": "",
+                  "description": "天地不仁的伤害提高10%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon3_5.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd3_2_3.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "长恨无绝",
+                  "requirement": "",
+                  "description": "剔魂削骨触发的虚弱状态，持续时间增加10秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon3_6.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd3_3_1.jpg"
+                },
+                {
+                  "name": "为我所用",
+                  "requirement": "",
+                  "description": "拘魂·命命中玩家目标后，有25%概率立即回复自身血上限5%的血量",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon3_7.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd3_3_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "命殒业消",
+                  "requirement": "",
+                  "description": "判指阴阳的伤害提高20%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon3_8.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd3_4_1.jpg"
+                },
+                {
+                  "name": "有情皆孽",
+                  "requirement": "",
+                  "description": "拘魂·地给目标的丧魂·地状态，使目标受到恶人谷的伤害提高到30%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon3_9.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd3_4_2.jpg"
+                },
+                {
+                  "name": "魂逝灯灭",
+                  "requirement": "",
+                  "description": "魂离魄散的伤害提高15%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/sh/p1_4_sh_icon3_10.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_wd3_4_3.jpg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "天悲人怨",
+                  "requirement": "",
+                  "description": "拘魂 · 天使目标获得的丧魂 · 天状态的持续时间再次增加1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/suhun/skill1.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_1.png"
+                },
+                {
+                  "name": "连地生枯",
+                  "requirement": "",
+                  "description": "拘魂 · 地使目标获得的丧魂 · 地状态持续时间再次增加1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/suhun/skill2.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "天魂永驻",
+                  "requirement": "",
+                  "description": "使用拘魂 · 天获得的拘魂 · 天状态持续时间增加2秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/suhun/skill3.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_3.png"
+                },
+                {
+                  "name": "手下无情",
+                  "requirement": "",
+                  "description": "拘魂 · 命的会心一击率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/suhun/skill4.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_4.png"
+                },
+                {
+                  "name": "地魂行常",
+                  "requirement": "",
+                  "description": "使用拘魂 · 地获得的拘魂 · 地状态持续时间增加2秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/suhun/skill5.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "哀魂悲骨",
+                  "requirement": "",
+                  "description": "剔魂削骨给目标的虚弱状态，降低的闪避增加至20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/suhun/skill6.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_6.png"
+                },
+                {
+                  "name": "慈乌反哺",
+                  "requirement": "",
+                  "description": "摧魂定魄的会心一击率增加5%，且每对一个目标造成会心一击伤害时，回复自身气上限2%的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/suhun/skill7.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "世事无常",
+                  "requirement": "",
+                  "description": "判指阴阳对目标造成会心一击伤害时，有25%概率重新获得随机1个拘魂状态，目标为非玩家目标时，无法获得命魂",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/suhun/skill8.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_8.png"
+                },
+                {
+                  "name": "入地无门",
+                  "requirement": "",
+                  "description": "魂离魄散的攻击范围内如果只有一个目标，则伤害增加10%，会心一击率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/suhun/skill9.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_9.png"
+                },
+                {
+                  "name": "返魂乏术",
+                  "requirement": "",
+                  "description": "拘魂 · 天命中目标时，有10%概率刷新目标身上的其他所有丧魂状态的时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/suhun/skill10.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/suhun_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panming",
+      "name": "判命",
+      "feature": "爆发输出",
+      "passive": {
+        "name": "万劫不复",
+        "description": "百倍奉还和魂离魄散最终的伤害提高10%",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/panming/skill0.png",
+        "icon_local": "data/sects/erengu/icons/wudao/panming_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://tlhj-activity.changyou.com/tlhj/jezg/20241008/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "剜心镰·神威",
+                  "requirement": "",
+                  "description": "剜心镰增加的内功攻击额外增加100%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon1_1.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd1_1_1.jpg"
+                },
+                {
+                  "name": "世难由己",
+                  "requirement": "",
+                  "description": "摧魂定魄的定身效果增加1秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon1_2.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd1_1_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "飞魂九霄",
+                  "requirement": "",
+                  "description": "拘魂·天增加的直接攻击额外增加500点",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon1_3.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd1_2_1.jpg"
+                },
+                {
+                  "name": "动骨伤筋",
+                  "requirement": "",
+                  "description": "剔魂削骨触发虚弱效果时，同时降低目标2000点命中",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon1_4.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd1_2_2.jpg"
+                },
+                {
+                  "name": "魂牵梦绊",
+                  "requirement": "",
+                  "description": "摧魂定魄的冷却时间降低10秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon1_5.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd1_2_3.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "惊心怵目",
+                  "requirement": "",
+                  "description": "剜心镰对目标造成会心一击时，有35%概率减少炉上青烟2秒冷却",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon1_6.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd1_3_1.jpg"
+                },
+                {
+                  "name": "镰风摄魄",
+                  "requirement": "",
+                  "description": "剜心镰命中目标时有10%概率减少摧魂定魄2秒冷却",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon1_7.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd1_3_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "因果有终",
+                  "requirement": "",
+                  "description": "百倍奉还对目标造成会心一击伤害时，此次最终伤害额外提高15%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon1_8.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd1_4_1.jpg"
+                },
+                {
+                  "name": "一网打尽",
+                  "requirement": "",
+                  "description": "百倍奉还击败目标时，立即清除拘魂·天、拘魂·地、拘魂·命和百倍奉还100%的冷却时间",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon1_9.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd1_4_2.jpg"
+                },
+                {
+                  "name": "斩草除根",
+                  "requirement": "",
+                  "description": "魂离魄散每成功击败一个目标，则减少魂离魄散3秒的冷却时间",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon1_10.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd1_4_3.jpg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://tlhj-activity.changyou.com/tlhj/jezg/20241008/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "剜心镰·滞脉",
+                  "requirement": "",
+                  "description": "剜心镰攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon2_1.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd2_1_1.jpg"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "",
+                  "description": "受到玩家的内外功伤害降低5%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon2_2.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd2_1_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "雨锁危楼",
+                  "requirement": "",
+                  "description": "拘魂·天会心一击后有40%概率使目标封印1.5秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon2_3.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd2_2_1.jpg"
+                },
+                {
+                  "name": "挥镰断魂",
+                  "requirement": "",
+                  "description": "拘魂·地的会心一击伤害增加35%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon2_4.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd2_2_2.jpg"
+                },
+                {
+                  "name": "夜半蛇影",
+                  "requirement": "",
+                  "description": "炉上青烟额外增加750的毒攻击",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon2_5.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd2_2_3.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "噩梦缠身",
+                  "requirement": "",
+                  "description": "剜心镰对目标造成会心一击时，有20%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon2_6.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd2_3_1.jpg"
+                },
+                {
+                  "name": "天命所归",
+                  "requirement": "",
+                  "description": "拘魂·命对玩家目标造成会心一击时100%概率立即回复自身血上限3%的血量",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon2_7.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd2_3_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "主动技，使自身会心一击伤害提高20%，持续8秒。冷却时间150秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon2_8.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd2_4_1.jpg"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "主动技，使自身会心提高10%，持续8秒。冷却时间150秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon2_9.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd2_4_2.jpg"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "主动技，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon2_10.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd2_4_3.jpg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://tlhj-activity.changyou.com/tlhj/jezg/20241008/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "有仇必报",
+                  "requirement": "",
+                  "description": "百倍奉还的会心一击率增加3%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon3_1.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd3_1_1.jpg"
+                },
+                {
+                  "name": "长镰葬魂",
+                  "requirement": "",
+                  "description": "魂离魄散的会心一击率增加3%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon3_2.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd3_1_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "魂不附体",
+                  "requirement": "",
+                  "description": "拘魂·天的命中率提高5%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon3_3.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd3_2_1.jpg"
+                },
+                {
+                  "name": "清浊怎辨",
+                  "requirement": "",
+                  "description": "炉上青烟触发失明的概率提高5%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon3_4.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd3_2_2.jpg"
+                },
+                {
+                  "name": "镰引忘川",
+                  "requirement": "",
+                  "description": "判指阴阳的会心一击率增加3%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon3_5.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd3_2_3.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "旧怨新仇",
+                  "requirement": "",
+                  "description": "百倍奉还命中目标有30%概率减少锁魂斩2秒的冷却时间",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon3_6.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd3_3_1.jpg"
+                },
+                {
+                  "name": "残雪将融",
+                  "requirement": "",
+                  "description": "无我三界的冷却时间减少10秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon3_7.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd3_3_2.jpg"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "嗔恨俱消",
+                  "requirement": "",
+                  "description": "天地不仁的打怒效果额外增加100点",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon3_8.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd3_4_1.jpg"
+                },
+                {
+                  "name": "前缘再续",
+                  "requirement": "",
+                  "description": "生死由我的持续时间增加2秒",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon3_9.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd3_4_2.jpg"
+                },
+                {
+                  "name": "斩尽杀绝",
+                  "requirement": "",
+                  "description": "百倍奉还对血量低于20%的目标造成的伤害额外再次提高15%",
+                  "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/jezg/20241008/pc/img/pm/p1_4_pm_icon3_10.jpg",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_wd3_4_3.jpg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "恶因善果",
+                  "requirement": "",
+                  "description": "拘魂 · 天未命中目标时，有100%概率减少拘魂技能2秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/panming/skill1.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_1.png"
+                },
+                {
+                  "name": "乍地生欢",
+                  "requirement": "",
+                  "description": "拘魂 · 地未命中目标时，有35%概率使自身获得拘魂 · 地状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/panming/skill2.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "夺魂祭天",
+                  "requirement": "",
+                  "description": "拘魂 · 天对目标造成会心一击伤害时，有40%概率使目标的丧魂 · 天效果提高至20秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/panming/skill3.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_3.png"
+                },
+                {
+                  "name": "持僵槁木",
+                  "requirement": "",
+                  "description": "判指阴阳消耗2魂时，麻痹时间减为2秒，消耗3魂时，麻痹时间增加为6秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/panming/skill4.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_4.png"
+                },
+                {
+                  "name": "亡魂末路",
+                  "requirement": "",
+                  "description": "拘魂 · 地对目标造成会心一击伤害时，有40%概率使目标的丧魂 · 地效果提高至20秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/panming/skill5.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "生无所依",
+                  "requirement": "",
+                  "description": "使用百倍奉还时，如果目标处于锁魂斩的封印状态，命中率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/panming/skill6.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_6.png"
+                },
+                {
+                  "name": "三界神通",
+                  "requirement": "",
+                  "description": "无我三界消耗和恢复的血量减少至25%，需求的最低血量减少至35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/panming/skill7.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "绞魂三哭",
+                  "requirement": "",
+                  "description": "百倍奉还对有3种丧魂状态的目标造成的伤害倍率提高25%/小提示：满级心法下，此效果升至五级后对3种丧魂状态的目标的伤害倍率由315%变为340%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/panming/skill8.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_8.png"
+                },
+                {
+                  "name": "向死而生",
+                  "requirement": "",
+                  "description": "自身释放生死由我后，处于该状态下的目标在每次受到致命一击时，有50%概率回复自身血上限2%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/panming/skill9.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_9.png"
+                },
+                {
+                  "name": "执掌黄泉",
+                  "requirement": "",
+                  "description": "魂离魄散击败目标时，必定获得1个拘魂状态，有35%概率获得2个，有10%概率获得3个(优先获得未拥有的拘魂状态，击败非玩家目标时不会获得命魂）",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/erengu/panming/skill10.png",
+                  "icon_local": "data/sects/erengu/icons/wudao/panming_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

@@ -1,0 +1,841 @@
+{
+  "sect_id": "xiaoyao",
+  "sect_name": "逍遥",
+  "liupai": [
+    {
+      "id": "yixian",
+      "name": "逸仙",
+      "feature": "飘逸输出",
+      "passive": {
+        "name": "飞星晔夜",
+        "description": "使用落英剑命中目标时，有10%概率触发一个10秒的状态，溪山行旅的命中率增加5%；使用凌波微步后，100%触发一个10秒的状态，聘风，溪山行旅命中率增加12%。",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/yixian/skill0.png",
+        "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "落英剑·神威",
+                  "requirement": "",
+                  "description": "落英剑增加的内功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-1/1-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd1_1_1.png"
+                },
+                {
+                  "name": "霁月行空",
+                  "requirement": "",
+                  "description": "云体风身增加的会心攻击提高为200%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-1/1-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "一指透春寒",
+                  "requirement": "需落英剑·神威升至5级",
+                  "description": "弹指神功对带有溪山行旅的目标使用时，额外增加3%会心一击率",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-1/2-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd1_2_1.png"
+                },
+                {
+                  "name": "凌霄揽月",
+                  "requirement": "需要当前流派修行等级达到5级",
+                  "description": "鲲跃北溟将附带普攻伤害，并吸收伤害的25%化为己用",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-1/2-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd1_2_2.png"
+                },
+                {
+                  "name": "旋花穿云",
+                  "requirement": "需要霁月行空升至5级",
+                  "description": "溪山行旅的会心一击率增加2.5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-1/2-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "时移如梭",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "弹指神功命中目标时有20%概率清除溪山行旅冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-1/3-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd1_3_1.png"
+                },
+                {
+                  "name": "绘洗晴岚",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "溪山行旅命中目标时有10%概率清除弹指神功冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-1/3-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "畅淋漓",
+                  "requirement": "需要时移如梭升至5级",
+                  "description": "溪山行旅造成的伤害提高25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-1/4-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd1_4_1.png"
+                },
+                {
+                  "name": "踏浪濯心",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "溪山行旅对带有带有溪山行旅的目标使用时，额外增加5%命中率",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-1/4-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd1_4_2.png"
+                },
+                {
+                  "name": "穿林打叶",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "弹指神功的命中率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-1/4-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "落英剑·滞脉",
+                  "requirement": "",
+                  "description": "落英剑攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-1/1-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd2_1_1.png"
+                },
+                {
+                  "name": "落英剑·攻心",
+                  "requirement": "",
+                  "description": "落英剑对目标造成的内功攻击伤害增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-1/1-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "定风波",
+                  "requirement": "需将落英剑·滞脉修行至5级",
+                  "description": "弹指神功命中目标后有15%概率使目标散功1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-1/2-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd2_2_1.png"
+                },
+                {
+                  "name": "金石为开",
+                  "requirement": "",
+                  "description": "弹指神功攻击有溪山行旅状态的目标，增加10%伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-1/2-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd2_2_2.png"
+                },
+                {
+                  "name": "夜尽无明",
+                  "requirement": "需将落英剑·攻心修行至5级",
+                  "description": "潇湘夜雨触发失明的概率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-1/2-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "寸步难行",
+                  "requirement": "",
+                  "description": "落英剑对目标造成伤害时，有5%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-1/3-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd2_3_1.png"
+                },
+                {
+                  "name": "剑心至明",
+                  "requirement": "",
+                  "description": "溪山行旅的会心一击伤害增加35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-1/3-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "获得技能：唯我自在，使自身会心一击伤害提高20%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-1/4-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "获得技能：凝光照雪，使自身会心提高10%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-1/4-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "获得技能：气定神闲，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-1/4-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "落英点星",
+                  "requirement": "",
+                  "description": "落英剑对目标造成会心一击伤害时，有50%概率触发点星状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-1/1-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd3_1_1.png"
+                },
+                {
+                  "name": "沧海升涛",
+                  "requirement": "",
+                  "description": "定海神针的每次伤害提高100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-1/1-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "指聚芳华",
+                  "requirement": " 需要落英点星 升至5级 ",
+                  "description": "弹指神功的伤害增加25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-1/2-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd3_2_1.png"
+                },
+                {
+                  "name": "暴雨笼月",
+                  "requirement": "",
+                  "description": "潇湘夜雨对目标造成会心一击伤害时，触发失明的概率增加25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-1/2-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd3_2_2.png"
+                },
+                {
+                  "name": "渊心渐明",
+                  "requirement": " 需要沧海升涛 升至5级 ",
+                  "description": "鲲跃北溟的冷却时间减少150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-1/2-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "落花时浅",
+                  "requirement": "",
+                  "description": "落英剑对目标造成会心一击伤害时，有40%概率减少溪山行旅2秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-1/3-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd3_3_1.png"
+                },
+                {
+                  "name": "弹指破云",
+                  "requirement": "",
+                  "description": "弹指神功的会心一击伤害增加60%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-1/3-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "潮音惊风",
+                  "requirement": " 需要落花时浅 升至5级 ",
+                  "description": "溪山行旅对目标造成会心一击时，使目标虚弱的概率增加15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-1/4-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd3_4_1.png"
+                },
+                {
+                  "name": "海棠摧树",
+                  "requirement": "",
+                  "description": "溪山行旅命中目标后，使目标虚弱的概率增加3%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-1/4-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd3_4_2.png"
+                },
+                {
+                  "name": "凭风折柳",
+                  "requirement": "",
+                  "description": "弹指神功对目标造成会心一击伤害时，有50%概率清除弹指神功的冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-1/4-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "风聚溪山",
+                  "requirement": "",
+                  "description": "骋风状态下，溪山行旅的会心一击率增加3%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/yixian/skill1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_1.png"
+                },
+                {
+                  "name": "骤雨摧枝",
+                  "requirement": "",
+                  "description": "潇湘夜雨的会心一击率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/yixian/skill2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "山火袭身",
+                  "requirement": "",
+                  "description": "溪山行旅额外增加火攻击400点",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/yixian/skill3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_3.png"
+                },
+                {
+                  "name": "湘江溯影",
+                  "requirement": "",
+                  "description": "潇湘夜雨命中目标时，减少鲲跃北溟30秒的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/yixian/skill4.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_4.png"
+                },
+                {
+                  "name": "流光夜雨",
+                  "requirement": "",
+                  "description": "潇湘夜雨的冷却时间减少15秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/yixian/skill5.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "指间春生",
+                  "requirement": "",
+                  "description": "弹指神功对目标造成会心一击时，有50%概率回复自身3%血上限的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/yixian/skill6.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_6.png"
+                },
+                {
+                  "name": "朝暮同辉",
+                  "requirement": "",
+                  "description": "鲲跃北溟命中目标时，有10%概率清除鲲跃北溟的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/yixian/skill7.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "虚室生白",
+                  "requirement": "",
+                  "description": "若溪山行旅命中目标但未使目标虚弱，则15秒内下次溪山行旅命中时使目标虚弱的几率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/yixian/skill8.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_8.png"
+                },
+                {
+                  "name": "空山回响",
+                  "requirement": "",
+                  "description": "溪山行旅命中目标并触发虚弱效果时，有10%概率清除溪山行旅的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/yixian/skill9.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_9.png"
+                },
+                {
+                  "name": "北溟揽月",
+                  "requirement": "",
+                  "description": "鲲跃北溟对目标造成会心一击时，吸收伤害化为己用的比例提高100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/yixian/skill10.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/yixian_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minggui",
+      "name": "明鬼",
+      "feature": "陷阱大师",
+      "passive": {
+        "name": "欺烟困雨",
+        "description": "使用落英剑命中目标时，有10%概率触发一个10秒的状态，在此状态下，释放的桃花阵伤害翻倍；释放的八阵图作用范围从4米修改为7米；释放的诛仙阵作用范围从4米修改为7米；定海神针额外给目标1个减速30%，持续3秒的状态；步步生花额外造成0.2秒的散功效果。画地为牢命中目标必定触发陷阱精通效果",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/minggui/skill0.png",
+        "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "落英剑·神威",
+                  "requirement": "",
+                  "description": "落英剑增加的内功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-2/1-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd1_1_1.png"
+                },
+                {
+                  "name": "骨重识寒",
+                  "requirement": "",
+                  "description": "桃花阵的伤害增加25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-2/1-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "碎尘泥",
+                  "requirement": "需要落英剑·神威升至5级",
+                  "description": "定海神针的每次伤害增加50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-2/2-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd1_2_1.png"
+                },
+                {
+                  "name": "罔象促梦",
+                  "requirement": "需要落英剑·神威升至5级",
+                  "description": "定海神针的冷却时间减少10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-2/2-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd1_2_2.png"
+                },
+                {
+                  "name": "烛花催夜",
+                  "requirement": "需要骨重识寒升至5级",
+                  "description": "画地为牢的冷却时间减少10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-2/2-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "残春待晓",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "步步生花释放时，有75%概率减少步步生花10秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-2/3-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd1_3_1.png"
+                },
+                {
+                  "name": "怨清商",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "步步生花的陷阱造成伤害时，有30%概率增加20点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-2/3-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "浪流风逐",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "开启步步生花时，自身移动速度增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-2/4-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd1_4_1.png"
+                },
+                {
+                  "name": "烟霏殁",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "步步生花的陷阱伤害提高50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-2/4-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd1_4_2.png"
+                },
+                {
+                  "name": "蔽日吞天",
+                  "requirement": "需要怨清商升至5级",
+                  "description": "惊涛骇浪额外增加一个持续1.5秒的定身状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf8-2/4-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "落英剑·滞脉",
+                  "requirement": "",
+                  "description": "落英剑攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-2/1-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd2_1_1.png"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "",
+                  "description": "受到玩家的内外功伤害降低5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-2/1-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "点灵犀",
+                  "requirement": "需将落英剑·滞脉修行至5级",
+                  "description": "弹指神功会心一击时有60%概率使目标散功1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-2/2-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd2_2_1.png"
+                },
+                {
+                  "name": "碎玉研珠",
+                  "requirement": "",
+                  "description": "弹指神功的会心一击伤害增加35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-2/2-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd2_2_2.png"
+                },
+                {
+                  "name": "一念通神",
+                  "requirement": "需将固若金汤修行至5级",
+                  "description": "画地为牢命中目标后，有25%概率清除弹指神功冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-2/2-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "摧风倒履",
+                  "requirement": "",
+                  "description": "落英剑对目标造成会心一击时，有20%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-2/3-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd2_3_1.png"
+                },
+                {
+                  "name": "凭云浣月",
+                  "requirement": "",
+                  "description": "落英剑命中目标有10%概率减少八阵图5秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-2/3-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "获得技能：唯我自在，使自身会心一击伤害提高20%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-2/4-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "获得技能：凝光照雪，使自身会心提高10%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-2/4-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "获得技能：气定神闲，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf8-2/4-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "欲观烟雨",
+                  "requirement": "",
+                  "description": "落英剑触发欺烟困雨的概率增加到15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-2/1-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd3_1_1.png"
+                },
+                {
+                  "name": "久负晚晴",
+                  "requirement": "",
+                  "description": "洛神图附带的灼烧效果持续时间增加5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-2/1-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "此间朝夕",
+                  "requirement": " 需要欲观烟雨 升至5级 ",
+                  "description": "八阵图的运气时间减少50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-2/2-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd3_2_1.png"
+                },
+                {
+                  "name": "指聚芳华",
+                  "requirement": "",
+                  "description": "弹指神功的伤害增加25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-2/2-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd3_2_2.png"
+                },
+                {
+                  "name": "桃枝解意",
+                  "requirement": " 需要久负晚晴 升至5级 ",
+                  "description": "桃花阵的运气时间减少50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-2/2-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "月堕春归",
+                  "requirement": "",
+                  "description": "落英剑对目标造成会心一击伤害时，有100%概率减少步步生花和画地为牢3秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-2/3-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd3_3_1.png"
+                },
+                {
+                  "name": "松风撼岳",
+                  "requirement": "",
+                  "description": "溪山行旅的会心一击伤害增加70%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-2/3-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "暮雪除光",
+                  "requirement": " 需要月堕春归 升至5级 ",
+                  "description": "画地为牢命中目标时，额外给目标一个治疗降低50%效果的状态，持续15秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-2/4-1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd3_4_1.png"
+                },
+                {
+                  "name": "青莲缠步",
+                  "requirement": " 需要月堕春归 升至5级 ",
+                  "description": "步步生花的陷阱造成伤害时，有30%概率定身目标1秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-2/4-2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd3_4_2.png"
+                },
+                {
+                  "name": "垂云落絮",
+                  "requirement": " 需要松风撼岳 升至5级 ",
+                  "description": "溪山行旅对带有灼烧效果的目标造成会心一击伤害时，使目标虚弱的概率增加18%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf8-2/4-3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "沉烟久困",
+                  "requirement": "",
+                  "description": "欺烟困雨的持续时间增加到15秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/minggui/skill1.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_1.png"
+                },
+                {
+                  "name": "画界成煞",
+                  "requirement": "",
+                  "description": "画地为牢命中目标时，自身怒气增加75点",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/minggui/skill2.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "烟雨惊鸿",
+                  "requirement": "",
+                  "description": "欺烟困雨状态下，弹指神通的会心一击率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/minggui/skill3.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_3.png"
+                },
+                {
+                  "name": "欲赴溪山",
+                  "requirement": "",
+                  "description": "每次主动释放陷阱都有100%概率减少溪山行旅2秒的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/minggui/skill4.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_4.png"
+                },
+                {
+                  "name": "罗网狂澜",
+                  "requirement": "",
+                  "description": "每次主动释放陷阱都有50%概率增加自身怒气30点",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/minggui/skill5.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "落花藏锋",
+                  "requirement": "",
+                  "description": "桃花阵额外附带自身最高属性攻50%的伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/minggui/skill6.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_6.png"
+                },
+                {
+                  "name": "新花散蕊",
+                  "requirement": "",
+                  "description": "步步生花产生的第一个陷阱有100%概率使目标散功1秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/minggui/skill7.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "落英生花",
+                  "requirement": "",
+                  "description": "欺烟困雨状态期间，使用落英剑对目标造成会心一击伤害时，有25%概率在目标脚底生成1个桃花阵陷阱，此陷阱不占用自身陷阱上限，并享受部分武道效果加成",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/minggui/skill8.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_8.png"
+                },
+                {
+                  "name": "无处遁形",
+                  "requirement": "",
+                  "description": "画地为牢结束后，目标有75%概率获得一个状态：无法使用位移与隐身技能，持续5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/minggui/skill9.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_9.png"
+                },
+                {
+                  "name": "花开云隐",
+                  "requirement": "",
+                  "description": "步步生花释放时，有100%概率使自身隐身3秒，隐身时移动速度减半",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xiaoyao/minggui/skill10.png",
+                  "icon_local": "data/sects/xiaoyao/icons/wudao/minggui_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

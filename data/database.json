@@ -1,0 +1,165 @@
+{
+  "name": "DragonOathHelper 基础数据库",
+  "sects_index": "data/sects.json",
+  "conflicts_report": "data/systems/conflicts_report.json",
+  "systems": [
+    {
+      "file": "data/systems/beast_soul.json",
+      "system": "兽魂系统",
+      "table_count": 6,
+      "tables": [
+        "兽魂升阶",
+        "兽魂升级消耗",
+        "融魂比例推算",
+        "兽魂总览",
+        "兽魂图鉴与产出",
+        "兽魂合成说明_龙吟"
+      ],
+      "size_bytes": 38637
+    },
+    {
+      "file": "data/systems/boss_dungeon.json",
+      "system": "副本、BOSS与掉落数据",
+      "table_count": 9,
+      "tables": [
+        "怀旧新BOSS会防血量汇总",
+        "老副本怪物数据",
+        "BOSS时间表",
+        "副本BOSS汇总",
+        "新副本BOSS详细属性",
+        "材料掉落",
+        "奇物爆率估算",
+        "奇物价格表",
+        "野外怪物掉落物品"
+      ],
+      "size_bytes": 237869
+    },
+    {
+      "file": "data/systems/combat_sect_calc.json",
+      "system": "战斗、门派数值与经验计算",
+      "table_count": 10,
+      "tables": [
+        "队伍平均等级计算器",
+        "全门派伤害计算器",
+        "升级心法经验金币",
+        "经验衰减倍率与师徒经验",
+        "全门派技能动作与命中会心",
+        "门派属性成长_装备表",
+        "人物伤害计算_装备表",
+        "门派属性成长_龙吟",
+        "武道领悟点数量",
+        "战斗技巧"
+      ],
+      "size_bytes": 117858
+    },
+    {
+      "file": "data/systems/diaowen_wenke.json",
+      "system": "雕纹、精绘与纹刻系统",
+      "table_count": 5,
+      "tables": [
+        "雕纹纹刻材料消耗",
+        "纹刻收益分析",
+        "雕纹精绘品级与金蚕丝消耗",
+        "雕纹部件与合成图样",
+        "雕纹图样补充_龙吟"
+      ],
+      "size_bytes": 65464
+    },
+    {
+      "file": "data/systems/equipment_gem.json",
+      "system": "装备、强化、宝石与暗器",
+      "table_count": 8,
+      "tables": [
+        "手工装备概率",
+        "手工装备选择指南",
+        "装备强化数据",
+        "暗器修炼与技能",
+        "宝石属性与种类",
+        "攻击宝石打怪伤害测算",
+        "宝石打法推荐",
+        "宝石合成与雕琢费用"
+      ],
+      "size_bytes": 70877
+    },
+    {
+      "file": "data/systems/life_guild_tasks.json",
+      "system": "帮派、称号、生活技能、跑商、任务与杂项",
+      "table_count": 11,
+      "tables": [
+        "帮派建设指南",
+        "其他姿势",
+        "称号属性加成总览",
+        "日常活动日程表",
+        "跑商路线与价格",
+        "漕运与运镖",
+        "生活技能",
+        "任务攻略技巧",
+        "藏宝图概率与机制",
+        "超远视角调整",
+        "经典服与怀旧服区别"
+      ],
+      "size_bytes": 141656
+    },
+    {
+      "file": "data/systems/lingwu.json",
+      "system": "灵武系统",
+      "table_count": 2,
+      "tables": [
+        "灵武拓展",
+        "灵武总览"
+      ],
+      "size_bytes": 3527
+    },
+    {
+      "file": "data/systems/npc_monsters.json",
+      "system": "NPC与怪物坐标数据",
+      "table_count": 1,
+      "tables": [
+        "NPC和怪物数据"
+      ],
+      "size_bytes": 11883519
+    },
+    {
+      "file": "data/systems/pets.json",
+      "system": "珍兽系统",
+      "table_count": 14,
+      "tables": [
+        "资质计算器",
+        "成长率查询",
+        "性格技能发动概率",
+        "宝宝相关概率",
+        "升级经验",
+        "资质上限性格概率",
+        "珍兽套装",
+        "宝宝成长率区间",
+        "成长的影响",
+        "资质对属性的影响",
+        "珍兽悟性提升",
+        "珍兽技能介绍",
+        "珍兽技能搭配",
+        "珍兽综合笔记_龙吟"
+      ],
+      "size_bytes": 131285
+    },
+    {
+      "file": "data/systems/qiqingren.json",
+      "system": "七情刃系统",
+      "table_count": 1,
+      "tables": [
+        "七情刃说明书"
+      ],
+      "size_bytes": 31050
+    },
+    {
+      "file": "data/systems/wuhun.json",
+      "system": "武魂系统",
+      "table_count": 3,
+      "tables": [
+        "武魂属性计算器",
+        "武魂培养与合成",
+        "武魂详细说明_龙吟"
+      ],
+      "size_bytes": 53354
+    }
+  ]
+}

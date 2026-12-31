@@ -1,0 +1,841 @@
+{
+  "sect_id": "gaibang",
+  "sect_name": "丐帮",
+  "liupai": [
+    {
+      "id": "jiukuang",
+      "name": "酒狂",
+      "feature": "循环输出",
+      "passive": {
+        "name": "且醉且狂",
+        "description": "消耗连击段的单体输出技能伤害增加15%，控鹤式技能会心一击时额外增加10%概率获得2个连击段",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/jiukuang/skill0.png",
+        "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "蟠龙击·神威",
+                  "requirement": "",
+                  "description": "蟠龙击增加的外功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-1/1-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd1_1_1.png"
+                },
+                {
+                  "name": "龙息",
+                  "requirement": "",
+                  "description": "青龙出水触发回复血量的概率增加20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-1/1-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "破阵急奏",
+                  "requirement": "需要蟠龙击·神威升至5级",
+                  "description": "冲阵斩将的冷却时间减少10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-1/2-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd1_2_1.png"
+                },
+                {
+                  "name": "烟锁迷阵",
+                  "requirement": "需要蟠龙击·神威升至5级",
+                  "description": "冲阵斩将命中目标有50%的概率使目标进入僵硬状态，移动速度减少60%，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-1/2-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd1_2_2.png"
+                },
+                {
+                  "name": "揽杯倾盏",
+                  "requirement": "需要龙息升至5级",
+                  "description": "青龙出水触发回复血量，有35%概率额外回复自身血上限5%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-1/2-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "虬龙返",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "蟠龙击击中目标有30%的概率额外获得1个连击点",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-1/3-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd1_3_1.png"
+                },
+                {
+                  "name": "醉里腾挪",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "每次闪避攻击有50%的概率获得1个连击点",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-1/3-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "酩酊龙舞",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "飞龙在天一段伤害增加500点，二段伤害增加750点，三段伤害增加1000点",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-1/4-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd1_4_1.png"
+                },
+                {
+                  "name": "酣然一醉",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "飞龙在天一段最终造成的伤害提高为115%，二段最终造成的伤害提高为140%，三段最终造成的伤害提高为165%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-1/4-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd1_4_2.png"
+                },
+                {
+                  "name": "吞风饮雨",
+                  "requirement": "需要当前流派修行等级达到15级且醉里腾挪升至5级",
+                  "description": "飞龙在天在命中目标时，一段能减少青龙出水和棒打狗头5秒冷却时间，二段能减少青龙出水和棒打狗头10秒冷却时间，三段能减少青龙出水和棒打狗头15秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-1/4-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "蟠龙击·破壁",
+                  "requirement": "",
+                  "description": "蟠龙击攻击目标时，有20%概率无视目标30%的外功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-1/1-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd2_1_1.png"
+                },
+                {
+                  "name": "蟠龙击·彻骨",
+                  "requirement": "",
+                  "description": "蟠龙击对目标造成的外功伤害增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-1/1-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "掌中池鱼",
+                  "requirement": "需将蟠龙击·破壁修行至5级",
+                  "description": "冲阵斩将命中目标后有15%概率使目标封穴1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-1/2-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd2_2_1.png"
+                },
+                {
+                  "name": "醉里寻欢",
+                  "requirement": "",
+                  "description": "棒打狗头的冷却时间减少30秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-1/2-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd2_2_2.png"
+                },
+                {
+                  "name": "花醉满堂",
+                  "requirement": "需将蟠龙击·彻骨修行至5级",
+                  "description": "冲阵斩将的命中率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-1/2-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "长歌衔酒",
+                  "requirement": "",
+                  "description": "蟠龙击对目标造成伤害时，有5%概率使目标定身2秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-1/3-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd2_3_1.png"
+                },
+                {
+                  "name": "空樽邀月",
+                  "requirement": "",
+                  "description": "闪避攻击后，有20%概率使自身获得一个状态，此状态下攻击必命中，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-1/3-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "风卷行云",
+                  "requirement": "此技能降低/提高的移动速度可跟其他降低/提高移动速度叠加",
+                  "description": "获得技能：风卷行云，15米释放距离，对敌对目标使用，吸取对方精力，使目标移动速度降低25%，自身移动速度提高25%，持续10秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-1/4-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd2_4_1.png"
+                },
+                {
+                  "name": "流风化羽",
+                  "requirement": "",
+                  "description": "获得技能：流风化羽，自身移动速度提高45%，且自身伤害提高2.5%，持续8秒，冷却时间120秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-1/4-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd2_4_2.png"
+                },
+                {
+                  "name": "俱寂无声",
+                  "requirement": "",
+                  "description": "获得技能：俱寂无声，10米释放距离，使目标定身5秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-1/4-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "连山绝命",
+                  "requirement": "",
+                  "description": "消耗连击段的单体输出技能命中率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-1/1-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd3_1_1.png"
+                },
+                {
+                  "name": "苍龙醉意",
+                  "requirement": "",
+                  "description": "飞龙在天第三段伤害额外增加会心一击率5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-1/1-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "风斩楼兰",
+                  "requirement": "需要连山绝命 升至5级",
+                  "description": "冲阵斩将的伤害提高40%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-1/2-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd3_2_1.png"
+                },
+                {
+                  "name": "浊酒止戈",
+                  "requirement": "",
+                  "description": "棒打狗头三段的封穴时间提高到3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-1/2-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd3_2_2.png"
+                },
+                {
+                  "name": "骤雨裁光",
+                  "requirement": "",
+                  "description": "棒打狗头的冷却时间减少40秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-1/2-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "暮景将尽",
+                  "requirement": "",
+                  "description": "八步赶蝉的冷却时间减少15秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-1/3-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd3_3_1.png"
+                },
+                {
+                  "name": "纵酒伏龙",
+                  "requirement": "",
+                  "description": "飞龙在天一段同时减少目标外防20%；二段减少目标外防40%；三段减少目标外防60%状态持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-1/3-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "寒山三叠",
+                  "requirement": "",
+                  "description": "履霜冰至修改为下三次攻击的会心一击率增加50%，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-1/4-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd3_4_1.png"
+                },
+                {
+                  "name": "凛冰入喉",
+                  "requirement": "",
+                  "description": "履霜冰至修改为提高自身会心攻击35%，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-1/4-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd3_4_2.png"
+                },
+                {
+                  "name": "霜龙饮雪",
+                  "requirement": "",
+                  "description": "履霜冰至修改为，状态持续期间，飞龙在天第三段对目标造成伤害后，可额外给自身回复此次伤害40%的血量，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-1/4-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "引风叠潮",
+                  "requirement": "",
+                  "description": "震惊百里命中目标时，有50%概率额外获得一个连击段",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/jiukuang/skill1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_1.png"
+                },
+                {
+                  "name": "凝光入盏",
+                  "requirement": "",
+                  "description": "青龙出水的会心一击率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/jiukuang/skill2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "醉月连星",
+                  "requirement": "",
+                  "description": "飞龙在天命中目标时，有25%概率额外获得一个连击段",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/jiukuang/skill3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_3.png"
+                },
+                {
+                  "name": "飞龙碎月",
+                  "requirement": "",
+                  "description": "飞龙在天的会心一击率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/jiukuang/skill4.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_4.png"
+                },
+                {
+                  "name": "烈酒赠春",
+                  "requirement": "",
+                  "description": "青龙出水造成会心一击时，有100%概率触发回血效果",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/jiukuang/skill5.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "泼酒续势",
+                  "requirement": "",
+                  "description": "冲阵斩将释放时，有75%概率消耗所有连击点，同时每消耗一个连击段可减少冲阵斩将4秒的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/jiukuang/skill6.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_6.png"
+                },
+                {
+                  "name": "破浪回潮",
+                  "requirement": "",
+                  "description": "棒打狗头命中目标后，减少自身青龙出水5秒的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/jiukuang/skill7.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "龙腾时隙",
+                  "requirement": "",
+                  "description": "龙战于野状态下，闪避攻击时，有50%概率减少冲阵斩将5秒的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/jiukuang/skill8.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_8.png"
+                },
+                {
+                  "name": "龙啸九天",
+                  "requirement": "",
+                  "description": "飞龙在天释放后获得1个6秒的状态：释放飞龙在天造成的伤害增加20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/jiukuang/skill9.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_9.png"
+                },
+                {
+                  "name": "日月归山",
+                  "requirement": "",
+                  "description": "棒打狗头的冷却时间减少35秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/jiukuang/skill10.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/jiukuang_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xingxia",
+      "name": "行侠",
+      "feature": "群体输出",
+      "passive": {
+        "name": "杀破狼",
+        "description": "群体伤害技能的伤害增加10%，擒龙式降低的命中效果翻倍",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/xingxia/skill0.png",
+        "icon_local": "data/sects/gaibang/icons/wudao/xingxia_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "蟠龙击·神威",
+                  "requirement": "",
+                  "description": "蟠龙击增加的外功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-2/1-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd1_1_1.png"
+                },
+                {
+                  "name": "千里烟瘴",
+                  "requirement": "",
+                  "description": "千里横行额外增加毒攻击750点",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-2/1-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "速战速决",
+                  "requirement": "需要蟠龙击·神威升至5级",
+                  "description": "天下无狗的冷却时间减少100秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-2/2-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd1_2_1.png"
+                },
+                {
+                  "name": "风掠广陌",
+                  "requirement": "需要蟠龙击·神威升至5级",
+                  "description": "天下无狗的范围修改为10米",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-2/2-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd1_2_2.png"
+                },
+                {
+                  "name": "千里疾驰",
+                  "requirement": "需要千里烟瘴升至5级",
+                  "description": "千里横行的冷却时间减少25秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-2/2-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "龙行乾坤",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "蟠龙击会心一击时有30%概率减少横扫乾坤2秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-2/3-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd1_3_1.png"
+                },
+                {
+                  "name": "迭步蓄势",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "每次闪避攻击增加25点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-2/3-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "断肠天涯",
+                  "requirement": "需要龙行乾坤升至5级",
+                  "description": "横扫乾坤额外增加毒攻500点",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-2/4-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd1_4_1.png"
+                },
+                {
+                  "name": "乾坤覆",
+                  "requirement": "需要龙行乾坤升至5级",
+                  "description": "横扫乾坤的伤害提高为115%，目标修改为8个",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-2/4-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd1_4_2.png"
+                },
+                {
+                  "name": "潜龙入海",
+                  "requirement": "需要迭步蓄势升至5级",
+                  "description": "龙战于野修改为增加自身25%闪避率，持续15秒或者闪避15次失效",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf2-2/4-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "蟠龙击·破壁",
+                  "requirement": "",
+                  "description": "蟠龙击攻击目标时，有20%概率无视目标30%的外功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-2/1-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd2_1_1.png"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "",
+                  "description": "受到玩家的内外功伤害降低5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-2/1-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "惊鸿绝脉",
+                  "requirement": "需将蟠龙击·破壁修行至5级",
+                  "description": "冲阵斩将会心一击时有60%概率使目标封穴1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-2/2-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd2_2_1.png"
+                },
+                {
+                  "name": "痛饮千坛",
+                  "requirement": "",
+                  "description": "冲阵斩将的会心一击伤害增加35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-2/2-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd2_2_2.png"
+                },
+                {
+                  "name": "舟摇帘绕",
+                  "requirement": "需将固若金汤修行至5级",
+                  "description": "千里横行击中目标时，使目标降低移动速度30%，持续5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-2/2-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "断杖拘狼",
+                  "requirement": "",
+                  "description": "蟠龙击对目标造成会心一击时，有20%概率使目标定身2秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-2/3-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd2_3_1.png"
+                },
+                {
+                  "name": "坐观云卷",
+                  "requirement": "",
+                  "description": "横扫乾坤状态下，使自身受到会心一击伤害降低35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-2/3-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "风卷行云",
+                  "requirement": "此技能降低/提高的移动速度可跟其他降低/提高移动速度叠加",
+                  "description": "获得技能：风卷行云，15米释放距离，对敌对目标使用，吸取对方精力，使目标移动速度降低25%，自身移动速度提高25%，持续10秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-2/4-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd2_4_1.png"
+                },
+                {
+                  "name": "流风化羽",
+                  "requirement": "",
+                  "description": "获得技能：流风化羽，自身移动速度提高45%，且自身伤害提高2.5%，持续8秒，冷却时间120秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-2/4-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd2_4_2.png"
+                },
+                {
+                  "name": "俱寂无声",
+                  "requirement": "",
+                  "description": "获得技能：俱寂无声，10米释放距离，使目标定身5秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf2-2/4-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "万劫飞影",
+                  "requirement": "",
+                  "description": "每次释放群体伤害技能后，可获得一个使自身闪避提高10%的状态，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-2/1-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd3_1_1.png"
+                },
+                {
+                  "name": "万星敛月",
+                  "requirement": "",
+                  "description": "天下无狗释放后，按照命中的目标数，可使横扫乾坤减少目标数乘2.5的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-2/1-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "羽幻光阴",
+                  "requirement": " 需要万劫飞影 升至5级 ",
+                  "description": "每次闪避攻击有100%概率减少棒打狗头2秒的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-2/2-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd3_2_1.png"
+                },
+                {
+                  "name": "目眇音销",
+                  "requirement": "",
+                  "description": "潜龙勿用的冷却时间减少25秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-2/2-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd3_2_2.png"
+                },
+                {
+                  "name": "乾坤刹那",
+                  "requirement": " 需要万星敛月 升至5级 ",
+                  "description": "横扫乾坤冷却时间减少15秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-2/2-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "狂风逐雨",
+                  "requirement": "",
+                  "description": "千里横行释放后有15%概率清除千里横行的冷却时间,60秒最多触发1次",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-2/3-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd3_3_1.png"
+                },
+                {
+                  "name": "西风迟啸",
+                  "requirement": "",
+                  "description": "横扫乾坤对目标的减速时间提高到6秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-2/3-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "江海停舟",
+                  "requirement": " 需要狂风逐雨 升至5级 ",
+                  "description": "千里横行的攻击范围提高到自身13米，同时会给命中的目标一个持续2秒的定身状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-2/4-1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd3_4_1.png"
+                },
+                {
+                  "name": "千树凋零",
+                  "requirement": "",
+                  "description": "横扫乾坤对目标造成伤害时，同时会打掉目标所受伤害5%的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-2/4-2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd3_4_2.png"
+                },
+                {
+                  "name": "掠影扶光",
+                  "requirement": " 需要西风迟啸 升至5级 ",
+                  "description": "横扫乾坤持续期间，累计闪避15次伤害后则横扫乾坤有15%概率对目标造成的伤害翻倍",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf2-2/4-3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "倾酒醉目",
+                  "requirement": "",
+                  "description": "见龙在田使目标中毒时，额外降低目标1000点命中",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/xingxia/skill1.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_1.png"
+                },
+                {
+                  "name": "鸩酒迷心",
+                  "requirement": "",
+                  "description": "有见龙在田中毒状态的目标对自身攻击时的命中率降低2%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/xingxia/skill2.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "凛霜散魂",
+                  "requirement": "",
+                  "description": "履霜冰至状态下，天下无狗有20%概率对目标额外造成3秒散功状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/xingxia/skill3.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_3.png"
+                },
+                {
+                  "name": "醉步迷踪",
+                  "requirement": "",
+                  "description": "沾衣十八跌状态下，自身闪避率增加1%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/xingxia/skill4.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_4.png"
+                },
+                {
+                  "name": "化力乘风",
+                  "requirement": "",
+                  "description": "龙战于野消耗自身连击段，每消耗1段，额外使闪避率增加1.5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/xingxia/skill5.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "潜龙缚步",
+                  "requirement": "",
+                  "description": "潜龙勿用额外对目标造成1.5秒的定身效果",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/xingxia/skill6.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_6.png"
+                },
+                {
+                  "name": "酩酊惊心",
+                  "requirement": "",
+                  "description": "千里横行的会心一击率提高5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/xingxia/skill7.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "乾坤摧世",
+                  "requirement": "",
+                  "description": "横扫乾坤期间，若范围内只有1个敌对目标，则每次横扫乾坤都有35%概率对目标造成155%伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/xingxia/skill8.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_8.png"
+                },
+                {
+                  "name": "横行复始",
+                  "requirement": "",
+                  "description": "横扫乾坤持续时间内，横扫乾坤本身每累计造成15次伤害，则自动释放一次一段伤害且必中的千里横行，不影响技能原有冷却，不消耗连击段，并享受杀破狼、千里烟瘴、舟摇帘绕、江海停舟、酩酊惊心武道效果加成",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/xingxia/skill9.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_9.png"
+                },
+                {
+                  "name": "酌酒归元",
+                  "requirement": "",
+                  "description": "千里横行释放时，每个连击段能恢复自身血上限2%的血量",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/gaibang/xingxia/skill10.png",
+                  "icon_local": "data/sects/gaibang/icons/wudao/xingxia_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

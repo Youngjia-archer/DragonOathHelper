@@ -1,0 +1,211 @@
+{
+  "sect_id": "murong",
+  "sect_name": "慕容",
+  "source_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/index.html",
+  "xinfa": [
+    {
+      "name": "江南剑诀",
+      "description": "",
+      "skills": [
+        {
+          "name": "柳拂衣",
+          "summary": "",
+          "description": "单体近身攻击 增加内功攻击554点",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill1.png",
+          "icon_local": "data/sects/murong/icons/skills/01.png"
+        },
+        {
+          "name": "气定六合",
+          "summary": "",
+          "description": "范围攻击 自身周围5米范围内，最多10个目标，内功攻击增加46188点",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill1.png",
+          "icon_local": "data/sects/murong/icons/skills/02.png"
+        },
+        {
+          "name": "天增岁月",
+          "summary": "",
+          "description": "单体强化 增加目标生命值3590点，持续31分钟",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill1.png",
+          "icon_local": "data/sects/murong/icons/skills/03.png"
+        }
+      ]
+    },
+    {
+      "name": "杀场诀",
+      "description": "",
+      "skills": [
+        {
+          "name": "横剑疆场",
+          "summary": "",
+          "description": "单体近身攻击 玄攻击增加2032点",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill2.png",
+          "icon_local": "data/sects/murong/icons/skills/04.png"
+        },
+        {
+          "name": "陌上行",
+          "summary": "",
+          "description": "状态 提高自身移动速度50%，持续15.5秒",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill2.png",
+          "icon_local": "data/sects/murong/icons/skills/05.png"
+        },
+        {
+          "name": "探营取将",
+          "summary": "",
+          "description": "单体远程攻击 将目标封穴，持续6秒，封穴状态下无法进行任何操作",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill2.png",
+          "icon_local": "data/sects/murong/icons/skills/06.png"
+        },
+        {
+          "name": "击鼓令",
+          "summary": "",
+          "description": "群体强化 自身周围7米，有效人数12，队友（包括自己）内功攻击增加1980点，持续30分钟",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill2.png",
+          "icon_local": "data/sects/murong/icons/skills/07.png"
+        }
+      ]
+    },
+    {
+      "name": "炎阳心法",
+      "description": "",
+      "skills": [
+        {
+          "name": "七霞映日",
+          "summary": "",
+          "description": "剑阵 降低自己及周围队友受到伤害的5%，持续1800秒",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill3.png",
+          "icon_local": "data/sects/murong/icons/skills/08.png"
+        },
+        {
+          "name": "耀阳蚀森",
+          "summary": "",
+          "description": "范围攻击 使自身周围5米范围内最多6个目标进入定身状态，持续5秒",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill3.png",
+          "icon_local": "data/sects/murong/icons/skills/09.png"
+        },
+        {
+          "name": "春光四沐",
+          "summary": "",
+          "description": "单体净化 随机解除自己身上一个控制、虚弱、破绽、持续减血等不良效果，等级高于自己心法等级的不良效果不能解除",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill3.png",
+          "icon_local": "data/sects/murong/icons/skills/10.png"
+        }
+      ]
+    },
+    {
+      "name": "青云秘籍",
+      "description": "",
+      "skills": [
+        {
+          "name": "流云袖",
+          "summary": "",
+          "description": "防具的基础内功防御效果增加105%",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill4.png",
+          "icon_local": "data/sects/murong/icons/skills/11.png"
+        },
+        {
+          "name": "重云掩日",
+          "summary": "",
+          "description": "单体近身攻击 内功攻击增加29786点，有32%几率令目标进入虚弱状态，体力和定力降低184点，持续30秒",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill4.png",
+          "icon_local": "data/sects/murong/icons/skills/12.png"
+        },
+        {
+          "name": "蓄云欲雨",
+          "summary": "",
+          "description": "防御状态 获得怒气的速度增加30% 受到控制技能时，有80%几率触发对应控制技能的蓄气状态",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill4.png",
+          "icon_local": "data/sects/murong/icons/skills/13.png"
+        }
+      ]
+    },
+    {
+      "name": "霜岭剑术",
+      "description": "",
+      "skills": [
+        {
+          "name": "倚剑术",
+          "summary": "",
+          "description": "单短、双短类武器的基础内功攻击效果增加105%",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill5.png",
+          "icon_local": "data/sects/murong/icons/skills/14.png"
+        },
+        {
+          "name": "剑锁江山",
+          "summary": "",
+          "description": "单体近身攻击 玄攻击增加1219点，有32%几率使目标散攻",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill5.png",
+          "icon_local": "data/sects/murong/icons/skills/15.png"
+        },
+        {
+          "name": "心剑交融",
+          "summary": "",
+          "description": "攻击状态 此状态下攻击目标，有53%几率使目标进入破绽状态，内外功防御降低1296点，持续30秒\n受到攻击有32%几率触发借力的状态",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill5.png",
+          "icon_local": "data/sects/murong/icons/skills/16.png"
+        },
+        {
+          "name": "借力返施",
+          "summary": "",
+          "description": "单体远程攻击 增加内功攻击29786点，同时该技能的伤害必为会心一击",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill5.png",
+          "icon_local": "data/sects/murong/icons/skills/17.png"
+        }
+      ]
+    },
+    {
+      "name": "星月要术",
+      "description": "",
+      "skills": [
+        {
+          "name": "星火闪",
+          "summary": "",
+          "description": "单体近身攻击 对目标造成额外2319点直接伤害",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill6.png",
+          "icon_local": "data/sects/murong/icons/skills/18.png"
+        },
+        {
+          "name": "净心观月",
+          "summary": "",
+          "description": "解除自己的失明状态，并免疫失明10秒\n等级高于自己心法等级的不良效果不能解除",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill6.png",
+          "icon_local": "data/sects/murong/icons/skills/19.png"
+        },
+        {
+          "name": "星河虹吸",
+          "summary": "",
+          "description": "单体近身攻击 附加伤害10125点并造成定身效果",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill6.png",
+          "icon_local": "data/sects/murong/icons/skills/20.png"
+        }
+      ]
+    },
+    {
+      "name": "星璇剑典",
+      "description": "",
+      "skills": [
+        {
+          "name": "化气式",
+          "summary": "",
+          "description": "释放技能时如果目标为慕容以外的各大门派，对该目标释放其门派的65级技能，如果目标不是慕容以外的各大门派，则随机从各大门派的65级技能中抽取一个释放",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill7.png",
+          "icon_local": "data/sects/murong/icons/skills/21.png"
+        },
+        {
+          "name": "破天式",
+          "summary": "",
+          "description": "释放技能时使15米半径内至多10个目标减速50%，持续3秒。释放技能后进入破天式状态，此状态下每1.5秒会召唤一把飞剑，一共可以召唤十把飞剑，飞剑落地一段时间后爆炸，对周围的3个目标造成内功攻击21%的直接伤害，并造成1秒麻痹",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill7.png",
+          "icon_local": "data/sects/murong/icons/skills/22.png"
+        },
+        {
+          "name": "凌神式",
+          "summary": "",
+          "description": "瞬间移动 选定目标后瞬间移动到目标身边进行一次攻击，增加内功攻击554点",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/ossweb-img/pop/skill7.png",
+          "icon_local": "data/sects/murong/icons/skills/23.png"
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

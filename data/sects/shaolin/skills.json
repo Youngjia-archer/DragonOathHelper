@@ -1,0 +1,245 @@
+{
+  "sect_id": "shaolin",
+  "sect_name": "少林",
+  "source_url": "https://tlhj.changyou.com/data/equip/slzd.shtml",
+  "xinfa": [
+    {
+      "name": "金刚经",
+      "description": "全名金刚般若波罗蜜经，记载佛陀舍卫国说法之故事，其中蕴有金刚降魔之力。修习之后可以提升少林弟子的命中率。",
+      "skills": [
+        {
+          "name": "伏虎拳",
+          "summary": "少林弟子的入门功夫。使用之后可以连续对目标造成伤害。",
+          "description": "单体近身攻击 增加外功攻击",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879535.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/01.jpg"
+        },
+        {
+          "name": "金刚伏魔圈",
+          "summary": "少林绝技之一，如金刚出世，降伏群魔。使用之后可以对近身多个敌人造成大量伤害。",
+          "description": "范围攻击 自身周围5米范围内，最多10个目标，外功攻击增加，并将目标定身数秒，定身状态下无法移动，但可以释放技能",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879536.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/02.jpg"
+        },
+        {
+          "name": "弥勒护身",
+          "summary": "少林弟子给予朋友的关怀。使用之后可以提升友方目标的体力。",
+          "description": "单体强化 增加目标体力",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879551.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/03.jpg"
+        }
+      ]
+    },
+    {
+      "name": "法华经",
+      "description": "全名妙法莲华经，记载诸佛如来秘密之藏，其玄妙莫可名状。修习之后可以提升少林弟子的闪避率。",
+      "skills": [
+        {
+          "name": "大力金刚掌",
+          "summary": "少林绝技之一，是玄慈方丈的得意功夫。使用之后可以对目标造成大量玄属性伤害。",
+          "description": "简介：少林绝技之一，是玄慈方丈的得意功夫。使用之后可以对目标造成大量玄属性伤害。\n详细介绍：单体近身攻击 玄攻击增加",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879537.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/04.jpg"
+        },
+        {
+          "name": "一苇渡江",
+          "summary": "相传为达摩祖师渡江时所创。使用之后可以使你步履如飞，移动速度大幅提高。",
+          "description": "简介：相传为达摩祖师渡江时所创。使用之后可以使你步履如飞，移动速度大幅提高。\n详细介绍：状态 提高自身移动速度",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879538.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/05.jpg"
+        },
+        {
+          "name": "拈花指",
+          "summary": "少林绝技之一，是玄渡大师的得意功夫。使用之后可以使目标陷入散功状态",
+          "description": "简介：少林绝技之一，是玄渡大师的得意功夫。使用之后可以使目标陷入散功状态\n详细介绍：单体近身攻击 使目标散功，无法使用任何门派技能，持续数秒，散功状态下可以移动，但无法使用技能",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879539.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/06.jpg"
+        },
+        {
+          "name": "罗汉阵",
+          "summary": "少林弟子并肩作战时排布的阵法。使用之后可以提升附近队友的外功防御力。",
+          "description": "简介：少林弟子并肩作战时排布的阵法。使用之后可以提升附近队友的外功防御力。\n详细介绍：群体强化 自身周围7米，有效人数12，队友(包括自己)外功防御增加",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879540.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/07.jpg"
+        }
+      ]
+    },
+    {
+      "name": "大光明经",
+      "description": "天竺镇国三经之一，记载西天四方四佛悲天悯人的深奥佛法。修习之后可以提升少林弟子的生命力。",
+      "skills": [
+        {
+          "name": "狮子吼",
+          "summary": "少林绝技之一，兼具扰乱敌人和震慑敌人的效果。使用之后可以吸引附近的怪物攻击你。",
+          "description": "简介：少林绝技之一，兼具扰乱敌人和震慑敌人的效果。使用之后可以吸引附近的怪物攻击你。\n详细介绍：群体嘲讽 自身周围7米，有效人数4，攻击目标变为自己，技能心法等级越高，所能影响的怪物等级越高。",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879541.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/08.jpg"
+        },
+        {
+          "name": "袈裟伏魔功",
+          "summary": "少林绝技之一，是玄慈方丈的得意功夫。使用之后可以解除友方目标的不良状态。",
+          "description": "简介：少林绝技之一，是玄慈方丈的得意功夫。使用之后可以解除友方目标的不良状态。\n详细介绍：单体净化 解除目标身上控制、虚弱、破绽、持续减血等不良效果，不能解除心法等级比自己高的玩家施加的控制技能状态。",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879542.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/09.jpg"
+        },
+        {
+          "name": "礼敬如来",
+          "summary": "蕴含禅宗至高佛法的武功。使用之后可以将敌人的攻击反弹回去。",
+          "description": "简介：蕴含禅宗至高佛法的武功。使用之后可以将敌人的攻击反弹回去。\n详细介绍：状态 此状态下被攻击，能将所受的伤害反射回去",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879543.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/10.jpg"
+        },
+        {
+          "name": "灭此朝食",
+          "summary": "少林绝技之一，兼具扰乱敌人和震慑敌人的效果。使用之后可以吸引附近的怪物攻击你。",
+          "description": "简介：少林绝技之一，兼具扰乱敌人和震慑敌人的效果。使用之后可以吸引附近的怪物攻击你。\n玩家达到指定等级后，领取技能系列任务，完成后即可学会并使用该技能。\n详细介绍：群体嘲讽 自身周围7米，有效人数6，攻击目标变为自己，持续一段时间，技能心法等级越高，所能影响的怪物等级越高。",
+          "icon_url": "http://photocdn.sohu.com/20070814/Img251578643.gif",
+          "icon_local": "data/sects/shaolin/icons/skills/11.gif"
+        }
+      ]
+    },
+    {
+      "name": "达摩心经",
+      "description": "禅宗始祖菩提达摩秘传心经，记载佛门内敛顿悟之理。修习之后可以提升少林弟子的外功防御力。",
+      "skills": [
+        {
+          "name": "金钟罩",
+          "summary": "使你从防具中获得的外功防御力大幅提高。",
+          "description": "简介：使你从防具中获得的外功防御力大幅提高。\n详细介绍：被动蕴含 防具的外功防御效果增加",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879544.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/12.jpg"
+        },
+        {
+          "name": "摩诃无量",
+          "summary": "少林绝技之一，是玄难大师的得意功夫。使用之后对目标造成大量伤害，并使其陷入破绽状态。",
+          "description": "简介：少林绝技之一，是玄难大师的得意功夫。使用之后对目标造成大量伤害，并使其陷入破绽状态。\n详细介绍：单体近身攻击 增加外功攻击，击中目标几率令目标进入破绽状态，降低目标外功防御",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879545.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/13.jpg"
+        },
+        {
+          "name": "铁布衫",
+          "summary": "少林绝技之一，是玄澄大师的得意功夫。使用之后使你摆出防御型姿态。",
+          "description": "简介：少林绝技之一，是玄澄大师的得意功夫。使用之后使你摆出防御型姿态。\n详细介绍：防御状态 怒气增长率增加，所有抗性增加",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879546.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/14.jpg"
+        },
+        {
+          "name": "百无禁忌",
+          "summary": "繁琐的佛门禁忌不再对你生效。使用之后可以使你免疫一切负面效果。只有在铁布衫姿态下才能使用。",
+          "description": "简介：繁琐的佛门禁忌不再对你生效。使用之后可以使你免疫一切负面效果。只有在铁布衫姿态下才能使用。\n详细介绍：状态 免疫控制、破绽、虚弱、僵硬、持续伤血状态",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879547.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/15.jpg"
+        }
+      ]
+    },
+    {
+      "name": "龙树心经",
+      "description": "大乘宗师龙树菩萨秘传心经，记载佛门厚积薄发之理。修习之后可以提升少林弟子的外功攻击力。",
+      "skills": [
+        {
+          "name": "破衲功",
+          "summary": "使你从刀斧、枪棒类武器中获得的外功攻击力大幅提高。",
+          "description": "简介：使你从刀斧、枪棒类武器中获得的外功攻击力大幅提高。\n详细介绍：被动蕴含 刀斧、枪棒类武器的基本外功攻击效果增加",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879548.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/16.jpg"
+        },
+        {
+          "name": "一拍两散",
+          "summary": "少林绝技之一，是玄寂大师的得意功夫。使用之后对目标造成大量伤害，并使其陷入僵硬状态。",
+          "description": "简介：少林绝技之一，是玄寂大师的得意功夫。使用之后对目标造成大量伤害，并使其陷入僵硬状态。\n详细介绍：单体近身攻击 增加外功攻击，击中目标几率使目标进入僵硬状态，移动速度减慢",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879549.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/17.jpg"
+        },
+        {
+          "name": "韦陀杵",
+          "summary": "少林绝技之一，是玄悲大师的得意功夫。使用之后使你摆出攻击型姿态。",
+          "description": "简介：少林绝技之一，是玄悲大师的得意功夫。使用之后使你摆出攻击型姿态。\n详细介绍：攻击状态 攻击伤害增加",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879550.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/18.jpg"
+        },
+        {
+          "name": "气贯长虹",
+          "summary": "充沛的佛门真气贯注你的全身。使用之后可以使你的会心一击率提高。只有在韦陀杵姿态下才能使用。",
+          "description": "简介：充沛的佛门真气贯注你的全身。使用之后可以使你的会心一击率提高。只有在韦陀杵姿态下才能使用。\n详细介绍：状态 增强自身会心攻击",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879552.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/19.jpg"
+        }
+      ]
+    },
+    {
+      "name": "释迦经",
+      "description": "记载佛陀生平言行的经典，由大弟子迦叶秘传后世，为佛家至高经典。修习之后可以提升少林弟子的气上限。",
+      "skills": [
+        {
+          "name": "如来神掌",
+          "summary": "神功不知从何而来，亦不知其去向。使用之后可以对目标发动撼天动地的一击。",
+          "description": "简介：神功不知从何而来，亦不知其去向。使用之后可以对目标发动撼天动地的一击。\n详细介绍：消耗一半怒气。有效距离0-2米。瞬间释放。冷却时间25秒。单体近身攻击。对目标造成一次普通攻击伤害，并附带额外伤害。",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879553.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/20.jpg"
+        },
+        {
+          "name": "明镜台",
+          "summary": "菩提本无树，明镜亦非台。使用之后可以使你不再受到失明效果的影响。",
+          "description": "简介：菩提本无树，明镜亦非台。使用之后可以使你不再受到失明效果的影响。\n详细介绍：解除自己的失明状态，同时免疫失明，不能解除心法等级比自己高的玩家施加的失明状态。",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879554.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/21.jpg"
+        },
+        {
+          "name": "金刚不坏体",
+          "summary": "少林绝技之一，是先贤晦明大师的得意功夫。使用之后使敌人只能对你造成一半伤害。",
+          "description": "简介：少林绝技之一，是先贤晦明大师的得意功夫。使用之后使敌人只能对你造成一半伤害。\n详细介绍：状态 将所受伤害的一半消于无形",
+          "icon_url": "http://photocdn.sohu.com/20070402/Img227879555.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/22.jpg"
+        }
+      ]
+    },
+    {
+      "name": "易筋经",
+      "description": "达摩祖师所著，少林第一绝学，任何平庸武功在易筋经摧动之下均能化腐朽为神奇。修习之后可以提高少林弟子的会心一击率。",
+      "skills": [
+        {
+          "name": "调虎离山",
+          "summary": "少林绝技之一，兼具扰乱敌人和震慑敌人的效果。使用之后可以迫使怪物将攻击目标转向你。",
+          "description": "简介：少林绝技之一，兼具扰乱敌人和震慑敌人的效果。使用之后可以迫使怪物将攻击目标转向你。\n详细介绍：单体嘲讽 使怪物外功防御降低，攻击目标变为自己，技能心法等级越高，所能影响的怪物等级越高。",
+          "icon_url": "https://i0.cy.com/tl3/subpage/20130109/dhls.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/23.jpg"
+        },
+        {
+          "name": "易筋锻骨",
+          "summary": "少林第一绝学易筋经中所载的神功。使用之后可以提升你的血上限并恢复大量血。",
+          "description": "简介：少林第一绝学易筋经中所载的神功。使用之后可以提升你的血上限并恢复大量血。\n详细介绍：使用后提高少量的血上限，同时恢复一定血量。",
+          "icon_url": "https://i0.cy.com/tl3/subpage/20130109/yjdg.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/24.jpg"
+        },
+        {
+          "name": "慈航普度",
+          "summary": "少林第七本心法易筋经所载的技能。使用之后可以给目标一个状态，降低目标所受到的伤害。",
+          "description": "简介：少林第七本心法易筋经所载的技能。使用之后可以给目标一个状态，降低目标所受到的伤害。\n详细介绍：在距离目标15米范围以内，使用之后可以给目标一个状态，降低目标所受到伤害的5%——30%，并替目标承担剩余的50%伤害。若对自己使用，则所受伤害降低5%——30%，持续20秒。状态结束以后，会给10米内最多6个敌对目标进行定身，持续6秒。承受的伤害不会触发反击、降低伤害、伤害免疫的效果。",
+          "icon_url": "http://i6.itc.cn/20090727/688_ac08abbf_8522_4237_91fa_a13701d67240_0.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/25.jpg"
+        }
+      ]
+    },
+    {
+      "name": "玄岡典秘",
+      "description": "记载着少林历代前辈武学心得的秘籍，得其精髓，集其大成。大道归一，登峰造极。修习之后可以提升少林弟子的生命力。",
+      "skills": [
+        {
+          "name": "慈心悲悯",
+          "summary": "武林至高绝学，根据自己的心法、修炼评分与目标的心法、修炼评分差值决定你对目标的强力控制时间。",
+          "description": "简介：武林至高绝学，根据自己的心法、修炼评分与目标的心法、修炼评分差值决定你对目标的强力控制时间。\n详细介绍：单体近身攻击 强力控制，持续时间根据自己的心法、修炼评分与目标的心法、修炼评分差值决定，不受前七本心法技能加成效果的影响，目标无法移动，无法使用技能，不能被解除，无法免疫。",
+          "icon_url": "http://i3.itc.cn/20110325/9bb_db73295a_fb4b_4274_9811_0882b1309098_0.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/26.jpg"
+        },
+        {
+          "name": "玄印悟佛",
+          "summary": "武林至高绝学，根据自己的心法、修炼评分与目标的心法、修炼评分差值决定所能受到造成的伤害。",
+          "description": "简介：武林至高绝学，根据自己的心法、修炼评分与目标的心法、修炼评分差值决定所能受到造成的伤害。\n详细介绍：单体近身攻击，外功攻击根据自己的心法、修炼评分与目标的心法、修炼评分差值决定，不受前七本心法技能加成效果的影响。",
+          "icon_url": "http://i3.itc.cn/20110325/9bb_db73295a_fb4b_4274_9811_0882b1309098_1.jpg",
+          "icon_local": "data/sects/shaolin/icons/skills/27.jpg"
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

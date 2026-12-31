@@ -1,0 +1,218 @@
+{
+  "sect_id": "mantuo",
+  "sect_name": "曼陀山庄",
+  "source_url": "https://tlhj-activity.changyou.com/tlhj/xmp/20220903/public/pc/index.shtml",
+  "xinfa": [
+    {
+      "name": "琅嬛玉简",
+      "description": "",
+      "skills": [
+        {
+          "name": "余音袅袅",
+          "summary": "",
+          "description": "玄音曲·单体远程攻击 增加内功 攻击554点",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon1.png",
+          "icon_local": "data/sects/mantuo/icons/skills/01.png"
+        },
+        {
+          "name": "寒江雪",
+          "summary": "",
+          "description": "玄音曲·范围攻击 目标及目标周围6米范围内，最多5个目标，内功攻击增加19396点，并使目标进入僵硬状态，移动速度降低50%，持续8秒",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon2.png",
+          "icon_local": "data/sects/mantuo/icons/skills/02.png"
+        },
+        {
+          "name": "望穿秋水",
+          "summary": "",
+          "description": "单体强化 增加目标命中1591点， 持续30分钟",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon3.png",
+          "icon_local": "data/sects/mantuo/icons/skills/03.png"
+        }
+      ]
+    },
+    {
+      "name": "残谱通考",
+      "description": "",
+      "skills": [
+        {
+          "name": "碣石调",
+          "summary": "",
+          "description": "玄音曲·单体远程攻击 增加玄攻击2322点。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon4.png",
+          "icon_local": "data/sects/mantuo/icons/skills/04.png"
+        },
+        {
+          "name": "列子御风",
+          "summary": "",
+          "description": "瞬间移动 点选地面，瞬间移动到目的地，若距离超过8米，则往目标所在点瞬间移动8米。可二段移动，若只进行一段移动，则冷却30秒，若进行二段移动，则冷却90秒。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon5.png",
+          "icon_local": "data/sects/mantuo/icons/skills/05.png"
+        },
+        {
+          "name": "醉花·芳菲时",
+          "summary": "",
+          "description": "流芳诀·单体远程攻击 增加内功攻击34305点，并使目标麻痹，持续5秒，消耗3支曼陀花。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon6.png",
+          "icon_local": "data/sects/mantuo/icons/skills/06.png"
+        },
+        {
+          "name": "天风环佩",
+          "summary": "",
+          "description": "群体强化 自身周围7米范围内，有效人数12人，队友（包括自己）身法增加64点",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon7.png",
+          "icon_local": "data/sects/mantuo/icons/skills/07.png"
+        }
+      ]
+    },
+    {
+      "name": "花律十七卷",
+      "description": "",
+      "skills": [
+        {
+          "name": "拈花·眼儿媚",
+          "summary": "",
+          "description": "流芳诀·单体远程攻击 增加内功\n攻击25194点，有32%的概率使\n目标进入破绽状态，受到的会心\n一击伤害提高15%，持续10秒。\n消耗1支曼陀花。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon8.png",
+          "icon_local": "data/sects/mantuo/icons/skills/08.png"
+        },
+        {
+          "name": "葬花·暮春吟",
+          "summary": "",
+          "description": "流芳诀·单体远程攻击 增加玄攻\n击2013点，且此次伤害必定造成\n会心一击。消耗2支曼陀花。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon9.png",
+          "icon_local": "data/sects/mantuo/icons/skills/09.png"
+        },
+        {
+          "name": "凉风有信",
+          "summary": "",
+          "description": "玄音曲·单体远程攻击 增加内功\n攻击22164点，有53%概率回复\n自身2支曼陀花。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon10.png",
+          "icon_local": "data/sects/mantuo/icons/skills/10.png"
+        }
+      ]
+    },
+    {
+      "name": "问情抄",
+      "description": "",
+      "skills": [
+        {
+          "name": "心无旁骛",
+          "summary": "",
+          "description": "防具的基础内功防御效果增加105%",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon11.png",
+          "icon_local": "data/sects/mantuo/icons/skills/11.png"
+        },
+        {
+          "name": "长相思",
+          "summary": "",
+          "description": "玄音曲·单体远程攻击 增加内功\n攻击20393点，有32%几率令目标\n进入虚弱状态，闪避降低723点，\n持续10秒",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon12.png",
+          "icon_local": "data/sects/mantuo/icons/skills/12.png"
+        },
+        {
+          "name": "抱香枝头",
+          "summary": "",
+          "description": "防御姿态 获得怒气的速度增加30%，曼陀花提高为7秒获得1支。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon13.png",
+          "icon_local": "data/sects/mantuo/icons/skills/13.png"
+        },
+        {
+          "name": "拾花·落红有情",
+          "summary": "",
+          "description": "流芳诀 恢复自身8%血上限的血量，\n需要消耗2支曼陀花。需要抱香枝\n头状态。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon14.png",
+          "icon_local": "data/sects/mantuo/icons/skills/14.png"
+        }
+      ]
+    },
+    {
+      "name": "琅琊旧典",
+      "description": "",
+      "skills": [
+        {
+          "name": "斫琴法式",
+          "summary": "",
+          "description": "琴类武器的基础内功攻击效果增 加105%",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon15.png",
+          "icon_local": "data/sects/mantuo/icons/skills/15.png"
+        },
+        {
+          "name": "如梦令",
+          "summary": "",
+          "description": "玄音曲·单体远程攻击 增加玄攻 击2550点，有32%的概率使目标 进入失明状态，持续3秒。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon16.png",
+          "icon_local": "data/sects/mantuo/icons/skills/16.png"
+        },
+        {
+          "name": "一曲春晓",
+          "summary": "",
+          "description": "攻击状态 此状态下增加21点会心， 使用玄音曲对目标造成伤害时获 得曼陀花的概率提高为25%",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon17.png",
+          "icon_local": "data/sects/mantuo/icons/skills/17.png"
+        },
+        {
+          "name": "沁园春",
+          "summary": "",
+          "description": "使自身使用玄音曲对目标造成伤 害时获得曼陀花的概率提高为 41%，持续8秒。需要一曲春晓 状态",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon18.png",
+          "icon_local": "data/sects/mantuo/icons/skills/18.png"
+        }
+      ]
+    },
+    {
+      "name": "琴赋",
+      "description": "",
+      "skills": [
+        {
+          "name": "并蒂生",
+          "summary": "",
+          "description": "消耗一半怒气，回复自身2支曼 陀花",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon19.png",
+          "icon_local": "data/sects/mantuo/icons/skills/19.png"
+        },
+        {
+          "name": "风入松",
+          "summary": "",
+          "description": "消耗一半怒气，解除自己的封穴 状态，并免疫封穴10秒",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon20.png",
+          "icon_local": "data/sects/mantuo/icons/skills/20.png"
+        },
+        {
+          "name": "广陵散",
+          "summary": "",
+          "description": "消耗所有怒气，使自身的普攻琴\n音为4次伤害，玩家攻击目标时，\n当次造成78%的伤害，剩下的3次\n琴音随机攻击15米内的目标，可\n攻击同一目标。对单个目标造成\n的第一次伤害为78%伤害值，第\n二次伤害为40%伤害值，第三次\n伤害为30%伤害值，第四次伤害\n为25%伤害值，状态持续10秒。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon21.png",
+          "icon_local": "data/sects/mantuo/icons/skills/21.png"
+        }
+      ]
+    },
+    {
+      "name": "侍花录",
+      "description": "",
+      "skills": [
+        {
+          "name": "问花·无计留春",
+          "summary": "",
+          "description": "流芳诀·单体远程攻击 增加内功\n攻击37903点，有32%的概率使\n目标进入虚弱状态，受到的治疗\n效果降低25%，持续8秒。消耗\n2支曼陀花。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon22.png",
+          "icon_local": "data/sects/mantuo/icons/skills/22.png"
+        },
+        {
+          "name": "弦弄花影",
+          "summary": "",
+          "description": "玄音曲·单体远程攻击 增加玄攻击3182点，有32%的概率使自身获得得心应手状态，此状态期间，前两个流芳诀技能，曼陀花消耗减少1支，状态持续10秒。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon23.png",
+          "icon_local": "data/sects/mantuo/icons/skills/23.png"
+        },
+        {
+          "name": "飞花·乱红深处",
+          "summary": "",
+          "description": "流芳诀·范围控制 对半径10米内最多6个玩家目标进行连线，连线期间，每1秒吸取目标相当于自身1%血上限的血量，并造成目标减速，自身不能攻击不能使用战斗技能可以移动，连线距离超过15米即会消失，连线持续10秒，10秒到期时会使所有连线目标麻痹6秒。此次攻击需要消耗6支曼陀花。",
+          "icon_url": "https://tlhj-activity.changyou.com/act/tlhj/xmp/20220902/pc/img/p2_icon24.png",
+          "icon_local": "data/sects/mantuo/icons/skills/24.png"
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

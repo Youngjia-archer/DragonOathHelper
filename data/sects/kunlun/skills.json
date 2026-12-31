@@ -1,0 +1,211 @@
+{
+  "sect_id": "kunlun",
+  "sect_name": "昆仑",
+  "source_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/bc25smkl/pc/index.shtml",
+  "xinfa": [
+    {
+      "name": "昆仑剑诀（心法一）",
+      "description": "",
+      "skills": [
+        {
+          "name": "无情剑",
+          "summary": "门派普攻",
+          "description": "瞬间释放\n单体远程攻击 增加内功攻击554点\n极致杀意状态时，攻击距离变为2米",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/a1.png",
+          "icon_local": "data/sects/kunlun/icons/skills/01.png"
+        },
+        {
+          "name": "寒山倾",
+          "summary": "群体伤害&封满怒",
+          "description": "瞬间释放，冷却时间70秒\n范围攻击 点击地面，技能释放地点6米半径范围内最多5个目标，玄攻击增加2783点，并封印其满怒的技能6秒\n极致杀意状态时，该技能不可用",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/a2.png",
+          "icon_local": "data/sects/kunlun/icons/skills/02.png"
+        },
+        {
+          "name": "静沐天光",
+          "summary": "单体状态",
+          "description": "瞬间释放\n增加目标玄属性攻击30点，持续30分钟",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/a3.png",
+          "icon_local": "data/sects/kunlun/icons/skills/03.png"
+        }
+      ]
+    },
+    {
+      "name": "昆仑古记（心法二）",
+      "description": "",
+      "skills": [
+        {
+          "name": "昆仑剑气",
+          "summary": "单体&群体伤害",
+          "description": "瞬间释放，冷却时间30秒\n单体远程攻击 玄攻击增加2322点\n根据自身杀意阶段，获得技能强化（强化效果不可共存）\n杀意·二阶：变为独孤剑气·影 群体攻击，玄攻击增加1395点，对目标及其周围5米范围的最多6个目标造成伤害\n杀意·三阶：单体远程攻击，玄攻击增加2322点，额外提高10%会心一击率\n杀意·四阶：变为独孤剑气·乱 群体远程攻击 玄属性攻击增加1395点，对目标及其周围7米范围的最多6个目标造成伤害。若目标为玩家或珍兽，则同时对其附加10秒的迷乱状态：目标每次造成伤害时，使目标有15%概率受到伤害量10%的伤害\n极致杀意：单体攻击，玄攻击增加2322点，额外提高20%会心一击率。攻击距离变为2米",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/b1.png",
+          "icon_local": "data/sects/kunlun/icons/skills/04.png"
+        },
+        {
+          "name": "风痕残印",
+          "summary": "位移&回复",
+          "description": "瞬间释放，冷却时间45秒\n点选地面，瞬间移动到目的地，若距离超过15米则向目的地方向瞬移15米，并在原地留下残影。10秒内可以再次使用返回原位置\n杀意·三阶以上：回到原位置后恢复自身瞬移后造成伤害的20%血量，最高不超过自身血上限的35%",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/b2.png",
+          "icon_local": "data/sects/kunlun/icons/skills/05.png"
+        },
+        {
+          "name": "沧海谣",
+          "summary": "失明控制",
+          "description": "瞬间释放，冷却时间100秒\n单体远程攻击 失明目标，持续6秒，失明状态下无法进行任何操作，会在一定区域内随机移动。\n极致杀意状态时，该技能不可用。",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/b3.png",
+          "icon_local": "data/sects/kunlun/icons/skills/06.png"
+        },
+        {
+          "name": "千峰誓",
+          "summary": "群体状态",
+          "description": "瞬间释放\n自身周围7米范围内，有效人数12人，队友（包括自己）会防增加10点，持续30分钟",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/b4.png",
+          "icon_local": "data/sects/kunlun/icons/skills/07.png"
+        }
+      ]
+    },
+    {
+      "name": "昆仑剑法（心法三）",
+      "description": "",
+      "skills": [
+        {
+          "name": "混沌剑阵",
+          "summary": "群体伤害/群体远程技能",
+          "description": "瞬间释放，冷却时间60秒\n群体远程技能 杀意·二阶后可用\n对目标及其周围10米内最多3个目标造成80%伤害，使用后有65%概率激活混沌剑阵·执，持续10秒，杀意·四阶以上时，额外增加100%会心率。\n混沌剑阵·执\n继承并强化原有效果，最大目标数强化至5个，造成50%伤害。使用后有35%概率激活混沌剑阵·极，持续10秒\n杀意·四阶及以上，额外增加50%会心一击率。\n混沌剑阵·极\n继承并强化原有效果，最大目标数强化至8个，造成35%伤害。使用后有35%概率激活混沌剑阵·极，持续10秒\n杀意·四阶及以上，额外增加30%会心一击率。",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/c2.png",
+          "icon_local": "data/sects/kunlun/icons/skills/08.png"
+        },
+        {
+          "name": "举世皆浊",
+          "summary": "群体痴妄控制",
+          "description": "瞬间释放，冷却时间80秒\n群体远程技能 杀意·一阶后可用\n对目标及其周围8米内最多5个目标造成1次普通攻击伤害，并使处于满怒的目标进入一层痴妄状态，持续8秒。期间攻击类技能只能使用门派普通攻击，且受到的伤害增加10%，造成的伤害增加5%。结束后获得不妄状态，持续20秒，期间无法再次受到痴妄状态\n根据自身杀意阶段，获得技能强化（强化效果不可共存）\n杀意·三阶以上：使目标进入二层痴妄状态：受到的伤害增加20%，造成的伤害增加8%\n极致杀意：使目标进入三层痴妄状态持续10秒：只能使用普通攻击。受到的伤害增加25%，造成的伤害增加15%",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/c5.png",
+          "icon_local": "data/sects/kunlun/icons/skills/09.png"
+        }
+      ]
+    },
+    {
+      "name": "归藏奇志（心法四）",
+      "description": "",
+      "skills": [
+        {
+          "name": "归藏诀",
+          "summary": "被动技能",
+          "description": "防具的基础内功防御效果增加105%",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/d1.png",
+          "icon_local": "data/sects/kunlun/icons/skills/10.png"
+        },
+        {
+          "name": "杀生无忍",
+          "summary": "单体伤害&负面",
+          "description": "瞬间释放，冷却时间15秒\n单体远程攻击，内功攻击增加20393点，有32%概率使其虚弱，会防降低15%，持续10秒\n极致杀意状态下，攻击距离变为2米",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/d2.png",
+          "icon_local": "data/sects/kunlun/icons/skills/11.png"
+        },
+        {
+          "name": "宁心",
+          "summary": "防御状态",
+          "description": "运气5秒，冷却时间30秒\n杀意状态下，自身受到的伤害增加效果降低\n杀意·一阶：受到伤害增加效果降低至5%\n杀意·二阶：受到伤害增加效果降低至7%\n杀意·三阶：受到伤害增加效果降低至10%\n杀意·四阶：受到伤害增加效果降低至15%",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/d3.png",
+          "icon_local": "data/sects/kunlun/icons/skills/12.png"
+        },
+        {
+          "name": "清明不坠",
+          "summary": "解负面",
+          "description": "瞬间释放，冷却时间30秒\n宁心状态下可用\n单体净化 清除虚弱和破绽效果",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/d4.png",
+          "icon_local": "data/sects/kunlun/icons/skills/13.png"
+        }
+      ]
+    },
+    {
+      "name": "连山注疏（心法五）",
+      "description": "",
+      "skills": [
+        {
+          "name": "连山诀",
+          "summary": "被动技能",
+          "description": "玄剑类武器的基础内功攻击效果增加105%",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/e1.png",
+          "icon_local": "data/sects/kunlun/icons/skills/14.png"
+        },
+        {
+          "name": "阴阳为敕",
+          "summary": "单体伤害&封印控制",
+          "description": "瞬间释放，冷却时间15秒\n增加玄攻击1659点，有32%的概率使目标进入封印状态，持续3秒。\n极致杀意状态下，该技能不可用",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/e2.png",
+          "icon_local": "data/sects/kunlun/icons/skills/15.png"
+        },
+        {
+          "name": "敛神",
+          "summary": "攻击状态",
+          "description": "运气5秒，冷却时间30秒\n杀意状态期间，受到来自玩家的部分控制、打怒及无法回怒效果时，有概率免疫该效果。\n各杀意阶数免疫概率为：\n杀意·一阶：5%\n杀意·二阶：10%\n杀意·三阶：20%\n杀意·四阶：35%\n极致杀意：100%",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/e3.png",
+          "icon_local": "data/sects/kunlun/icons/skills/16.png"
+        },
+        {
+          "name": "狭路相逢",
+          "summary": "强制单挑",
+          "description": "敛神状态下可用\n瞬间释放，冷却时间80秒\n单体远程技能 仅可对玩家目标释放\n两方冲刺至中间位置，并互相释放一次100%普通攻击，造成伤害低的一方获得3秒失明。（敛神无法免疫自身释放的狭路相逢所造成的控制效果）\n根据自身杀意阶段，获得技能强化（强化效果不可共存）\n杀意·三阶以上：变为狭路相逢·茫 普通攻击倍率强化至200%。失明状态替换为眩晕状态\n极致杀意：变为狭路相逢·噬 普通攻击倍率强化至300%。失明状态替换为眩晕状态。若此次伤害使其中一方被击败，则使另一方获得对方血上限5%的血量",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/e4.png",
+          "icon_local": "data/sects/kunlun/icons/skills/17.png"
+        }
+      ]
+    },
+    {
+      "name": "昆仑书·影卷（心法六）",
+      "description": "",
+      "skills": [
+        {
+          "name": "杀心难抑",
+          "summary": "半怒直伤",
+          "description": "消耗500点怒气\n瞬间释放，冷却时间15秒\n远程单体攻击 对目标造成3123点直接攻击",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/f1.png",
+          "icon_local": "data/sects/kunlun/icons/skills/18.png"
+        },
+        {
+          "name": "怒斩樊笼",
+          "summary": "半怒解封印",
+          "description": "消耗500点怒气\n瞬间释放，冷却时间25秒\n单体净化 解除自己的封印状态，并免疫封印10秒\n等级高于自己心法等级的不良效果不能解除",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/f2.png",
+          "icon_local": "data/sects/kunlun/icons/skills/19.png"
+        },
+        {
+          "name": "杀意涌现",
+          "summary": "提升杀意",
+          "description": "瞬间释放，冷却时间4秒\n杀意阶段可进阶到五阶，当前为零阶，怒气值达到200点即可进入一阶\n进阶后效果：\n全属性伤害增加12%（对怪物目标仅生效85%），普攻命中的目标对自身造成的伤害增加10%（仅最近命中的一个目标）。进入后3秒内免疫打怒效果并获得血上限5%的护盾，持续10秒。状态期间部分技能得到强化。怒气值低于当前阶段所需怒气则会退回上一阶段。\n五阶为杀意觉醒阶段：跳向15米内的选定位置，对5米内最多12名敌人造成一次普通攻击伤害，使其眩晕2秒。自身获得1秒无敌且进入20秒极致杀意状态\n极致杀意：部分门派技能的举例变为2米，无法获得怒气、无法受到部分控制、无法释放门派控制，期间每秒对3米内最多12个敌人造成100点直接伤害，期间自身使用非群体门派技能击杀玩家后直接退回杀意·三阶并获得600点怒气，若未击杀则结束后退回杀意·零阶\n各杀意阶段激活条件：\n怒气值达到200/400/600/800/1000且处于前一层杀意阶段，杀意觉醒额外需要敛神状态且消耗所有怒气。\n各杀意阶段效果：\n属性伤害增加：12%/27%/47%/77%/113%（对怪物目标仅生效85%）\n普攻命中的目标对自身伤害增加：10%/15%/20%/30%/50%（仅最近命中的一个目标）\n维持状态所需怒气：200/400/600/800",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/f3.png",
+          "icon_local": "data/sects/kunlun/icons/skills/20.png"
+        }
+      ]
+    },
+    {
+      "name": "昆仑书·光卷（心法七）",
+      "description": "",
+      "skills": [
+        {
+          "name": "望峰息心",
+          "summary": "解控&回复&加速",
+          "description": "瞬间释放，冷却时间30秒\n消耗300点怒气\n有100%概率解除自身受到的部分控制效果，并回复自身血上限10%的血量，同时提高自身50%的移动速度，持续5秒，当怒气不足时，每缺少100点怒气，降低20%生效概率\n极致杀意状态下，该技能不可用",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/g1.png",
+          "icon_local": "data/sects/kunlun/icons/skills/21.png"
+        },
+        {
+          "name": "怒海扬波",
+          "summary": "回怒",
+          "description": "瞬间释放，冷却时间60秒\n获得200怒气。非战斗状态下使用时，10秒内怒气不会因自然降低\n极致杀意状态下，该技能不可用",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/g2.png",
+          "icon_local": "data/sects/kunlun/icons/skills/22.png"
+        },
+        {
+          "name": "以杀止杀",
+          "summary": "单体伤害",
+          "description": "瞬间释放，冷却时间3秒\n消耗100点怒气\n单体远程攻击 对目标造成1次110%的伤害，且此次伤害必定命中\n每次提升杀意阶段时，可以在10秒内不消耗怒气释放一次\n极致杀意状态下，攻击距离变为2米",
+          "icon_url": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/act/tlhj/smkl/20260914/pc/img/icon/g3.png",
+          "icon_local": "data/sects/kunlun/icons/skills/23.png"
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

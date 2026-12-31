@@ -1,0 +1,841 @@
+{
+  "sect_id": "tianlong",
+  "sect_name": "天龙",
+  "liupai": [
+    {
+      "id": "longwei",
+      "name": "龙威",
+      "feature": "稳定输出",
+      "passive": {
+        "name": "化乾转坤",
+        "description": "在释放百步穿杨时，额外获得1个状态：化乾转坤，增加自身5%会心一击率，同时自身受到的所有伤害增加3%，持续20秒",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/longwei/skill0.png",
+        "icon_local": "data/sects/tianlong/icons/wudao/longwei_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "正阳手·神威",
+                  "requirement": "",
+                  "description": "正阳手增加的内功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-1/1-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd1_1_1.png"
+                },
+                {
+                  "name": "啸惊天地",
+                  "requirement": "",
+                  "description": "金玉满堂增加的会心额外增加150%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-1/1-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "千山灭",
+                  "requirement": "需要正阳手·神威升至5级",
+                  "description": "一阳指增加的额外伤害提高35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-1/2-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd1_2_1.png"
+                },
+                {
+                  "name": "飞光不附",
+                  "requirement": "需要正阳手·神威升至5级",
+                  "description": "一阳指命中目标时，有25%概率降低目标30%的速度，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-1/2-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd1_2_2.png"
+                },
+                {
+                  "name": "怒震列缺",
+                  "requirement": "需要啸惊天地升至5级",
+                  "description": "少泽剑增加的额外伤害提升35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-1/2-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "烛龙衔光",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "一阳指命中目标时有10%概率清除一阳指的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-1/3-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd1_3_1.png"
+                },
+                {
+                  "name": "恨断青山",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "商阳剑命中目标时有50%概率增加50点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-1/3-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "死生无门",
+                  "requirement": "需要烛龙衔光升至5级",
+                  "description": "攻击被八门金锁封印的目标时，一阳指的伤害提高20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-1/4-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd1_4_1.png"
+                },
+                {
+                  "name": "风云从龙",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "攻击有商阳剑异常状态的目标时，少泽剑的伤害提升40%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-1/4-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd1_4_2.png"
+                },
+                {
+                  "name": "太白入月",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "攻击有商阳剑异常状态的目标时，会心率提升3%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-1/4-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "正阳手·滞脉",
+                  "requirement": "",
+                  "description": "正阳手攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-1/1-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd2_1_1.png"
+                },
+                {
+                  "name": "正阳手·攻心",
+                  "requirement": "",
+                  "description": "正阳手对目标造成的内功攻击伤害增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-1/1-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "明月封心",
+                  "requirement": "需将正阳手·滞脉修行至5级",
+                  "description": "一阳指会心一击时，有60%概率使目标封印1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-1/2-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd2_2_1.png"
+                },
+                {
+                  "name": "血染澜沧",
+                  "requirement": "",
+                  "description": "一阳指的会心一击伤害增加35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-1/2-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd2_2_2.png"
+                },
+                {
+                  "name": "指尖晨昏",
+                  "requirement": "需将正阳手·攻心修行至5级",
+                  "description": "一阳指会心一击时，有50%概率减少少泽剑60秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-1/2-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "袖手蹒跚",
+                  "requirement": "",
+                  "description": "正阳手对目标造成会心一击时，有20%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-1/3-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd2_3_1.png"
+                },
+                {
+                  "name": "扶光赶月",
+                  "requirement": "",
+                  "description": "少泽剑冷却时间减少100秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-1/3-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "获得技能：唯我自在，使自身会心一击伤害提高20%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-1/4-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "获得技能：凝光照雪，使自身会心提高10%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-1/4-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "获得技能：气定神闲，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-1/4-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "乾坤一指",
+                  "requirement": "",
+                  "description": "化乾转坤状态下，一阳指的会心一击伤害增加50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-1/1-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd3_1_1.png"
+                },
+                {
+                  "name": "腾龙一怒",
+                  "requirement": "",
+                  "description": "三阳开泰持续发功期间，获得怒气的速度增加25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-1/1-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "冲云破雾",
+                  "requirement": " 需要乾坤一指 升至5级 ",
+                  "description": "欲擒故纵触发破绽时，额外给自身增加8%会心，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-1/2-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd3_2_1.png"
+                },
+                {
+                  "name": "封神绝脉",
+                  "requirement": "",
+                  "description": "雪拥蓝关对目标造成会心一击时，触发封穴的概率增加20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-1/2-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd3_2_2.png"
+                },
+                {
+                  "name": "金乌常照",
+                  "requirement": " 需要腾龙一怒 升至5级 ",
+                  "description": "三阳开泰发功持续时间增加50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-1/2-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "沥血剑气",
+                  "requirement": "",
+                  "description": "商阳剑对目标造成会心一击伤害时，额外给目标一个失血状态，每3秒失血1000点，持续30秒。此状态移动不消失",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-1/3-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd3_3_1.png"
+                },
+                {
+                  "name": "断戟残鳞",
+                  "requirement": "",
+                  "description": "少泽剑对目标造成会心一击伤害时，使目标内外功的攻击与防御额外降低20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-1/3-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "剑心透甲",
+                  "requirement": "",
+                  "description": "中冲剑额外降低目标15点会心防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-1/4-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd3_4_1.png"
+                },
+                {
+                  "name": "摧阳断月",
+                  "requirement": "",
+                  "description": "百步穿杨状态下，会心一击伤害增加20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-1/4-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd3_4_2.png"
+                },
+                {
+                  "name": "正念恒存",
+                  "requirement": "",
+                  "description": "百步穿杨的持续时间增加5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-1/4-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "怒阳诀",
+                  "requirement": "",
+                  "description": "正阳手对目标造成会心一击伤害时，额外回复自身30点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/longwei/skill1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_1.png"
+                },
+                {
+                  "name": "浮光瞬影",
+                  "requirement": "",
+                  "description": "静影沉璧的冷却时间减少25秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/longwei/skill2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "义愤填膺",
+                  "requirement": "",
+                  "description": "欲擒故纵触发破绽状态时，有50%概率回复自身50点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/longwei/skill3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_3.png"
+                },
+                {
+                  "name": "攻其不备",
+                  "requirement": "",
+                  "description": "欲擒故纵触发破绽状态时，降低目标15点会心防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/longwei/skill4.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_4.png"
+                },
+                {
+                  "name": "金乌照影",
+                  "requirement": "",
+                  "description": "三阳开泰每对1个目标造成1次伤害时，都有40%概率减少静影沉璧5秒的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/longwei/skill5.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "乾坤恒转",
+                  "requirement": "",
+                  "description": "化乾转坤状态下，一阳指会心时，有50%概率刷新化乾转坤的持续时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/longwei/skill6.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_6.png"
+                },
+                {
+                  "name": "江流蚀岸",
+                  "requirement": "",
+                  "description": "当目标位玩家时，化乾转坤状态下，正阳手对目标造成会心伤害时，减少目标此次伤害10%的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/longwei/skill7.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "意决乾坤",
+                  "requirement": "",
+                  "description": "化乾转坤状态下，一阳指的会心一击率提高10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/longwei/skill8.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_8.png"
+                },
+                {
+                  "name": "乘间伺隙",
+                  "requirement": "",
+                  "description": "当目标为玩家时，在截拳式状态下，自身攻击气量低于20%的目标时，会心一击率提高3%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/longwei/skill9.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_9.png"
+                },
+                {
+                  "name": "寒刃摧月",
+                  "requirement": "",
+                  "description": "当目标为玩家时，中冲剑状态期间额外使目标每秒降低自身此次中冲剑对应的3属性攻总和5%的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/longwei/skill10.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/longwei_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "putian",
+      "name": "菩天",
+      "feature": "四属堆叠",
+      "passive": {
+        "name": "谒天应行",
+        "description": "选择该流派后，将获得状态谒天应行，使用正阳手攻击目标时，有10%的概率触发下列四种状态中的一种：扣冰，对比自身和目标冰攻，高于对方则释放，给目标一个减速55%，持续10秒的状态，状态结束时，会再给目标1个0.5秒的麻痹效果；业火，对比自身和目标火攻，高于对方则释放，给自身一个四属性减抗下限提高3点的状态，持续5秒；玄虚，对比自身和目标玄攻，高于对方则释放，给目标1个1秒的眩晕；邪毒，对比自身和目标毒攻，高于对方则释放，使目标中毒，每秒掉自身20%毒攻的血量，持续10秒",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/putian/skill0.png",
+        "icon_local": "data/sects/tianlong/icons/wudao/putian_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "正阳手·神威",
+                  "requirement": "",
+                  "description": "正阳手增加的内功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-2/1-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd1_1_1.png"
+                },
+                {
+                  "name": "恩拂九重",
+                  "requirement": "",
+                  "description": "以逸待劳增加的命中额外增加30%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-2/1-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "万壑深",
+                  "requirement": "需要正阳手·神威升至5级",
+                  "description": "欲擒故纵增加的内外功攻击额外增加40%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-2/2-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd1_2_1.png"
+                },
+                {
+                  "name": "蹈死难顾",
+                  "requirement": "需要正阳手·神威升至5级",
+                  "description": "欲擒故纵触发的破绽效果，使目标的内外功攻击降低额外增加25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-2/2-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd1_2_2.png"
+                },
+                {
+                  "name": "缘门始开",
+                  "requirement": "需要恩拂九重升至5级",
+                  "description": "少泽剑使目标内外功攻击和防御额外降低10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-2/2-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "不问修罗",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "欲擒故纵命中目标时有50%概率减少中冲剑5秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-2/3-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd1_3_1.png"
+                },
+                {
+                  "name": "择风化雨",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "正阳手命中目标时有25%概率减少静影沉璧2秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-2/3-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "众生如来",
+                  "requirement": "需要不问修罗升至5级",
+                  "description": "中冲剑的降低抗性额外增加15点",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-2/4-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd1_4_1.png"
+                },
+                {
+                  "name": "万鬼难渡",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "雪拥蓝关触发封穴的概率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-2/4-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd1_4_2.png"
+                },
+                {
+                  "name": "风月同悲",
+                  "requirement": "需要择风化雨升至5级",
+                  "description": "静影沉璧会额外造成减少的气的50%的血量伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf5-2/4-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "正阳手·滞脉",
+                  "requirement": "",
+                  "description": "正阳手攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-2/1-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd2_1_1.png"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "",
+                  "description": "受到玩家的内外功伤害降低5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-2/1-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "夜雨瞒天",
+                  "requirement": "需将正阳手·滞脉修行至5级",
+                  "description": "一阳指命中目标后，有15%概率使目标封印1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-2/2-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd2_2_1.png"
+                },
+                {
+                  "name": "破妄诀",
+                  "requirement": "",
+                  "description": "一阳指命中率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-2/2-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd2_2_2.png"
+                },
+                {
+                  "name": "江月悲人",
+                  "requirement": "需将固若金汤修行至5级",
+                  "description": "静影沉璧的冷却时间减少10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-2/2-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "狂风缓度",
+                  "requirement": "",
+                  "description": "正阳手对目标造成伤害时，有5%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-2/3-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd2_3_1.png"
+                },
+                {
+                  "name": "弹指三更",
+                  "requirement": "",
+                  "description": "一阳指命中目标后，有30%概率减少中冲剑10秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-2/3-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "获得技能：唯我自在，使自身会心一击伤害提高20%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-2/4-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "获得技能：凝光照雪，使自身会心提高10%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-2/4-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "获得技能：气定神闲，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf5-2/4-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "刹念无常",
+                  "requirement": "",
+                  "description": "正阳手对目标造成会心一击时，触发谒天应行四种状态的概率提高为15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-2/1-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd3_1_1.png"
+                },
+                {
+                  "name": "破釜沉舟",
+                  "requirement": "",
+                  "description": "天罡正气不再增加自身所有抗性，同时增加自身所有减抗10点",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-2/1-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "四行相通",
+                  "requirement": " 需要刹念无常 升至5级 ",
+                  "description": "一阳指对目标造成会心一击伤害时，则随机一种属性攻击增加5%，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-2/2-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd3_2_1.png"
+                },
+                {
+                  "name": "残阳照血",
+                  "requirement": "",
+                  "description": "商阳剑的异常状态修改为每1.5秒失血一次",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-2/2-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd3_2_2.png"
+                },
+                {
+                  "name": "凋花蚀英",
+                  "requirement": " 需要破釜沉舟 升至5级 ",
+                  "description": "少泽剑对目标造成会心一击时，额外降低目标所有抗性10点，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-2/2-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "剑影连袭",
+                  "requirement": "",
+                  "description": "正阳手对目标造成会心一击伤害时，有50%概率减少中冲剑2秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-2/3-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd3_3_1.png"
+                },
+                {
+                  "name": "连环妙手",
+                  "requirement": "",
+                  "description": "正阳手对目标造成会心一击伤害时，有50%概率减少八门金锁2秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-2/3-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "疾指穿心",
+                  "requirement": "",
+                  "description": "攻击有中冲剑状态的目标造成会心一击时，会心一击伤害增加40%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-2/4-1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd3_4_1.png"
+                },
+                {
+                  "name": "临下之势",
+                  "requirement": "",
+                  "description": "正阳手攻击玩家目标时，若自身四属性攻均高于对方，则自身最低的属性攻击对目标造成的伤害增加70%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-2/4-2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd3_4_2.png"
+                },
+                {
+                  "name": "泰山压顶",
+                  "requirement": "",
+                  "description": "正阳手攻击玩家目标时，若自身四属性攻总和超过目标四属性攻总和1.5倍时，自身对目标的会心一击率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf5-2/4-3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "百毒归心",
+                  "requirement": "",
+                  "description": "邪毒的掉血改为自身最高属性攻的30%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/putian/skill1.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_1.png"
+                },
+                {
+                  "name": "剑意长存",
+                  "requirement": "",
+                  "description": "中冲剑的持续时间增加10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/putian/skill2.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "天涯霜雪",
+                  "requirement": "",
+                  "description": "扣冰的减速时间变为6秒，麻痹时间增加至1秒，若目标身上已有扣冰状态，则立即触发麻痹效果并再次使目标获得扣冰状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/putian/skill3.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_3.png"
+                },
+                {
+                  "name": "金乌谒天",
+                  "requirement": "",
+                  "description": "正阳手对目标造成会心一击时，触发谒天应行四种状态的概率提高为25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/putian/skill4.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_4.png"
+                },
+                {
+                  "name": "四象蚀甲",
+                  "requirement": "",
+                  "description": "百步穿杨释放时，自身四属性减抗增加15点，持续20秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/putian/skill5.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "卧薪尝胆",
+                  "requirement": "",
+                  "description": "触发谒天应行时，若当次属性对比未达成条件导致不生效时，则下一次正阳手触发谒天应行的概率提高20%，持续5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/putian/skill6.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_6.png"
+                },
+                {
+                  "name": "寒雪断脉",
+                  "requirement": "",
+                  "description": "雪拥蓝关攻击有中冲剑状态的目标时，触发封穴的概率提高10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/putian/skill7.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "双劫临身",
+                  "requirement": "",
+                  "description": "触发谒天应行时，有15%概率同时触发两种属性的效果",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/putian/skill8.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_8.png"
+                },
+                {
+                  "name": "天机妙悟",
+                  "requirement": "",
+                  "description": "正阳手攻击目标时，触发谒天应行的概率提高到15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/putian/skill9.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_9.png"
+                },
+                {
+                  "name": "四象应天",
+                  "requirement": "",
+                  "description": "谒天应行的四种状态的触发条件改为属性高于目标对应属性的85%时即生效",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/tianlong/putian/skill10.png",
+                  "icon_local": "data/sects/tianlong/icons/wudao/putian_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

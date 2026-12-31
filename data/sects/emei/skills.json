@@ -1,0 +1,245 @@
+{
+  "sect_id": "emei",
+  "sect_name": "峨嵋",
+  "source_url": "https://tlhj.changyou.com/data/equip/emzd.shtml",
+  "xinfa": [
+    {
+      "name": "神女拳法",
+      "description": "峨嵋派最为奇妙花巧的功夫，每一招都源自一位古代美女。修习之后可以提升峨嵋弟子的命中率。",
+      "skills": [
+        {
+          "name": "貂蝉拜月",
+          "summary": "峨嵋弟子的入门功夫。使用之后可以连续对目标造成伤害。",
+          "description": "单体远程攻击 增加内功攻击",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_1.jpg",
+          "icon_local": "data/sects/emei/icons/skills/01.jpg"
+        },
+        {
+          "name": "昭君出塞",
+          "summary": "峨嵋绝技之一，是孟青青掌门的得意功夫。使用之后可以给目标区域内的多个敌人加上峨嵋标记，使其被峨嵋技能击中时受到额外的伤害。",
+          "description": "范围标记 以点选点为圆心，半径6米范围内，最多6个目标标记，持续60秒，标记状态下，目标受峨嵋技能伤害增加",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_2.jpg",
+          "icon_local": "data/sects/emei/icons/skills/02.jpg"
+        },
+        {
+          "name": "坐怀不乱",
+          "summary": "峨嵋弟子给予朋友的关怀，使用之后可以提升友方目标的定力。",
+          "description": "单体强化 增加目标定力",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei2_6.jpg",
+          "icon_local": "data/sects/emei/icons/skills/03.jpg"
+        }
+      ]
+    },
+    {
+      "name": "神佑经",
+      "description": "源自佛家的上乘心法，讲究护体防身之余，对同伴施以援手。修习之后可以提升峨嵋弟子的闪避率。",
+      "skills": [
+        {
+          "name": "西子捧心",
+          "summary": "峨嵋绝技之一，身姿绰约有如西子。使用之后可以对目标造成大量冰属性伤害。",
+          "description": "单体远程攻击 冰攻击增加",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_3.jpg",
+          "icon_local": "data/sects/emei/icons/skills/04.jpg"
+        },
+        {
+          "name": "金顶绵掌",
+          "summary": "掌力犹如长江大河，汹涌不绝。使用之后可以持续对目标造成大量伤害。",
+          "description": "单体远程攻击 使目标持续每2秒受到一次攻击，同时进入僵硬状态，移动速度降低",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_4.jpg",
+          "icon_local": "data/sects/emei/icons/skills/05.jpg"
+        },
+        {
+          "name": "月落西山",
+          "summary": "月落西山后，朝霞满天红。使用之后可以使近身多个敌人陷入失明状态。",
+          "description": "群体技能 使自身周围5米范围内，最多4个目标进入失明状态，持续数秒，失明状态下无法进行任何操作，会在一定区域内随机移动",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_5.jpg",
+          "icon_local": "data/sects/emei/icons/skills/06.jpg"
+        },
+        {
+          "name": "佛光普照",
+          "summary": "源于佛门心法，佛光西来，普照天下众生。使用之后可以大量恢复附近队友的血。",
+          "description": "群体治疗 为自身周围7米范围内，最多12个队友恢复血",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_6.jpg",
+          "icon_local": "data/sects/emei/icons/skills/07.jpg"
+        }
+      ]
+    },
+    {
+      "name": "洗髓经",
+      "description": "禅宗达摩祖师所著，指明了武学之中以洗髓易筋来驱恶辟邪之理。修习之后可以提升峨嵋弟子的生命力。",
+      "skills": [
+        {
+          "name": "冲虚养气",
+          "summary": "源于道家心法，虚怀若谷，冲虚而不盈实。使用之后可以大量恢复友方目标的血。",
+          "description": "单体治疗 为目标恢复血",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_7.jpg",
+          "icon_local": "data/sects/emei/icons/skills/08.jpg"
+        },
+        {
+          "name": "起死回生",
+          "summary": "峨嵋绝技之一，妙手神医阎王敌。使用之后可以使一个死去的玩家复活。",
+          "description": "单体复活 复活目标，使目标血、气恢复为原来的10%",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_8.jpg",
+          "icon_local": "data/sects/emei/icons/skills/09.jpg"
+        },
+        {
+          "name": "延年益寿",
+          "summary": "峨嵋绝技之一，是孟青青掌门的得意功夫。使用之后可以创造一个真气护体护住全身，为你抵御各种伤害。",
+          "description": "状态 为自己增加一个护体，吸收每次所受的部分伤害，护体所吸收伤害超过护体生命便会消失",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_9.jpg",
+          "icon_local": "data/sects/emei/icons/skills/10.jpg"
+        },
+        {
+          "name": "金针渡劫",
+          "summary": "玩家达到指定等级后，领取技能系列任务，完成后即可学会并使用该技能。",
+          "description": "单体治疗 快速目标恢复血",
+          "icon_url": "http://photocdn.sohu.com/20070518/Img250098199.jpg",
+          "icon_local": "data/sects/emei/icons/skills/11.jpg"
+        }
+      ]
+    },
+    {
+      "name": "淑女剑法",
+      "description": "峨嵋派前辈女侠秘传的剑法，剑式轻柔灵动，滴水不漏，偏重防守。修习之后可以提升峨嵋弟子的内功防御力。",
+      "skills": [
+        {
+          "name": "窈窕淑女",
+          "summary": "使你从防具中获得的内功防御力大幅提高。",
+          "description": "被动蕴含 防具的内功防御效果增加",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_10.jpg",
+          "icon_local": "data/sects/emei/icons/skills/12.jpg"
+        },
+        {
+          "name": "回天术",
+          "summary": "以内功打通七经八脉，使真气自然流转。使用之后可以持续恢复你的血。",
+          "description": "状态 持续为自己恢复生命，每2秒恢复一定量血，持续12秒",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_11.jpg",
+          "icon_local": "data/sects/emei/icons/skills/13.jpg"
+        },
+        {
+          "name": "绝剑式",
+          "summary": "淑女剑法绝技。使用后使你摆出防御型姿态。",
+          "description": "防御状态 获得怒气的速度增加，此状态下冲虚养气施法时间减少一半",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_12.jpg",
+          "icon_local": "data/sects/emei/icons/skills/14.jpg"
+        },
+        {
+          "name": "护心诀",
+          "summary": "峨嵋绝技之一，是孟青青掌门的得意功夫。使用之后可以使你恢复一定的气。只有在绝剑式姿态下才能使用。",
+          "description": "恢复一定的气",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_13.jpg",
+          "icon_local": "data/sects/emei/icons/skills/15.jpg"
+        }
+      ]
+    },
+    {
+      "name": "君子剑法",
+      "description": "峨嵋派前辈侠客秘传的剑法，剑式清雅潇洒，凌厉逼人，偏重进攻。修习之后可以提升峨嵋弟子的内功攻击力。",
+      "skills": [
+        {
+          "name": "君子好逑",
+          "summary": "使你从单短、双短类武器中获得的内功攻击力大幅提高。",
+          "description": "被动蕴含 单短双短类武器的基本内功攻击效果增加",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_14.jpg",
+          "icon_local": "data/sects/emei/icons/skills/16.jpg"
+        },
+        {
+          "name": "障眼法",
+          "summary": "峨嵋绝技之一，精光四射，灼人双目。使用之后可以对目标造成大量伤害，并使其陷入失明状态。",
+          "description": "单体远程攻击 内功攻击增加，命中目标有几率使目标失明，持续数秒，失明状态下无法进行任何操作，会在一定区域内随机移动",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_15.jpg",
+          "icon_local": "data/sects/emei/icons/skills/17.jpg"
+        },
+        {
+          "name": "灭剑式",
+          "summary": "君子剑法绝技，使用后使你摆出攻击型姿态。",
+          "description": "攻击状态 该状态下攻击目标，有几率使目标虚弱，血气上限降低",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei1_16.jpg",
+          "icon_local": "data/sects/emei/icons/skills/18.jpg"
+        },
+        {
+          "name": "斩情诀",
+          "summary": "泛舟五湖十年梦，西子无剑斩柔情。使用之后可以使西子捧心的蓄力时间大幅减少。",
+          "description": "状态 该状态下使用西子捧心运气时间减短 需要灭剑式状态",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei2_1.jpg",
+          "icon_local": "data/sects/emei/icons/skills/19.jpg"
+        }
+      ]
+    },
+    {
+      "name": "黯然离别掌",
+      "description": "峨嵋派不传之秘，平时威力平平，只有在生离死别，黯然销魂之时才会显示出惊天动地的威力。修习之后可以提升峨嵋弟子的气上限。",
+      "skills": [
+        {
+          "name": "拖泥带水",
+          "summary": "黯然销魂者，唯别而已矣。使用之后可以对目标发动鬼哭神嚎的一击。",
+          "description": "单体远程攻击 对目标额外直接伤害 需要装备武器和半怒状态",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei2_2.jpg",
+          "icon_local": "data/sects/emei/icons/skills/20.jpg"
+        },
+        {
+          "name": "行尸走肉",
+          "summary": "伊人不复在，影徒随我身。使用之后可以使你不再受到围困、定身效果的影响。",
+          "description": "解除自己的围困、定身状态，并免疫围困、定身，不能解除心法等级比自己高的玩家施加的围困、定身状态。",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei2_3.jpg",
+          "icon_local": "data/sects/emei/icons/skills/21.jpg"
+        },
+        {
+          "name": "呆若木鸡",
+          "summary": "黯然销魂到极致之境，天地万物又与我何干？使用之后使你不会受到任何伤害，但也不能使用任何武功。",
+          "description": "无敌状态 使自己无敌，但该状态下无法使用普通攻击、门派技能和新手技能",
+          "icon_url": "https://tlhj.changyou.com/data/equip/images/FightSkillEMei2_4.jpg",
+          "icon_local": "data/sects/emei/icons/skills/22.jpg"
+        }
+      ]
+    },
+    {
+      "name": "九阴天书",
+      "description": "名震江湖的武学至宝，据说源自道藏，内容博大精深，内功外功无所不包。修习之后可以提高峨嵋弟子的会心一击率。",
+      "skills": [
+        {
+          "name": "清心普善咒",
+          "summary": "清灵之声，使人心情舒缓，有回春之功效。使用之后可以大量恢复附近队友的血。",
+          "description": "使用后，按照百分比恢复目标血量。",
+          "icon_url": "http://photocdn.sohu.com/20070518/Img250098151.jpg",
+          "icon_local": "data/sects/emei/icons/skills/23.jpg"
+        },
+        {
+          "name": "九阴神爪",
+          "summary": "天下武学至宝九阴天书中所载的神功。使用之后可以对目标发动穿心刺骨的一击，并使其陷入流血状态。",
+          "description": "单体远程攻击 直接造成伤害，并撕裂目标，造成持续失血",
+          "icon_url": "https://i0.cy.com/tl3/subpage/20130109/jysz.jpg",
+          "icon_local": "data/sects/emei/icons/skills/24.jpg"
+        },
+        {
+          "name": "春花秋月",
+          "summary": "峨嵋绝技之一，孟青青掌门的得意功夫。即可恢复友方目标的血，也可对敌方目标造成伤害。",
+          "description": "瞬发技能，对自己和友方单体使用治疗一定生命，对敌方单个目标使用造成伤害。",
+          "icon_url": "http://i2.itc.cn/20090928/688_19979117_e6a0_4206_8716_37b95315981a_0.jpg",
+          "icon_local": "data/sects/emei/icons/skills/25.jpg"
+        }
+      ]
+    },
+    {
+      "name": "混邙典秘",
+      "description": "记载着峨嵋历代前辈武学心得的秘籍，得其精髓，集其大成。大道归一，登峰造极。修习之后可以提升峨嵋弟子的生命力。",
+      "skills": [
+        {
+          "name": "幽漩沉舟",
+          "summary": "武林至高绝学，根据自己的心法、修炼评分与目标的心法、修炼评分差值决定你对目标的强力控制时间。",
+          "description": "单体远程攻击 强力控制，持续时间根据自己的心法、修炼评分与目标的心法、修炼评分差值决定，不受前七本心法技能加成效果的影响，目标无法移动，无法使用技能，不能被解除，无法免疫。",
+          "icon_url": "http://i2.itc.cn/20110325/9bb_424a6ced_bb19_4b89_a77c_726b47a65cad_1.jpg",
+          "icon_local": "data/sects/emei/icons/skills/26.jpg"
+        },
+        {
+          "name": "混江破崖",
+          "summary": "武林至高绝学，根据自己的心法、修炼评分与目标的心法、修炼评分差值决定所能受到造成的伤害。",
+          "description": "单体远程攻击，内功攻击根据自己的心法、修炼评分与目标的心法、修炼评分差值决定，不受前七本心法技能加成效果的影响。",
+          "icon_url": "http://i2.itc.cn/20110325/9bb_424a6ced_bb19_4b89_a77c_726b47a65cad_0.jpg",
+          "icon_local": "data/sects/emei/icons/skills/27.jpg"
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

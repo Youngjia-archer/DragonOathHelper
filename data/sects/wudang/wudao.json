@@ -1,0 +1,841 @@
+{
+  "sect_id": "wudang",
+  "sect_name": "武当",
+  "liupai": [
+    {
+      "id": "pingxu",
+      "name": "凭虚",
+      "feature": "单体输出",
+      "passive": {
+        "name": "海纳川行诀",
+        "description": "流星赶月将血伤害转化为气伤害时，只消耗65%的气。挑帘式攻击目标增加的气翻倍。",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/pingxu/skill0.png",
+        "icon_local": "data/sects/wudang/icons/wudao/pingxu_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "八卦掌·神威",
+                  "requirement": "",
+                  "description": "八卦掌增加的内功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-1/1-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd1_1_1.png"
+                },
+                {
+                  "name": "万辰莹辉",
+                  "requirement": "",
+                  "description": "天罡北斗阵额外增加10%气上限%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-1/1-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "踏碎星河",
+                  "requirement": "需要八卦掌·神威升至5级",
+                  "description": "天马飞瀑造成的伤害增加30%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-1/2-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd1_2_1.png"
+                },
+                {
+                  "name": "酣然魂逝",
+                  "requirement": "需要八卦掌·神威升至5级",
+                  "description": "天马飞瀑对有揽雀尾目标造成的伤害增加50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-1/2-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd1_2_2.png"
+                },
+                {
+                  "name": "澹兮岚萦",
+                  "requirement": "需要万辰莹辉升至5级",
+                  "description": "仙风道骨的持续时间增加10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-1/2-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "八卦衍",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "八卦掌命中目标时有15%概率减少两仪剑2秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-1/3-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd1_3_1.png"
+                },
+                {
+                  "name": "紫气东来",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "挑帘式触发增加气的概率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-1/3-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "一剑万钧",
+                  "requirement": "需要八卦衍升至5级",
+                  "description": "两仪剑造成的伤害增加35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-1/4-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd1_4_1.png"
+                },
+                {
+                  "name": "纳灵凝丹",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "两仪剑每秒对目标造成伤害时，会额外吸收目标当次伤害量10%的血和气给自身",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-1/4-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd1_4_2.png"
+                },
+                {
+                  "name": "太初将至",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "如封似闭的冷却时间减少10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-1/4-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "八卦掌·滞脉",
+                  "requirement": "",
+                  "description": "八卦掌攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-1/1-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd2_1_1.png"
+                },
+                {
+                  "name": "八卦掌·攻心",
+                  "requirement": "",
+                  "description": "八卦掌对目标造成的内功攻击伤害增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-1/1-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "孤山闭",
+                  "requirement": "需将八卦掌·滞脉修行至5级",
+                  "description": "天马飞瀑命中目标后有20%概率使目标麻痹1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-1/2-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd2_2_1.png"
+                },
+                {
+                  "name": "剑指流云",
+                  "requirement": "",
+                  "description": "天马飞瀑命中目标后，有20%的概率回复自身5%气上限的气量",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-1/2-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd2_2_2.png"
+                },
+                {
+                  "name": "万相皆归",
+                  "requirement": "需将八卦掌·攻心修行至5级",
+                  "description": "真武七截阵对目标造成伤害时，每个目标可为自身回复2%气上限的气量",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-1/2-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "故步难离",
+                  "requirement": "",
+                  "description": "八卦掌对目标造成伤害时，有5%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-1/3-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd2_3_1.png"
+                },
+                {
+                  "name": "疾光渐隐",
+                  "requirement": "",
+                  "description": "仙人指路命中目标后，有25%概率减少两仪剑5秒的冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-1/3-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "获得技能：唯我自在，使自身会心一击伤害提高20%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-1/4-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "获得技能：凝光照雪，使自身会心提高10%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-1/4-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "获得技能：气定神闲，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-1/4-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "剑气纵横",
+                  "requirement": "",
+                  "description": "挑帘式状态下命中目标额外增加气40点",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-1/1-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd3_1_1.png"
+                },
+                {
+                  "name": "归去来兮",
+                  "requirement": "",
+                  "description": "当受到伤害致使气消耗殆尽时，流行赶月状态自动取消，并立即恢复10%气上限的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-1/1-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "道化生元",
+                  "requirement": " 需要剑气纵横 升至5级 ",
+                  "description": "犀牛望月额外给目标增加定力，增加的定力为灵气的75%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-1/2-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd3_2_1.png"
+                },
+                {
+                  "name": "风骤剑鸣",
+                  "requirement": "",
+                  "description": "天马飞瀑的运气时间缩短为1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-1/2-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd3_2_2.png"
+                },
+                {
+                  "name": "固本归元",
+                  "requirement": " 需要归去来兮 升至5级 ",
+                  "description": "仙风道骨额外回复自身8%气上限的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-1/2-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "势如破竹",
+                  "requirement": "",
+                  "description": "仙人指路触发破绽时，同时降低目标25%的内功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-1/3-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd3_3_1.png"
+                },
+                {
+                  "name": "玉束凌寒",
+                  "requirement": "",
+                  "description": "玉女穿梭触发定身的概率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-1/3-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "断空斩月",
+                  "requirement": "",
+                  "description": "对带有天外飞仙的目标，造成的伤害提高10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-1/4-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd3_4_1.png"
+                },
+                {
+                  "name": "寸寸琢",
+                  "requirement": "",
+                  "description": "如封似闭封印住目标后，每秒对目标造成一次气上限乘1%的伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-1/4-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd3_4_2.png"
+                },
+                {
+                  "name": "剑意流转",
+                  "requirement": "",
+                  "description": "天马飞瀑释放后，有20%概率回复自身4%气上限的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-1/4-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "落掌纳气",
+                  "requirement": "",
+                  "description": "八卦掌对处于麻痹状态的目标造成伤害时，有50%概率恢复所造成伤害5%的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/pingxu/skill1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_1.png"
+                },
+                {
+                  "name": "抱瓮渡己",
+                  "requirement": "",
+                  "description": "如封似闭封印玩家目标时，每秒额外吸取目标1%气上限的气给自身",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/pingxu/skill2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "仙指余殃",
+                  "requirement": "",
+                  "description": "仙人指路的破绽状态额外降低目标15点会心防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/pingxu/skill3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_3.png"
+                },
+                {
+                  "name": "沛然剑域",
+                  "requirement": "",
+                  "description": "真武七截阵的范围提升至10米，目标数量则降为8人",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/pingxu/skill4.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_4.png"
+                },
+                {
+                  "name": "剑入佳境",
+                  "requirement": "",
+                  "description": "两仪剑从第3秒开始，每秒增加8%伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/pingxu/skill5.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "化掌养元",
+                  "requirement": "",
+                  "description": "八卦掌造成会心一击伤害时，有25%概率恢复自身2%气上限的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/pingxu/skill6.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_6.png"
+                },
+                {
+                  "name": "无往不复",
+                  "requirement": "",
+                  "description": "自身气量低于10%时，挑帘式获得的气增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/pingxu/skill7.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "盈余万象",
+                  "requirement": "",
+                  "description": "游刃有余额外恢复自身气上限5%的气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/pingxu/skill8.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_8.png"
+                },
+                {
+                  "name": "乘势贯掌",
+                  "requirement": "",
+                  "description": "八卦掌造成会心一击伤害时，有20%概率附带自身当前气量3%的直接伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/pingxu/skill9.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_9.png"
+                },
+                {
+                  "name": "盈压九渊",
+                  "requirement": "",
+                  "description": "在挑帘式状态下，当前目标为玩家时，自身当前的气量每高于对方1万，对目标造成的伤害增加0.5%，最高增加10%（仅对玩家目标生效）",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/pingxu/skill10.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/pingxu_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhaixing",
+      "name": "摘星",
+      "feature": "移动输出",
+      "passive": {
+        "name": "七步登云庭",
+        "description": "释放群体技能后，获得状态：踏岳，5秒内移动距离超过7米则获得1个持续10秒的状态：携霆，使单体伤害技能造成的伤害增加5%，会心一击率增加1%；群体伤害技能伤害增加10%，会心一击率增加2%。",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/zhaixing/skill0.png",
+        "icon_local": "data/sects/wudang/icons/wudao/zhaixing_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "八卦掌·神威",
+                  "requirement": "",
+                  "description": "八卦掌增加的内功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-2/1-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd1_1_1.png"
+                },
+                {
+                  "name": "清风快哉",
+                  "requirement": "",
+                  "description": "真武七截阵的冷却时间降低10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-2/1-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "虚步青云",
+                  "requirement": "需要八卦掌·神威升至5级",
+                  "description": "梯云纵的冷却时间减少20秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-2/2-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd1_2_1.png"
+                },
+                {
+                  "name": "裁风绊月",
+                  "requirement": "需要八卦掌·神威升至5级",
+                  "description": "三环套月的减速效果提高为65%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-2/2-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd1_2_2.png"
+                },
+                {
+                  "name": "斗转星驰",
+                  "requirement": "需要清风快哉升至5级",
+                  "description": "七星聚首的冷却时间降低5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-2/2-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "爻动星移",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "八卦掌会心一击时有30%概率减少七星聚首2秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-2/3-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd1_3_1.png"
+                },
+                {
+                  "name": "星涛怒浪",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "七星聚首击中每个目标后都有25%概率额外获得20点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-2/3-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "天钺横空",
+                  "requirement": "需要爻动星移升至5级",
+                  "description": "七星聚首的伤害增加15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-2/4-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd1_4_1.png"
+                },
+                {
+                  "name": "罡风袭月",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "三环套月释放后，自身获得一个持续10秒，加速20%的状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-2/4-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd1_4_2.png"
+                },
+                {
+                  "name": "星隐鹤啼",
+                  "requirement": "需要星涛怒浪升至5级",
+                  "description": "白鹤亮翅状态下，攻击目标获得的怒气值增加10点",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf7-2/4-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "八卦掌·滞脉",
+                  "requirement": "",
+                  "description": "八卦掌攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-2/1-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd2_1_1.png"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "",
+                  "description": "受到玩家的内外功伤害降低5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-2/1-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "断脉截元",
+                  "requirement": "需将八卦掌·滞脉修行至5级",
+                  "description": "三环套月对目标造成会心一击时，有30%概率使目标麻痹1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-2/2-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd2_2_1.png"
+                },
+                {
+                  "name": "锐不可当",
+                  "requirement": "",
+                  "description": "七星聚首的会心一击伤害增加35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-2/2-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd2_2_2.png"
+                },
+                {
+                  "name": "清锋化形",
+                  "requirement": "需将固若金汤修行至5级",
+                  "description": "七星聚首每命中一个目标后，减少梯云纵5秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-2/2-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "刹那千年",
+                  "requirement": "",
+                  "description": "八卦掌对目标造成会心一击时，有20%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-2/3-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd2_3_1.png"
+                },
+                {
+                  "name": "落月飞星",
+                  "requirement": "",
+                  "description": "梯云纵释放后减少七星聚首5秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-2/3-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "获得技能：唯我自在，使自身会心一击伤害提高20%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-2/4-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "获得技能：凝光照雪，使自身会心提高10%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-2/4-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "获得技能：气定神闲，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf7-2/4-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "风骤剑鸣",
+                  "requirement": "",
+                  "description": "天马飞瀑的运气时间缩短为1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-2/1-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd3_1_1.png"
+                },
+                {
+                  "name": "明心见道",
+                  "requirement": "",
+                  "description": "斜飞式增加的会心提高100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-2/1-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "石破天惊",
+                  "requirement": "需要风骤剑鸣 升至5级",
+                  "description": "天马飞瀑造成的伤害增加35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-2/2-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd3_2_1.png"
+                },
+                {
+                  "name": "寒缠破",
+                  "requirement": "",
+                  "description": "三环套月的会心一击率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-2/2-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd3_2_2.png"
+                },
+                {
+                  "name": "锋芒毕露",
+                  "requirement": "需要明心见道 升至5级",
+                  "description": "七星聚首的会心一击率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-2/2-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "霜刃碎空",
+                  "requirement": "",
+                  "description": "仙人指路触发破绽时，额外给自身一个会心攻击增加8%的状态，持续8秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-2/3-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd3_3_1.png"
+                },
+                {
+                  "name": "剑破苍穹",
+                  "requirement": "",
+                  "description": "七星聚首的内功攻击额外增加20000点",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-2/3-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "禁动方位",
+                  "requirement": "",
+                  "description": "天外飞仙的麻痹时间增加1秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-2/4-1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd3_4_1.png"
+                },
+                {
+                  "name": "鹤啼长空",
+                  "requirement": "",
+                  "description": "白鹤亮翅修改为所有攻击技能伤害不再放大，而是提高自身会心一击伤害40%，持续16秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-2/4-2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd3_4_2.png"
+                },
+                {
+                  "name": "寂然万载",
+                  "requirement": "需要剑破苍穹 升至5级",
+                  "description": "七星聚首的麻痹时间提高到3.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf7-2/4-3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "无驭有方",
+                  "requirement": "",
+                  "description": "踏岳状态下天马飞瀑不需要聚气且会心率增加5%。注：天马飞瀑可会心且会心一击率仅受此效果影响",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/zhaixing/skill1.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_1.png"
+                },
+                {
+                  "name": "咫尺青云",
+                  "requirement": "",
+                  "description": "踏岳的距离要求减少至3米",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/zhaixing/skill2.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "神骁不拘",
+                  "requirement": "",
+                  "description": "天马飞瀑使用后使自身获得50%加速，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/zhaixing/skill3.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_3.png"
+                },
+                {
+                  "name": "扼夜疾星",
+                  "requirement": "",
+                  "description": "七星聚首命中大于5人时，使自身获得50%加速，持续5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/zhaixing/skill4.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_4.png"
+                },
+                {
+                  "name": "寒光如沐",
+                  "requirement": "",
+                  "description": "玉女穿梭触发定身效果时，有35%概率对目标周围5米范围最多4个目标造成一次普攻伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/zhaixing/skill5.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "密云缠月",
+                  "requirement": "",
+                  "description": "三环套月对目标造成会心一击伤害时，有100%概率使目标减速时间增加至12秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/zhaixing/skill6.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_6.png"
+                },
+                {
+                  "name": "踏云携霆",
+                  "requirement": "",
+                  "description": "使用梯云纵后，有100%概率获得携霆状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/m/img/skill/wudang/zhaixing/skill7.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "列宿启明",
+                  "requirement": "",
+                  "description": "使用七星聚首时，减少所有技能5%的冷却时间，当攻击的人数大于5人时，每多一人额外减少2%冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/zhaixing/skill8.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_8.png"
+                },
+                {
+                  "name": "鹤鸣长霄",
+                  "requirement": "",
+                  "description": "白鹤亮翅状态下，会心攻击增加25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/zhaixing/skill9.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_9.png"
+                },
+                {
+                  "name": "天雷破元",
+                  "requirement": "",
+                  "description": "携霆状态下，第一次使用八卦掌命中目标后，使目标降低15点会心防御，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/wudang/zhaixing/skill10.png",
+                  "icon_local": "data/sects/wudang/icons/wudao/zhaixing_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}

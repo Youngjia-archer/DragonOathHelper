@@ -1,0 +1,266 @@
+[
+  {
+    "sect_id": "shaolin",
+    "sect_name": "少林",
+    "xinfa_count": 8,
+    "skill_count": 27,
+    "skill_icons_downloaded": 27,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/shaolin/skills.json",
+    "wudao_file": "data/sects/shaolin/wudao.json",
+    "skills_source": "https://tlhj.changyou.com/data/equip/slzd.shtml",
+    "wudao_sources": [
+      "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202506/version/pc/index.shtml"
+    ]
+  },
+  {
+    "sect_id": "mingjiao",
+    "sect_name": "明教",
+    "xinfa_count": 8,
+    "skill_count": 26,
+    "skill_icons_downloaded": 26,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/mingjiao/skills.json",
+    "wudao_file": "data/sects/mingjiao/wudao.json",
+    "skills_source": "https://tlhj.changyou.com/data/equip/mjzd.shtml",
+    "wudao_sources": [
+      "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202506/version/pc/index.shtml"
+    ]
+  },
+  {
+    "sect_id": "gaibang",
+    "sect_name": "丐帮",
+    "xinfa_count": 8,
+    "skill_count": 26,
+    "skill_icons_downloaded": 26,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/gaibang/skills.json",
+    "wudao_file": "data/sects/gaibang/wudao.json",
+    "skills_source": "https://tlhj.changyou.com/data/equip/gbzd.shtml",
+    "wudao_sources": [
+      "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202506/version/pc/index.shtml"
+    ]
+  },
+  {
+    "sect_id": "wudang",
+    "sect_name": "武当",
+    "xinfa_count": 8,
+    "skill_count": 26,
+    "skill_icons_downloaded": 26,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/wudang/skills.json",
+    "wudao_file": "data/sects/wudang/wudao.json",
+    "skills_source": "https://tlhj.changyou.com/data/equip/wdzd.shtml",
+    "wudao_sources": [
+      "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202506/version/pc/index.shtml"
+    ]
+  },
+  {
+    "sect_id": "emei",
+    "sect_name": "峨嵋",
+    "xinfa_count": 8,
+    "skill_count": 27,
+    "skill_icons_downloaded": 27,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/emei/skills.json",
+    "wudao_file": "data/sects/emei/wudao.json",
+    "skills_source": "https://tlhj.changyou.com/data/equip/emzd.shtml",
+    "wudao_sources": [
+      "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202506/version/pc/index.shtml"
+    ]
+  },
+  {
+    "sect_id": "xingxiu",
+    "sect_name": "星宿",
+    "xinfa_count": 8,
+    "skill_count": 26,
+    "skill_icons_downloaded": 26,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/xingxiu/skills.json",
+    "wudao_file": "data/sects/xingxiu/wudao.json",
+    "skills_source": "https://tlhj.changyou.com/data/equip/xszd.shtml",
+    "wudao_sources": [
+      "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202506/version/pc/index.shtml"
+    ]
+  },
+  {
+    "sect_id": "tianlong",
+    "sect_name": "天龙",
+    "xinfa_count": 8,
+    "skill_count": 26,
+    "skill_icons_downloaded": 26,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/tianlong/skills.json",
+    "wudao_file": "data/sects/tianlong/wudao.json",
+    "skills_source": "https://tlhj.changyou.com/data/equip/tlzd.shtml",
+    "wudao_sources": [
+      "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202506/version/pc/index.shtml"
+    ]
+  },
+  {
+    "sect_id": "tianshan",
+    "sect_name": "天山",
+    "xinfa_count": 8,
+    "skill_count": 27,
+    "skill_icons_downloaded": 27,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/tianshan/skills.json",
+    "wudao_file": "data/sects/tianshan/wudao.json",
+    "skills_source": "https://tlhj.changyou.com/data/equip/tszd.shtml",
+    "wudao_sources": [
+      "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202506/version/pc/index.shtml"
+    ]
+  },
+  {
+    "sect_id": "xiaoyao",
+    "sect_name": "逍遥",
+    "xinfa_count": 8,
+    "skill_count": 26,
+    "skill_icons_downloaded": 26,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/xiaoyao/skills.json",
+    "wudao_file": "data/sects/xiaoyao/wudao.json",
+    "skills_source": "https://tlhj.changyou.com/data/equip/xyzd.shtml",
+    "wudao_sources": [
+      "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202506/version/pc/index.shtml"
+    ]
+  },
+  {
+    "sect_id": "mantuo",
+    "sect_name": "曼陀山庄",
+    "xinfa_count": 7,
+    "skill_count": 24,
+    "skill_icons_downloaded": 24,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/mantuo/skills.json",
+    "wudao_file": "data/sects/mantuo/wudao.json",
+    "skills_source": "https://tlhj-activity.changyou.com/tlhj/xmp/20220903/public/pc/index.shtml",
+    "wudao_sources": [
+      "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+      "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+      "https://tlhj-activity.changyou.com/tlhj/xmp/20220903/public/pc/index.shtml"
+    ]
+  },
+  {
+    "sect_id": "erengu",
+    "sect_name": "恶人谷",
+    "xinfa_count": 7,
+    "skill_count": 24,
+    "skill_icons_downloaded": 24,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/erengu/skills.json",
+    "wudao_file": "data/sects/erengu/wudao.json",
+    "skills_source": "https://tlhj-activity.changyou.com/tlhj/jezg/20241008/pc/index.shtml",
+    "wudao_sources": [
+      "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+      "https://tlhj-activity.changyou.com/tlhj/jezg/20241008/pc/index.shtml"
+    ]
+  },
+  {
+    "sect_id": "murong",
+    "sect_name": "慕容",
+    "xinfa_count": 7,
+    "skill_count": 23,
+    "skill_icons_downloaded": 23,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/murong/skills.json",
+    "wudao_file": "data/sects/murong/wudao.json",
+    "skills_source": "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/index.html",
+    "wudao_sources": [
+      "https://tlhj-activity1.changyou.com/tlhj-ztyq1/20260316/index.html"
+    ]
+  },
+  {
+    "sect_id": "kunlun",
+    "sect_name": "昆仑",
+    "xinfa_count": 7,
+    "skill_count": 23,
+    "skill_icons_downloaded": 23,
+    "wudao_liupai_count": 2,
+    "wudao_set_count": 4,
+    "wudao_tier_count": 4,
+    "wudao_node_count": 80,
+    "wudao_icons_downloaded": 82,
+    "skills_file": "data/sects/kunlun/skills.json",
+    "wudao_file": "data/sects/kunlun/wudao.json",
+    "skills_source": "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/bc25smkl/pc/index.shtml",
+    "wudao_sources": [
+      "https://tlhj-activity1.changyou.com/tlhj-q3bbyy/20260907/bc25smkl/pc/index.shtml"
+    ]
+  }
+]

@@ -1,0 +1,841 @@
+{
+  "sect_id": "xingxiu",
+  "sect_name": "星宿",
+  "liupai": [
+    {
+      "id": "hanming",
+      "name": "寒冥",
+      "feature": "单体炮台",
+      "passive": {
+        "name": "冥星照顶",
+        "description": "选择流派后，获得主动技能：冥星照顶，使用后，在当前位置站定10秒后，每过2秒，增加1%伤害，最高10%，移动消失。",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/hanming/skill0.png",
+        "icon_local": "data/sects/xingxiu/icons/wudao/hanming_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "蓝砂手·神威",
+                  "requirement": "",
+                  "description": "蓝砂手增加的内功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-1/1-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd1_1_1.png"
+                },
+                {
+                  "name": "幽冥急袭",
+                  "requirement": "",
+                  "description": "幽冥神掌的运气时间减少50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-1/1-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "冰寒绝息",
+                  "requirement": "需要蓝砂手·神威升至5级",
+                  "description": "冰蚕毒掌造成的伤害提高25%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-1/2-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd1_2_1.png"
+                },
+                {
+                  "name": "掌势潮涌",
+                  "requirement": "需要幽冥急袭升至5级",
+                  "description": "幽冥神掌的冷却时间减少5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-1/2-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd1_2_2.png"
+                },
+                {
+                  "name": "幽冥寂灭",
+                  "requirement": "需要幽冥急袭升至5级",
+                  "description": "幽冥神掌造成的伤害提高40%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-1/2-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "掌迫生机",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "幽冥神掌命中目标时有50%概率减少一日丧命散10秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-1/3-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd1_3_1.png"
+                },
+                {
+                  "name": "辣手戾心",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "蓝砂手命中目标时有10%概率增加30点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-1/3-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "阎王来帖",
+                  "requirement": "需要掌迫生机升至5级",
+                  "description": "一日丧命散对当前目标造成的伤害提高15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-1/4-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd1_4_1.png"
+                },
+                {
+                  "name": "天损有余",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "天地同寿对当前血量超过50%的目标造成的伤害提高10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-1/4-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd1_4_2.png"
+                },
+                {
+                  "name": "地杀不足",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "天地同寿对当前血量低于50%的目标造成的伤害提高10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-1/4-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "蓝砂手·滞脉",
+                  "requirement": "",
+                  "description": "蓝砂手攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-1/1-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd2_1_1.png"
+                },
+                {
+                  "name": "蓝砂手·攻心",
+                  "requirement": "",
+                  "description": "蓝砂手对目标造成的内功攻击伤害增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-1/1-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "冰幽封魂",
+                  "requirement": "需将蓝砂手·滞脉修行至5级",
+                  "description": "幽冥神掌命中目标后，有35%概率使目标失明1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-1/2-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd2_2_1.png"
+                },
+                {
+                  "name": "索命追魂",
+                  "requirement": "",
+                  "description": "幽冥神掌命中率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-1/2-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd2_2_2.png"
+                },
+                {
+                  "name": "附骨之疽",
+                  "requirement": "需将蓝砂手·攻心修行至5级",
+                  "description": "青蛇毒掌对目标造成僵硬状态时，额外减少目标受到青蛇毒掌所降低命中50%的闪避",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-1/2-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "缠缚之怨",
+                  "requirement": "",
+                  "description": "蓝砂手对目标造成伤害时，有5%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-1/3-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd2_3_1.png"
+                },
+                {
+                  "name": "御守冥星",
+                  "requirement": "",
+                  "description": "冥星照顶状态持续期间，减少受到的伤害3%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-1/3-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "获得技能：唯我自在，使自身会心一击伤害提高20%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-1/4-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "获得技能：凝光照雪，使自身会心提高10%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-1/4-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "获得技能：气定神闲，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-1/4-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "天星凝辉",
+                  "requirement": "",
+                  "description": "冥星照顶的效果修改为，在一个坐标站定5秒后，即开始生效，增加伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-1/1-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd3_1_1.png"
+                },
+                {
+                  "name": "冥星掩日",
+                  "requirement": "",
+                  "description": "冥星照顶增加的伤害最高提高到15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-1/1-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "天残手",
+                  "requirement": " 需要天星凝辉 升至5级 ",
+                  "description": "冰蚕毒掌触发破绽，降低目标的内功防御增加7500",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-1/2-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd3_2_1.png"
+                },
+                {
+                  "name": "毒入肺腑",
+                  "requirement": "",
+                  "description": "青蛇毒掌触发僵硬状态的概率增加15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-1/2-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd3_2_2.png"
+                },
+                {
+                  "name": "形魂俱灭",
+                  "requirement": " 需要冥星掩日 升至5级 ",
+                  "description": "连珠腐尸毒造成的伤害提高40%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-1/2-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "反掌易势",
+                  "requirement": "",
+                  "description": "化骨绵掌的冷却时间减少100秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-1/3-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd3_3_1.png"
+                },
+                {
+                  "name": "蚀骨锥心",
+                  "requirement": "",
+                  "description": "化骨绵掌的伤害提高10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-1/3-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "天地归一",
+                  "requirement": "",
+                  "description": "天地同寿的当次伤害提高20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-1/4-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd3_4_1.png"
+                },
+                {
+                  "name": "天星高照",
+                  "requirement": "",
+                  "description": "冥星照顶的伤害增加到10%时，额外获得一个持续10秒的免疫失明状态",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-1/4-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd3_4_2.png"
+                },
+                {
+                  "name": "幽冥引渡",
+                  "requirement": "",
+                  "description": "使用幽冥神掌可以减少一日丧命散20秒的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-1/4-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "冥火灼身",
+                  "requirement": "",
+                  "description": "冥星照顶提升伤害调整为每1秒提升一次",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/hanming/skill1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_1.png"
+                },
+                {
+                  "name": "妖星惑世",
+                  "requirement": "",
+                  "description": "冥星照顶状态下，会心攻击增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/hanming/skill2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "万毒手",
+                  "requirement": "",
+                  "description": "青蛇毒掌的伤害增加35%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/hanming/skill3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_3.png"
+                },
+                {
+                  "name": "白骨哀",
+                  "requirement": "",
+                  "description": "化骨绵掌的会心一击率增加15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/hanming/skill4.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_4.png"
+                },
+                {
+                  "name": "冰寒刺骨",
+                  "requirement": "",
+                  "description": "冰蚕毒掌的会心一击率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/hanming/skill5.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "毒丝牵偶",
+                  "requirement": "",
+                  "description": "连珠腐尸毒每次对目标造成伤害时，都有35%概率定身目标3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/hanming/skill6.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_6.png"
+                },
+                {
+                  "name": "葬骨还幽",
+                  "requirement": "",
+                  "description": "连珠腐尸毒每次对目标造成伤害时，都可减少幽冥神掌5秒冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/hanming/skill7.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "幽冥狱",
+                  "requirement": "",
+                  "description": "幽冥神掌对目标造成会心一击伤害时，有75%概率清除幽冥神掌的冷却时间，且10秒内幽冥神掌的会心一击率增加20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/hanming/skill8.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_8.png"
+                },
+                {
+                  "name": "寒杀迭掌",
+                  "requirement": "",
+                  "description": "冥星照顶状态下，若蓝砂手命中目标后未造成会心一击伤害，则有25%概率增加5%会心一击率，且可一直叠加。当对目标造成会心一击伤害时，清除加成",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/hanming/skill9.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_9.png"
+                },
+                {
+                  "name": "天地一怒",
+                  "requirement": "",
+                  "description": "天地同寿若对目标造成会心一击伤害，则立即回复自身250点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/hanming/skill10.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/hanming_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jiue",
+      "name": "九厄",
+      "feature": "状态控制",
+      "passive": {
+        "name": "巫蛊降厄",
+        "description": "选择该流派后，将获得状态：巫蛊降厄，使用蓝砂手命中目标时，有3%概率会使含笑半步颠清除冷却，有3%概率会使毒蟾功清除冷却。",
+        "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/jiue/skill0.png",
+        "icon_local": "data/sects/xingxiu/icons/wudao/jiue_0.png"
+      },
+      "wudao": [
+        {
+          "wudao_index": 1,
+          "wudao_name": "武道一",
+          "source_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "蓝砂手·神威",
+                  "requirement": "",
+                  "description": "蓝砂手增加的内功攻击额外增加100%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-2/1-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd1_1_1.png"
+                },
+                {
+                  "name": "惜金蟾蜍",
+                  "requirement": "",
+                  "description": "毒蟾功的运气时间减少50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-2/1-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd1_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "毒厄夺命",
+                  "requirement": "需要蓝砂手·神威升至5级",
+                  "description": "蝎尾针在造成僵硬效果时，会附带自身伤害及毒攻击加200点的伤害",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-2/2-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd1_2_1.png"
+                },
+                {
+                  "name": "余罪缠身",
+                  "requirement": "需要当前流派修行等级达到5级",
+                  "description": "蝎尾针的减速效果修改为65%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-2/2-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd1_2_2.png"
+                },
+                {
+                  "name": "颠倒阴阳",
+                  "requirement": "需要惜金蟾蜍升至5级",
+                  "description": "指鹿为马打怒吸怒效果提升30%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-2/2-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd1_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "蛇毒浸体",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "青蛇毒掌命中目标时有75%概率减少一日丧命散10秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-2/3-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd1_3_1.png"
+                },
+                {
+                  "name": "天怒地愤",
+                  "requirement": "需要当前流派修行等级达到10级",
+                  "description": "天地同寿触发两次额外攻击时，额外增加150点怒气",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-2/3-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd1_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "长恨绵绵",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "化骨绵掌的冷却时间减少100秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-2/4-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd1_4_1.png"
+                },
+                {
+                  "name": "噬血吸髓",
+                  "requirement": "需要当前流派修行等级达到15级",
+                  "description": "笑里藏刀修改为：持续发功8秒，每秒造成一次普攻伤害，并将35%的伤害吸收为自己的血",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-2/4-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd1_4_2.png"
+                },
+                {
+                  "name": "咒昭重厄",
+                  "requirement": "需要天怒地愤升至5级",
+                  "description": "天地同寿触发两次额外攻击的几率增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202109/jhhx/pc/img/tf9-2/4-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd1_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 2,
+          "wudao_name": "武道二",
+          "source_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "蓝砂手·滞脉",
+                  "requirement": "",
+                  "description": "蓝砂手攻击目标时，有20%概率无视目标30%的内功防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-2/1-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd2_1_1.png"
+                },
+                {
+                  "name": "固若金汤",
+                  "requirement": "",
+                  "description": "受到玩家的内外功伤害降低5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-2/1-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd2_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "深幽蚀脉",
+                  "requirement": "需将蓝砂手·滞脉修行至5级",
+                  "description": "幽冥神掌会心一击时，有75%概率使目标失明1.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-2/2-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd2_2_1.png"
+                },
+                {
+                  "name": "厄冥销骨",
+                  "requirement": "",
+                  "description": "幽冥神掌的会心一击伤害增加50%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-2/2-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd2_2_2.png"
+                },
+                {
+                  "name": "蟾毒碎心",
+                  "requirement": "需将固若金汤修行至5级",
+                  "description": "攻击有毒蟾功状态的目标，会心一击率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-2/2-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd2_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "噬心摄魄",
+                  "requirement": "",
+                  "description": "蓝砂手对目标造成会心一击时，有20%概率使目标减速45%，持续3秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-2/3-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd2_3_1.png"
+                },
+                {
+                  "name": "月盈无悲",
+                  "requirement": "",
+                  "description": "含笑九泉复活后恢复的血量增加10%",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-2/3-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd2_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "唯我自在",
+                  "requirement": "",
+                  "description": "获得技能：唯我自在，使自身会心一击伤害提高20%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-2/4-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd2_4_1.png"
+                },
+                {
+                  "name": "凝光照雪",
+                  "requirement": "",
+                  "description": "获得技能：凝光照雪，使自身会心提高10%，持续8秒，冷却时间150秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-2/4-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd2_4_2.png"
+                },
+                {
+                  "name": "气定神闲",
+                  "requirement": "",
+                  "description": "获得技能：气定神闲，自身获得1个持续5秒的状态，状态持续期间内有30%概率免疫伤害，最多免疫2次伤害，冷却时间130秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202206/txdyg/pc/img/tf9-2/4-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd2_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 3,
+          "wudao_name": "武道三",
+          "source_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "手释百毒",
+                  "requirement": "",
+                  "description": "蓝砂手对目标造成会心一击时，有5%概率会使含笑半步癫和毒蟾功清除冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-2/1-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd3_1_1.png"
+                },
+                {
+                  "name": "封经绝脉",
+                  "requirement": "",
+                  "description": "含笑半步癫使目标每2.5秒受到一次0.5秒的封穴效果",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-2/1-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd3_1_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "尾针破障",
+                  "requirement": " 需要手释百毒 升至5级 ",
+                  "description": "蝎尾针额外降低目标15点会心防御",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-2/2-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd3_2_1.png"
+                },
+                {
+                  "name": "催命手",
+                  "requirement": "",
+                  "description": "青蛇毒掌触发僵硬效果时，额外给自身增加8%会心，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-2/2-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd3_2_2.png"
+                },
+                {
+                  "name": "化朽解忧",
+                  "requirement": " 需要封经绝脉 升至5级 ",
+                  "description": "化骨绵掌对目标造成会心一击时，有50%概率使含笑半步癫清除冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-2/2-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd3_2_3.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "月沉永夜",
+                  "requirement": "",
+                  "description": "一日丧命散对目标造成会心一击时，使当前目标的失明提高到4.5秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-2/3-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd3_3_1.png"
+                },
+                {
+                  "name": "一手遮天",
+                  "requirement": "",
+                  "description": "蓝砂手对目标造成会心一击时，减少化骨绵掌30秒冷却",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-2/3-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd3_3_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "命悬一笑",
+                  "requirement": "",
+                  "description": "攻击有含笑半步癫状态的目标时，会心一击伤害增加20%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-2/4-1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd3_4_1.png"
+                },
+                {
+                  "name": "金仙无救",
+                  "requirement": "",
+                  "description": "天地同寿对目标的会心一击伤害提高30%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-2/4-2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd3_4_2.png"
+                },
+                {
+                  "name": "神鬼同泣",
+                  "requirement": "",
+                  "description": "天地同寿的会心一击率增加6%",
+                  "icon_url": "https://event.changyou.com/tlhj/202307/qxbb/pc/img/tf9-2/4-3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_wd3_4_3.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wudao_index": 4,
+          "wudao_name": "武道四",
+          "source_url": "https://event.changyou.com/tlhj/202506/version/pc/index.shtml",
+          "tiers": [
+            {
+              "tier": 1,
+              "tier_name": "第一重",
+              "nodes": [
+                {
+                  "name": "固身缠毒",
+                  "requirement": "",
+                  "description": "水遁状态下，青蛇毒掌对目标触发僵硬效果时，有50%概率使目标中诅咒，每秒掉自身毒攻击的20%，持续10秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/jiue/skill1.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_1.png"
+                },
+                {
+                  "name": "寄毒养身",
+                  "requirement": "",
+                  "description": "木遁状态下，青蛇毒掌对目标触发僵硬效果时，有35%概率使目标再次损失跟此次青蛇毒掌同样伤害的血量，并使自身恢复该伤害100%的血量/目标为非玩家目标时，回复的血量降低",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/jiue/skill2.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_2.png"
+                }
+              ]
+            },
+            {
+              "tier": 2,
+              "tier_name": "第二重",
+              "nodes": [
+                {
+                  "name": "厄运缠身",
+                  "requirement": "",
+                  "description": "水遁状态下，冰蚕毒掌对目标触发破绽效果时，有100%概率使目标中诅咒，使其对自身造成的伤害降低10%，持续8秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/jiue/skill3.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_3.png"
+                },
+                {
+                  "name": "永不见日",
+                  "requirement": "",
+                  "description": "毒蟾功的冷却时间减少15秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/jiue/skill4.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_4.png"
+                },
+                {
+                  "name": "蚀身蛊",
+                  "requirement": "",
+                  "description": "木遁状态下，冰蚕毒掌对目标触发破绽效果时，有100%概率使目标中毒，无法回复血量，持续4秒",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/jiue/skill5.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_5.png"
+                }
+              ]
+            },
+            {
+              "tier": 3,
+              "tier_name": "第三重",
+              "nodes": [
+                {
+                  "name": "苦海无涯",
+                  "requirement": "",
+                  "description": "毒蟾功命中目标时，有40%概率使其身上的所有诅咒效果时间重置",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/jiue/skill6.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_6.png"
+                },
+                {
+                  "name": "落井下石",
+                  "requirement": "",
+                  "description": "攻击有含笑半步癫状态的目标时，自身命中率增加5%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/jiue/skill7.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_7.png"
+                }
+              ]
+            },
+            {
+              "tier": 4,
+              "tier_name": "第四重",
+              "nodes": [
+                {
+                  "name": "沉疴生疫",
+                  "requirement": "",
+                  "description": "天地同寿对目标触发额外攻击效果时，有100%概率使目标身上的所有诅咒效果刷新时间并将每种诅咒至多一个的效果扩散至目标周围5米范围内最多3个目标",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/jiue/skill8.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_8.png"
+                },
+                {
+                  "name": "绕指柔",
+                  "requirement": "",
+                  "description": "化骨绵掌的虚弱效果，额外使目标对自身造成的伤害降低自身毒攻击的15%",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/jiue/skill9.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_9.png"
+                },
+                {
+                  "name": "子母蛊",
+                  "requirement": "",
+                  "description": "一日丧命散每传播一个敌对目标，则回复自身2%血上限的血量，并减少自身毒蟾功和含笑半步癫5秒的冷却时间",
+                  "icon_url": "https://event.changyou.com/tlhj/202506/version/pc/img/skill/xingxiu/jiue/skill10.png",
+                  "icon_local": "data/sects/xingxiu/icons/wudao/jiue_10.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "broken_icons": []
+}
