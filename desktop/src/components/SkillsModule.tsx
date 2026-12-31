@@ -42,6 +42,7 @@ interface RelatedWudaoItem {
   tierName: string;
   nodeName: string;
   description: string;
+  iconLocal?: string | null;
   isPassive?: boolean;
 }
 
@@ -50,6 +51,7 @@ interface RelatedSkillItem {
   skillName: string;
   summary: string;
   description: string;
+  iconLocal?: string | null;
 }
 
 export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTargetConsumed }) => {
@@ -135,6 +137,7 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
           skillName: sk.name,
           summary: sk.summary,
           description: sk.description,
+          iconLocal: sk.icon_local,
         });
       }
     }
@@ -159,6 +162,7 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
             tierName: '',
             nodeName: lp.passive.name,
             description: lp.passive.description,
+            iconLocal: lp.passive.icon_local,
             isPassive: true,
           });
         }
@@ -183,6 +187,7 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
                   tierName: tier.tier_name,
                   nodeName: node.name,
                   description: node.description,
+                  iconLocal: node.icon_local,
                 });
               }
             }
@@ -246,39 +251,77 @@ export const SkillsModule: React.FC<SkillsModuleProps> = ({ initialTarget, onTar
   };
 
   const renderWudaoTooltipContent = (items: RelatedWudaoItem[]) => (
-    <div style={{ maxWidth: 360, display: 'flex', flexDirection: 'column', gap: 8, padding: '4px 2px' }}>
+    <div style={{ maxWidth: 400, display: 'flex', flexDirection: 'column', gap: 8, padding: '4px 2px' }}>
       {items.map((w, idx) => (
         <div
           key={`${w.liupaiId}-${w.wudaoIndex}-${w.nodeName}-${idx}`}
           style={{
+            display: 'flex',
+            gap: 10,
+            alignItems: 'flex-start',
             borderBottom: idx < items.length - 1 ? '1px solid rgba(128,128,128,0.25)' : 'none',
             paddingBottom: idx < items.length - 1 ? 6 : 0,
           }}
         >
-          <div style={{ fontWeight: 600, fontSize: 12, marginBottom: 2 }}>
-            [{w.liupaiName} · {w.isPassive ? '流派被动' : `${w.wudaoName} · ${w.tierName}`}] {w.nodeName}
+          {w.iconLocal && (
+            <img
+              src={`./${w.iconLocal}`}
+              alt={w.nodeName}
+              style={{
+                width: 32,
+                height: 32,
+                borderRadius: w.isPassive ? 6 : '50%',
+                objectFit: 'cover',
+                flexShrink: 0,
+                marginTop: 2,
+              }}
+            />
+          )}
+          <div style={{ minWidth: 0, flex: 1 }}>
+            <div style={{ fontWeight: 600, fontSize: 12, marginBottom: 2 }}>
+              [{w.liupaiName} · {w.isPassive ? '流派被动' : `${w.wudaoName} · ${w.tierName}`}] {w.nodeName}
+            </div>
+            <div style={{ fontSize: 12, opacity: 0.9, lineHeight: '1.4' }}>{w.description}</div>
           </div>
-          <div style={{ fontSize: 12, opacity: 0.9, lineHeight: '1.4' }}>{w.description}</div>
         </div>
       ))}
     </div>
   );
 
   const renderSkillTooltipContent = (items: RelatedSkillItem[]) => (
-    <div style={{ maxWidth: 360, display: 'flex', flexDirection: 'column', gap: 8, padding: '4px 2px' }}>
+    <div style={{ maxWidth: 400, display: 'flex', flexDirection: 'column', gap: 8, padding: '4px 2px' }}>
       {items.map((s, idx) => (
         <div
           key={`${s.xinfaName}-${s.skillName}-${idx}`}
           style={{
+            display: 'flex',
+            gap: 10,
+            alignItems: 'flex-start',
             borderBottom: idx < items.length - 1 ? '1px solid rgba(128,128,128,0.25)' : 'none',
             paddingBottom: idx < items.length - 1 ? 6 : 0,
           }}
         >
-          <div style={{ fontWeight: 600, fontSize: 12, marginBottom: 2 }}>
-            [{s.xinfaName}] {s.skillName}
-            {s.summary ? `（${s.summary}）` : ''}
+          {s.iconLocal && (
+            <img
+              src={`./${s.iconLocal}`}
+              alt={s.skillName}
+              style={{
+                width: 32,
+                height: 32,
+                borderRadius: 6,
+                objectFit: 'cover',
+                flexShrink: 0,
+                marginTop: 2,
+              }}
+            />
+          )}
+          <div style={{ minWidth: 0, flex: 1 }}>
+            <div style={{ fontWeight: 600, fontSize: 12, marginBottom: 2 }}>
+              [{s.xinfaName}] {s.skillName}
+              {s.summary ? `（${s.summary}）` : ''}
+            </div>
+            <div style={{ fontSize: 12, opacity: 0.9, lineHeight: '1.4' }}>{s.description}</div>
           </div>
-          <div style={{ fontSize: 12, opacity: 0.9, lineHeight: '1.4' }}>{s.description}</div>
         </div>
       ))}
     </div>
