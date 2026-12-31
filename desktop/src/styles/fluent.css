@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-family: 'Segoe UI Variable Text', 'Segoe UI', 'Microsoft YaHei UI', sans-serif;
+}
+
+.app-shell {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* Windows 11 NavigationView Rail */
+.nav-rail {
+  width: 224px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 10px 14px;
+  border-right: 1px solid var(--colorNeutralStroke2);
+  background: var(--colorNeutralBackground2);
+  user-select: none;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px 16px;
+}
+
+.nav-brand-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  background: var(--colorBrandBackground);
+  color: var(--colorNeutralForegroundOnBrand);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--colorNeutralForeground1);
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.12s ease;
+}
+
+.nav-item:hover {
+  background: var(--colorSubtleBackgroundHover);
+}
+
+.nav-item.active {
+  background: var(--colorSubtleBackgroundSelected);
+  font-weight: 600;
+}
+
+.nav-item.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  bottom: 9px;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--colorBrandForeground1);
+}
+
+.nav-footer {
+  border-top: 1px solid var(--colorNeutralStroke2);
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Main Content Area (Fluent Layer) */
+.main-stage {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  overflow-y: auto;
+  background: var(--colorNeutralBackground1);
+  padding: 28px 32px 40px;
+}
+
+.main-stage::-webkit-scrollbar,
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.main-stage::-webkit-scrollbar-thumb,
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: var(--colorNeutralStroke1);
+  border-radius: 4px;
+}
+
+/* Highlight animation when jumping from search */
+@keyframes fluentPulse {
+  0% {
+    box-shadow: 0 0 0 2px var(--colorBrandStroke1), 0 0 0 6px rgba(0, 120, 212, 0.22);
+  }
+  100% {
+    box-shadow: 0 0 0 2px var(--colorBrandStroke1), 0 0 0 0 rgba(0, 120, 212, 0);
+  }
+}
+
+.jump-highlight {
+  border-color: var(--colorBrandStroke1) !important;
+  animation: fluentPulse 1.4s ease-out 2;
+  background: var(--colorBrandBackground2) !important;
+}
