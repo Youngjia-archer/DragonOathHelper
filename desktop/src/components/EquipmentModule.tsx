@@ -180,10 +180,10 @@ export const EquipmentModule: React.FC<EquipmentModuleProps> = ({ initialTarget,
               </Badge>
             </div>
 
-            <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap', marginBottom: 16 }}>
+            <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap', alignItems: 'flex-end', marginBottom: 16 }}>
               <div style={{ width: 200 }}>
                 <Label htmlFor="wh-gr" style={{ display: 'block', marginBottom: 6 }}>
-                  武魂成长率（如 789 / 838 / 887）
+                  武魂成长率
                 </Label>
                 <Input
                   id="wh-gr"

@@ -43,6 +43,19 @@ export const SystemTableViewer: React.FC<SystemTableViewerProps> = ({
     [visibleRows],
   );
 
+  // Detect "名称" column to pin horizontally while scrolling
+  const stickyColIdx = useMemo(() => {
+    for (const row of table.rows.slice(0, 3)) {
+      const exact = row.findIndex((c) => c.trim() === '名称');
+      if (exact !== -1) return exact;
+    }
+    for (const row of table.rows.slice(0, 3)) {
+      const partial = row.findIndex((c) => c.includes('名称') || c.includes('名字'));
+      if (partial !== -1) return partial;
+    }
+    return 0;
+  }, [table.rows]);
+
   return (
     <Card
       style={{
@@ -89,42 +102,62 @@ export const SystemTableViewer: React.FC<SystemTableViewerProps> = ({
       >
         <table
           style={{
-            width: '100%',
-            borderCollapse: 'collapse',
+            width: 'max-content',
+            minWidth: '100%',
+            borderCollapse: 'separate',
+            borderSpacing: 0,
             fontSize: 13,
           }}
         >
           <tbody>
             {visibleRows.map((row, rIdx) => {
               const isHeaderLike = safePage === 0 && rIdx <= 1 && row.length > 1;
+              const rowBg = isHeaderLike
+                ? tokens.colorNeutralBackground3
+                : rIdx % 2 === 1
+                  ? tokens.colorNeutralBackground2
+                  : tokens.colorNeutralBackground1;
+
               return (
                 <tr
                   key={`${safePage}-${rIdx}`}
                   style={{
-                    background: isHeaderLike
-                      ? tokens.colorNeutralBackground3
-                      : rIdx % 2 === 1
-                        ? tokens.colorNeutralBackground2
-                        : 'transparent',
+                    background: rowBg,
                     fontWeight: isHeaderLike ? 600 : 400,
                   }}
                 >
-                  {Array.from({ length: maxCols }).map((_, cIdx) => (
-                    <td
-                      key={cIdx}
-                      style={{
-                        padding: '7px 10px',
-                        borderBottom: `1px solid ${tokens.colorNeutralStroke2}`,
-                        borderRight: cIdx < maxCols - 1 ? `1px solid ${tokens.colorNeutralStroke2}` : 'none',
-                        whiteSpace: 'pre-wrap',
-                        minWidth: 68,
-                        verticalAlign: 'top',
-                        lineHeight: '1.45',
-                      }}
-                    >
-                      {row[cIdx] ?? ''}
-                    </td>
-                  ))}
+                  {Array.from({ length: maxCols }).map((_, cIdx) => {
+                    const isSticky = cIdx === stickyColIdx && maxCols > 3;
+                    const cellText = row[cIdx] ?? '';
+                    const isLongText = cellText.length > 28;
+                    return (
+                      <td
+                        key={cIdx}
+                        style={{
+                          padding: '8px 14px',
+                          borderBottom: `1px solid ${tokens.colorNeutralStroke2}`,
+                          borderRight: cIdx < maxCols - 1 ? `1px solid ${tokens.colorNeutralStroke2}` : 'none',
+                          whiteSpace: isLongText ? 'pre-wrap' : 'nowrap',
+                          minWidth: isLongText ? 260 : 100,
+                          maxWidth: isLongText ? 460 : undefined,
+                          verticalAlign: 'top',
+                          lineHeight: '1.45',
+                          ...(isSticky
+                            ? {
+                                position: 'sticky',
+                                left: 0,
+                                zIndex: 2,
+                                background: rowBg,
+                                boxShadow: '2px 0 6px rgba(0, 0, 0, 0.08)',
+                                fontWeight: 600,
+                              }
+                            : {}),
+                        }}
+                      >
+                        {cellText}
+                      </td>
+                    );
+                  })}
                 </tr>
               );
             })}
